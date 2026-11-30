@@ -24,7 +24,7 @@
         position: relative;
         // transition: all 200ms ease-in;
         padding: 20px 10px;
-        border-top: 4px solid $hero-gradient-tint;
+        border-top: 4px solid $wasd-accent;
         text-align: center;
     }
 
@@ -34,36 +34,36 @@
         width: 25px;
         height: 25px;
         transform: rotate(45deg);
-        border: 4px solid #ddd;
+        border: 4px solid $wasd-timeline-marker-border;
         position: absolute;
         top: -15px;
         left: calc(50% - 12.5px);
         // transition: all 200ms ease-in;
-        background-color: $hero-gradient-tint;
+        background-color: $wasd-accent;
         border: none;
     }
 
     & .tl-elem.complete {
         & .status {
             border-top: 4px solid;
-            border-image: linear-gradient(to right, $hero-gradient-tint 50%, #D6DCE0 50%) 100% 1;
+            border-image: linear-gradient(to right, $wasd-accent 50%, $wasd-timeline-pending 50%) 100% 1;
             border-bottom: 0;
         }
 
         & .status:before {
-            background-color: $hero-gradient-tint;
+            background-color: $wasd-accent;
             border: none;
         }
     }
 
     & .tl-elem.complete~.tl-elem {
         & .status {
-            border-top: 4px solid #D6DCE0;
+            border-top: 4px solid $wasd-timeline-pending;
         }
 
         & .status:before {
-            background-color: white;
-            border: 4px solid #ddd;
+            background-color: $wasd-timeline-marker-background;
+            border: 4px solid $wasd-timeline-marker-border;
             // transition: all 200ms ease-in;
         }
     }
@@ -101,7 +101,7 @@
 
         .tl-elem .status {
             border-top: 0;
-            border-left: 4px solid $hero-gradient-tint;
+            border-left: 4px solid $wasd-accent;
             padding-left: 30px;
         }
 
@@ -110,12 +110,12 @@
             border-left: 4px solid;
             border-right: 0;
             border-image: none;
-            border-image: linear-gradient(to bottom, $hero-gradient-tint 50%, #D6DCE0 50%) 1 100%;
+            border-image: linear-gradient(to bottom, $wasd-accent 50%, $wasd-timeline-pending 50%) 1 100%;
         }
 
         & .tl-elem.complete~.tl-elem .status {
             border-top: 0;
-            border-left: 4px solid #D6DCE0;
+            border-left: 4px solid $wasd-timeline-pending;
         }
 
         & .status:before {

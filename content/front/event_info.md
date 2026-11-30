@@ -6,7 +6,7 @@
 
 Warwick's Awesome Speedruns and Demos (WASD) is a 2-day speedrunning marathon run yearly at the University of Warwick, UK.
 
-WASD is the *largest* student-run speedrunning event in the UK, and it's now in its ***tenth*** year! WASD is back for {{ config.extra.event_year }}, kicking off on {{ config.extra.event_start_date }} at: <a target="_blank" href="{{ config.extra.campus_location_url }}">{{ config.extra.campus_location }}, University of Warwick, UK</a>!
+WASD is the *largest* student-led speedrunning event in the UK! WASD is back for {{ config.extra.event_year }}, kicking off on {{ config.extra.event_start_date }} at: <a target="_blank" href="{{ config.extra.campus_location_url }}">{{ config.extra.campus_location }}, University of Warwick, UK</a>!
 
 We'll have great fun speedrunning, spectating and commentating a whole host of games, as well as doing various silly donation incentives to spice things up more!
 

@@ -1,0 +1,15 @@
+{
+  "primary": "#FDCB03",
+  "gradient-start": "#FF9C11",
+  "accent": "#FF7411",
+  "accent-text": "#E66400",
+  "footer": "#FFBC11",
+  "shadow": "#B15F1BC4",
+  "stopwatch-primary": "#FEE404",
+  "stopwatch-tertiary": "#FDE403",
+  "surface-light": "#FAFAFA",
+  "manifest-background": "#ffffff",
+  "timeline-pending": "#D6DCE0",
+  "timeline-marker-border": "#ddd",
+  "timeline-marker-background": "#ffffff"
+}

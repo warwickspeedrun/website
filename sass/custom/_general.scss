@@ -9,7 +9,7 @@
 
 section strong,
 section a {
-  color: var(--bs-emphasis-color, $hero-text);
+  color: var(--bs-emphasis-color, $wasd-accent-text);
 }
 
 /**
@@ -18,7 +18,7 @@ section a {
     padding: 3rem 3rem;
   }
 }
-**/  
+**/
 
 section a:not(:has(i, img, svg, div)) {
   text-decoration: underline;
@@ -34,7 +34,7 @@ section a:not(:has(i, img, svg, div)) {
   color: var(--bs-body-color);
   padding: 15px 25px;
   border-radius: 60px;
-  box-shadow: -5px 5px 0 $drop-shadow;
+  box-shadow: -5px 5px 0 $wasd-shadow;
   font-weight: 500;
 }
 
@@ -48,7 +48,7 @@ section a:not(:has(i, img, svg, div)) {
   }
 
   & path.wave-tint {
-    fill: $hero-gradient-tint;
+    fill: $wasd-accent;
     opacity: 0.43;
   }
 }
@@ -63,7 +63,7 @@ section a:not(:has(i, img, svg, div)) {
   color: var(--bs-emphasis-color);
 
   border-radius: 50px;
-  box-shadow: -5px 5px 0 $drop-shadow;
+  box-shadow: -5px 5px 0 $wasd-shadow;
   font-weight: 500;
 
   text-decoration: none;
@@ -76,7 +76,7 @@ section a:not(:has(i, img, svg, div)) {
   &:hover,
   &:focus {
     filter: contrast(50%);
-    box-shadow: -5px 8px 0 $drop-shadow;
+    box-shadow: -5px 8px 0 $wasd-shadow;
     top: -3px;
   }
 

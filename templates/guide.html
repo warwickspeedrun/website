@@ -1,20 +1,9 @@
 {% extends "base.html" %}
 
-{% block title %}{% endblock title %}
 {% block header %}{% endblock header %}
 {% block main_extra %}{% endblock %}
 {% block outercontents %}
-    <nav class="navbar" aria-label="main navigation">
-        <div class="container align-items-center">
-            <div class="navbar-nav">
-                <a class="nav-link" href="{{ config.base_url | safe }}"><i class="bi bi-house-fill"></i> Front Page</a>
-                <a class="nav-link" href="{{ get_url(path='guides') }}"><i class="bi bi-bookmark-fill"></i> Guides</a>
-                <button id="dark-mode" class="nav-link ml-1" aria-label="Toggle dark mode">
-                    <span class="fs-4 icon">{{ <shortcodes.icon icon="ph-moon" /> }}</span>
-                </button>
-            </div>
-        </div>
-    </nav>
+    {{ <navigation.bar front_page={config.base_url} /> }}
 
     {% block content %}
         <section id="about" class="section">
@@ -30,7 +19,7 @@
                     {% endfor %}
 
                     {% set guides = [...guides, ...section.pages] %}
-                    
+
                     <p>We currently have {{ guides | length }} guides:</p>
                     <div class="row">
                         {% for guide in guides %}

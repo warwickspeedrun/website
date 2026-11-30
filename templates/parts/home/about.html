@@ -1,0 +1,40 @@
+<section id="about" class="section">
+    <div class="container">
+        <div>
+            <div class="content clearfix">
+                <div id="stopwatch-column" class="float-lg-end d-none d-lg-block ms-3 my-5 pt-5 pb-3">
+                    {{ <svgs.stopwatch /> }}
+                </div>
+                <h1>Warwick's Awesome Speedruns and Demos</h1>
+                <hr class="title-divider">
+                {{ <md.get_content path="front/intro.md" /> | safe }}
+            </div>
+        </div>
+
+        <div id="timeline-container">
+            {% include "parts/timeline.html" %}
+        </div>
+        <div class="logo-level">
+            <h4 class="title is-size-4">Partners</h4>
+            {{ <md.get_content path="front/partners.html" /> }}
+        </div>
+
+        {% set spon = <md.get_content path="front/sponsors.html" /> -%}
+        {% if spon | trim != "" %}
+
+        <div class="logo-level">
+            <h4 class="title is-size-4">Sponsors</h4>
+            {{ spon | safe }}
+        </div>
+        {% endif %}
+        <div class="logo-level">
+            <h4 class="title is-size-4">Supporting</h4>
+            <div class="logos">
+                <a class="opacity-hover" href="https://www.specialeffect.org.uk">
+                    <img src="{{ get_url(path='images/specialeffect.png') }}" alt="SpecialEffect" style="height: auto" />
+                </a>
+            </div>
+        </div>
+    </div>
+
+</section>

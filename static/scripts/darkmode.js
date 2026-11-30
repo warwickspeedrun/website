@@ -1,8 +1,11 @@
-// Set toggle button on load
-window.addEventListener('load', function () {
-    document.getElementById('dark-mode').addEventListener('click', () => {
-        const curr_light = localStorage.getItem("dark_mode") == "light";
-        localStorage.setItem("dark_mode", !curr_light ? "light" : "dark");
-        dark();
+document.addEventListener('DOMContentLoaded', () => {
+    document.getElementById('dark-mode')?.addEventListener('click', () => {
+        const theme = document.documentElement.getAttribute('data-bs-theme') === 'light' ? 'dark' : 'light';
+        try {
+            localStorage.setItem('dark_mode', theme);
+        } catch {
+            // make sure toggle still works when no localstorage available
+        }
+        document.documentElement.setAttribute('data-bs-theme', theme);
     });
 });

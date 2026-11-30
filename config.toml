@@ -1,3 +1,6 @@
+title = "Warwick Speedrun"
+description = "The UK's largest student-led speedrunning marathon, supporting SpecialEffect."
+
 # The URL the site will be built for
 base_url = "https://warwickspeed.run"
 
@@ -21,7 +24,7 @@ external_links_target_blank = true
 paths_keep_dates = true
 
 [extra]
-event_year = "2026"  # e.g. "2022" or "Summer 2021"
+event_year = "2026"  # numeric year
 event_start_date = "14th Feb 2026"
 subs_close_date = "31st Jan"
 sub_close_time = "2026-01-31T23:59:00Z"
@@ -37,6 +40,3 @@ website_point_of_contact = "Raven"
 website_point_link = "https://github.com/raven0034"
 
 show_schedule = true
-
-[extra.theme]
-primary = "#FDCB03"

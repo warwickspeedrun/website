@@ -1,37 +1,11 @@
-$wasd-background: #FAFAFA;
+@import "palette";
 
-$hero-gradient-end: #FDCB03;
-$hero-gradient-start: #FF9C11;
-$hero-gradient-tint: #FF7411;
-$hero-text: #E66400;
+$wasd-gradient: linear-gradient(5deg, $wasd-primary 5%, $wasd-gradient-start 70%);
 
-$where-grad-start: #FDDC03;
-$where-grad-end: #FFBC11;
-$where-text: $hero-text;
-
-$drop-shadow: #B15F1BC4;
-
-$uwcs-grey: #202429;
-$uwcs-greyer: #2F3338;
-
-$dark-purple: #FF7411;
-$purple: #FEE404;
-$pink: #FDE403;
-
-$body-bg: #FAFAFA;
-// $body-bg-dark: $uwcs-grey;
-$body-emphasis-color: $hero-text;
-$body-emphasis-color-dark: #FAFAFA;
-
-[data-bs-theme=dark] {
-    $body-color: #FAFAFA;
-}
-
-[data-bs-theme=light] {
-    $body-color: rgba(black, 0.9);
-}
-
-// $body-secondary-bg-dark: $uwcs-greyer;
+// need to set bootstrap overrides *before* importing it
+$body-bg: $wasd-surface-light;
+$body-emphasis-color: $wasd-accent-text;
+$body-emphasis-color-dark: $wasd-surface-light;
 
 @font-face {
     font-family: 'Montserrat';
@@ -45,7 +19,7 @@ $body-emphasis-color-dark: #FAFAFA;
 }
 
 $font-family-sans-serif: "Montserrat", system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-$headings-font-family: "Montserrat", system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+$headings-font-family: $font-family-sans-serif;
 
 $hr-margin-y: 1.5rem;
 $border-width: 3px;

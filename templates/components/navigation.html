@@ -1,0 +1,18 @@
+{% component navigation.bar(home: bool = false, front_page: string = "") %}
+<nav class="navbar" aria-label="main navigation">
+    <div class="container align-items-center">
+        <div class="navbar-nav">
+            {% if home %}
+            <a class="nav-link" target="_blank" href="{{ get_url(path='vods') }}"><i class="bi bi-camera-video-fill"></i> VODs</a>
+            <a class="nav-link" target="_blank" href="{{ get_url(path='discord') }}"><i class="bi bi-discord"></i> Discord</a>
+            {% else %}
+            <a class="nav-link" href="{{ front_page }}"><i class="bi bi-house-fill"></i> Front Page</a>
+            {% endif %}
+            <a class="nav-link" href="{{ get_url(path='guides') }}"><i class="bi bi-bookmark-fill"></i> Guides</a>
+            <button id="dark-mode" class="nav-link ml-1" aria-label="Toggle dark mode">
+                <span class="fs-4 icon">{{ <shortcodes.icon icon="ph-moon" /> }}</span>
+            </button>
+        </div>
+    </div>
+</nav>
+{% endcomponent navigation.bar %}

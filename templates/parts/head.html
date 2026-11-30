@@ -1,14 +1,12 @@
 <head>
     <meta charset="utf-8">
-    <title>
-        {%- block title %}{{ (resource.title or "Warwick Speedrun") | striptags | safe }}
-        {%- endblock %} - WASD {{ e.event_year }}
-    </title>
+    <title>{{ (resource.title or config.title) | striptags }} - WASD {{ e.event_year }}</title>
 
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="description" content="A student-led speedrunning marathon in the UK supporting SpecialEffect.">
+    <meta name="description" content="{{ config.description }}">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#FDCB03">
+    {% set theme = load_data(path="data/theme.json") %}
+    <meta name="theme-color" content="{{ theme.primary }}">
 
     <!-- Favicons https://realfavicongenerator.net/ -->
     <link rel="icon" type="image/png" href="{{ get_url(path='favicon-96x96.png', cachebust=true) }}" sizes="96x96">
@@ -18,48 +16,44 @@
     <meta name="apple-mobile-web-app-title" content="Warwick Speedrun">
     <link rel="manifest" href="{{ get_url(path='site.webmanifest') }}">
 
-    {# <script src="{{ get_url(path='scripts/bootstrap.bundle.min.js', cachebust=true) }}" defer></script> #}
+    {# flashbanging people is bad #}
+    <script>
+        try {
+            document.documentElement.setAttribute('data-bs-theme', localStorage.getItem('dark_mode') === 'light' ? 'light' : 'dark');
+        } catch {
+            document.documentElement.setAttribute('data-bs-theme', 'dark');
+        }
+    </script>
 
-    <link rel="preload" href="{{ get_url(path='uwcs-bootstrap.css', cachebust=true) }}" as="style" onload="this.rel='stylesheet'">
-    <link rel="preload" href="{{ get_url(path='icon-packs/bootstrap-icons.min.css', cachebust=true) }}" as="style" onload="this.rel='stylesheet'">
-    <link rel="preload" href="{{ get_url(path='icon-packs/phosphor-bold.css', cachebust=true) }}" as="style" onload="this.rel='stylesheet'">
+    {% set stylesheets = ["uwcs-bootstrap.css", "icon-packs/bootstrap-icons.min.css", "icon-packs/phosphor-bold.css"] %}
+    {% for stylesheet in stylesheets %}
+    <link rel="preload" href="{{ get_url(path=stylesheet, cachebust=true) }}" as="style" onload="this.rel='stylesheet'">
+    {% endfor %}
     <noscript>
-        <link rel="stylesheet" href="{{ get_url(path='uwcs-bootstrap.css', cachebust=true) }}">
-        <link rel="stylesheet" href="{{ get_url(path='icon-packs/bootstrap-icons.min.css', cachebust=true) }}">
-        <link rel="stylesheet" href="{{ get_url(path='icon-packs/phosphor-bold.css', cachebust=true) }}">
+        {% for stylesheet in stylesheets %}
+        <link rel="stylesheet" href="{{ get_url(path=stylesheet, cachebust=true) }}">
+        {% endfor %}
     </noscript>
 
     <script src="https://kit.fontawesome.com/549f4f1bb2.js" crossorigin="anonymous"></script>
-    <link rel="cannonical" href="{{ config.base_url | safe }}">
+    <link rel="canonical" href="{{ current_url | safe }}">
 
     <script src="{{ get_url(path='scripts/site.js', cachebust=true) }}" defer></script>
     <script src="{{ get_url(path='scripts/darkmode.js', cachebust=true) }}" defer></script>
     <script>
-        function dark () {
-            const curr_light = localStorage.getItem("dark_mode") == "light";
-            document.documentElement.setAttribute('data-bs-theme', curr_light ? "light" : "dark");
-        }
-        dark();
-    </script>
-
-    <script>
         const schedulePhase = {% if e.show_schedule %} "phase-schedule" {% else %} "phase-sub-closed" {% endif %}
-        
+
         /** Countdown timer **/
         const subCloseDate = new Date("{{ e.sub_close_time }}").getTime();
         const countDownDate = new Date("{{ e.countdown_time }}").getTime();
         const endDate = new Date("{{ e.end_time }}").getTime();
     </script>
 
-    {#<link rel="preload" as="font" type="font/woff2" href="{{ get_url(path='fonts/mulish-v13-latin-regular.woff2') }}">
-    <link as="font" type="font/woff2" href="{{ get_url(path='fonts/montserrat-v26-latin-600.woff2') }}">
-    <link rel="preload" as="font" type="font/woff2" href="{{ get_url(path='fonts/montserrat-v26-latin-normal.woff2') }}">#}
-
     {# Open Graph #}
     <meta property="og:title" content="Warwick Speedrunning {{ e.event_year }}">
-    <meta property="og:description" content="A student-led speedrunning marathon in the UK supporting SpecialEffect.">
+    <meta property="og:description" content="{{ config.description }}">
     <meta property="og:url" content="{{ current_url | safe }}">
-    <meta property="og:image" content="{{ get_url(path='bg-16-9.png') }}">
+    <meta property="og:image" content="{{ get_url(path='images/og-avatar.png') }}">
     <meta property="og:locale" content="en_GB">
     <meta name="keywords" content="Speedrunning, Warwick, Speedrun, Charity, SpecialEffect, UK, UWCS, Computing, University, Computer Science, Warwick, University of Warwick Computing Society, Programming, Gaming, Coding">
 

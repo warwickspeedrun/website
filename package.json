@@ -1,5 +1,10 @@
 {
   "devDependencies": {
     "purgecss": "8.0.0"
+  },
+  "scripts": {
+    "theme": "node scripts/sync-theme.cjs",
+    "theme:check": "node scripts/sync-theme.cjs --check",
+    "serve": "npm run theme && zola serve"
   }
 }
