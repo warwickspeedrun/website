@@ -1,6 +1,6 @@
 // Allows flexbox elements to be hidden
 [hidden] {
-  display: none;
+  display: none !important;
 }
 
 #main {
@@ -11,14 +11,6 @@ section strong,
 section a {
   color: var(--bs-emphasis-color, $wasd-accent-text);
 }
-
-/**
-@include media-breakpoint-up(md) {
-  .section {
-    padding: 3rem 3rem;
-  }
-}
-**/
 
 section a:not(:has(i, img, svg, div)) {
   text-decoration: underline;
@@ -105,7 +97,6 @@ hr {
   border-top-width: 5px !important;
   margin-bottom: 2em;
   border-color: var(--bs-body-color);
-  //border-color: rgba(white, 0.8);
 }
 
 img,

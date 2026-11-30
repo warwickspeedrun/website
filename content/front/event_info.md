@@ -20,17 +20,17 @@ To date, we have raised over {{ config.extra.money_raised }}!
 <div class="col-lg-6">
 <div class="content backing">
 
-<h4 class="title is-size-4">When?</h4>
+<h4>When?</h4>
 
 WASD {{ config.extra.event_year }} begins on **{{ config.extra.event_start_date }}**.
 
 WASD submissions close on **{{ config.extra.subs_close_date }}**, with the schedule being released around **{{ config.extra.schedule_release_date }}**.
 
-<h4 class="title is-size-4">Where?</h4>
+<h4>Where?</h4>
 
 WASD {{ config.extra.event_year }} will be held on campus, as well as streamed live on the WASD [Twitch channel](https://warwickspeed.run/twitch).
 
-<h4 class="title is-size-4">Who?</h4>
+<h4>Who?</h4>
 
 WASD is primarily ran by the [University of Warwick Computing Society](https://uwcs.co.uk). You can get in contact with us by [email](mailto:contact@warwickspeed.run) or on [Discord](/discord).
 

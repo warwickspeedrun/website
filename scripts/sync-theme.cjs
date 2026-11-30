@@ -5,10 +5,12 @@ const root = path.resolve(__dirname, '..');
 const theme = JSON.parse(fs.readFileSync(path.join(root, 'data/theme.json'), 'utf8'));
 const check = process.argv.includes('--check');
 
-function sync(file, content) {
+function sync(file, content, { optional = false } = {}) {
     const target = path.join(root, file);
 
     if (check) {
+        // generated sass not in vc
+        if (optional && !fs.existsSync(target)) return;
         if (!fs.existsSync(target) || fs.readFileSync(target, 'utf8') !== content) {
             console.error(`${file} is out of date; run npm run theme`);
             process.exitCode = 1;
@@ -27,7 +29,7 @@ for (const [name, value] of Object.entries(theme)) {
 }
 
 sync('sass/_palette.scss', '// Auto-generated from theme.json using npm run theme\n' +
-    Object.entries(theme).map(([name, value]) => `$wasd-${name}: ${value};`).join('\n') + '\n');
+    Object.entries(theme).map(([name, value]) => `$wasd-${name}: ${value};`).join('\n') + '\n', { optional: true });
 
 const manifest = {
     name: 'Warwick Speedrun',

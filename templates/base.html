@@ -11,7 +11,12 @@
         {% include "parts/head.html" %}
     {% endblock %}
 
-    <body class="min-vh-100 viewport-width-100 vstack">
+    <body class="min-vh-100 viewport-width-100 vstack"
+        data-submissions-open="{{ e.submissions_open_time }}"
+        data-submissions-close="{{ e.sub_close_time }}"
+        data-event-start="{{ e.countdown_time }}"
+        data-event-end="{{ e.end_time }}"
+        data-schedule-published="{% if e.show_schedule %}true{% else %}false{% endif %}">
         <div id="main" class="{% block main_extra %}bg-body px-3{% endblock %}">
             {% block outercontents %}
             <article id="content">

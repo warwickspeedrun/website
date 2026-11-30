@@ -16,15 +16,14 @@
         box-sizing: content-box;
     }
 
-    // Kinda cursed, default state is happened, js sets a complete elem, as a threshold
-    // Set all to right as normal (how general sibling combinator works)
+    // ev controller assigns state per milestone
     & .status {
         display: flex;
         justify-content: center;
         position: relative;
-        // transition: all 200ms ease-in;
+
         padding: 20px 10px;
-        border-top: 4px solid $wasd-accent;
+        border-top: 4px solid $wasd-timeline-pending;
         text-align: center;
     }
 
@@ -38,16 +37,14 @@
         position: absolute;
         top: -15px;
         left: calc(50% - 12.5px);
-        // transition: all 200ms ease-in;
-        background-color: $wasd-accent;
-        border: none;
+
+        background-color: $wasd-timeline-marker-background;
     }
 
-    & .tl-elem.complete {
+    & .tl-elem[data-state="past"],
+    & .tl-elem[data-state="current"] {
         & .status {
-            border-top: 4px solid;
-            border-image: linear-gradient(to right, $wasd-accent 50%, $wasd-timeline-pending 50%) 100% 1;
-            border-bottom: 0;
+            border-color: $wasd-accent;
         }
 
         & .status:before {
@@ -56,16 +53,8 @@
         }
     }
 
-    & .tl-elem.complete~.tl-elem {
-        & .status {
-            border-top: 4px solid $wasd-timeline-pending;
-        }
-
-        & .status:before {
-            background-color: $wasd-timeline-marker-background;
-            border: 4px solid $wasd-timeline-marker-border;
-            // transition: all 200ms ease-in;
-        }
+    & .tl-elem[data-state="current"] .status {
+        border-image: linear-gradient(to right, $wasd-accent 50%, $wasd-timeline-pending 50%) 100% 1;
     }
 }
 
@@ -92,7 +81,7 @@
         }
 
         & .tl-elem {
-            // transition: all 200ms ease-in;
+
             width: inherit;
             display: flex;
             flex-direction: row;
@@ -101,27 +90,18 @@
 
         .tl-elem .status {
             border-top: 0;
-            border-left: 4px solid $wasd-accent;
+            border-left: 4px solid $wasd-timeline-pending;
             padding-left: 30px;
         }
 
-        .tl-elem.complete .status {
-            border-top: 0;
-            border-left: 4px solid;
-            border-right: 0;
-            border-image: none;
+        & .tl-elem[data-state="current"] .status {
             border-image: linear-gradient(to bottom, $wasd-accent 50%, $wasd-timeline-pending 50%) 1 100%;
-        }
-
-        & .tl-elem.complete~.tl-elem .status {
-            border-top: 0;
-            border-left: 4px solid $wasd-timeline-pending;
         }
 
         & .status:before {
             left: -14.5px;
             top: calc(50% - 12.5px);
-            // transition: all 200ms ease-in;
+
             z-index: 5;
         }
     }

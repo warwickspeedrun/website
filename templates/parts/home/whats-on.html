@@ -1,19 +1,19 @@
 <section id="whats-on" class="section">
     <div class="container">
-        <h1 class="title is-size-2">What's On</h1>
+        <h1>What's On</h1>
         <hr class="title-divider">
         <div class="content">
             <p>
-            WASD {{ e.event_year }} will be held in-person, so come along and support the runners!</p>
+            WASD is held in-person, so come along and support the runners!</p>
         </div>
         <div class="whats-on-wrapper">
             {{ <md.get_content path="front/whats_on.md" /> | safe }}
         </div>
 
-        <div class="phase-sub">
-            <div class="columns" id="signupBottom">
-                <div class="column is-8 is-offset-2">
-                    <div class="content has-text-centered">
+        <div data-phase="sub" hidden>
+            <div class="row justify-content-center mt-4">
+                <div class="col-lg-8">
+                    <div class="content text-center">
                         <p>Want to take part in WASD {{ e.event_year }}? <strong>Submit a run!</strong></p>
                         <p><a target="_blank" href="{{ get_url(path='signup') }}" class="button fs-5 sign-up">Sign up</a></p>
                         <p><small>Sign ups close on {{ e.subs_close_date }}.</small></p>

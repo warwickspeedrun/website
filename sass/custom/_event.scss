@@ -1,5 +1,5 @@
 .event-wrapper {
-  background-image: url('/images/event-bg.png?v=2026'), $wasd-gradient;
+  background-image: var(--wasd-event-image, url('/images/event-bg.png')), $wasd-gradient;
   background-size: cover;
   background-position: center;
 
@@ -68,12 +68,5 @@
       border-color: rgba(black, 0.9) !important;
     }
 
-    & .columns {
-      align-items: stretch;
-
-      & .content {
-        height: 100%;
-      }
-    }
   }
 }

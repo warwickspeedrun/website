@@ -26,24 +26,4 @@
     }
   }
 
-  & #whats-on {
-    & hr.title-divider {
-      border-color: rgba(white, 0.8);
-    }
-
-    & .whats-on-row {
-      margin-bottom: 1em;
-    }
-  }
-
-  & .bst-header,
-  & .bst-time {
-    display: none;
-  }
-}
-
-.how-to {
-  .content.backing {
-    margin: 0;
-  }
 }

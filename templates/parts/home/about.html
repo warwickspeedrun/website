@@ -15,7 +15,7 @@
             {% include "parts/timeline.html" %}
         </div>
         <div class="logo-level">
-            <h4 class="title is-size-4">Partners</h4>
+            <h4>Partners</h4>
             {{ <md.get_content path="front/partners.html" /> }}
         </div>
 
@@ -23,12 +23,12 @@
         {% if spon | trim != "" %}
 
         <div class="logo-level">
-            <h4 class="title is-size-4">Sponsors</h4>
+            <h4>Sponsors</h4>
             {{ spon | safe }}
         </div>
         {% endif %}
         <div class="logo-level">
-            <h4 class="title is-size-4">Supporting</h4>
+            <h4>Supporting</h4>
             <div class="logos">
                 <a class="opacity-hover" href="https://www.specialeffect.org.uk">
                     <img src="{{ get_url(path='images/specialeffect.png') }}" alt="SpecialEffect" style="height: auto" />

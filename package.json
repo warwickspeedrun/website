@@ -5,6 +5,11 @@
   "scripts": {
     "theme": "node scripts/sync-theme.cjs",
     "theme:check": "node scripts/sync-theme.cjs --check",
-    "serve": "npm run theme && zola serve"
+    "serve": "npm run sync && zola serve",
+    "event": "node scripts/sync-event.cjs",
+    "event:check": "node scripts/sync-event.cjs --check",
+    "sync": "npm run theme && npm run event",
+    "test": "node --test",
+    "check": "npm run theme:check && npm run event:check && npm test"
   }
 }

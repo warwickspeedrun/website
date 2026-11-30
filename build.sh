@@ -3,7 +3,7 @@ set -eu
 
 cd "$(dirname "$0")"
 
-npm run theme
+npm run sync
 
 echo "Building draft..."
 ./bin/zola build --drafts --base-url https://draft.warwickspeed.run --output-dir ./draft/public --force

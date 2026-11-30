@@ -8,7 +8,7 @@
     {% block content %}
         <section id="about" class="section">
             <div class="container">
-                <h1 class="title is-size-2">WASD {{ e.event_year }} {% if resource.title %}{{"- " ~ resource.title }}{% endif %}</h1>
+                <h1>WASD {{ e.event_year }} {% if resource.title %}{{"- " ~ resource.title }}{% endif %}</h1>
                 {{ resource.content | safe }}
                 <!--Note slight limitation is it's a pain to do a sort by weight on an array of mixed sections and pages-->
                 {% if section %}

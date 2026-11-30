@@ -8,27 +8,30 @@
                 <div class="descriptor-box">
                     <div class="backing">
                         <p>The largest student-led speedrunning marathon in the UK, supporting <a target="_blank" href="https://specialeffect.org.uk">SpecialEffect</a>.</p>
-                        <p class="phase-before"><strong>WASD {{ e.event_year }}</strong> starts on <strong>{{ e.event_start_date }}</strong>.</p>
-                        <span class="phase-sub"> <br><strong>Submissions close</strong> on <strong>{{ e.subs_close_date }}</strong> in <span id="countdown"><!-- Filled in by site.js, shows countdown to sub close or event start, blank otherwise --></span>.</span>
-                        <p class="phase-sub"><b>Want to take part?</b> Run submissions now open!</p>
-                        <p class="phase-sub-closed" hidden>Submissions are now closed, schedule will follow shortly.</p>
-                        <p class="phase-schedule" hidden>Visit us at {{ e.campus_location }} or on <a target="_blank" href="{{ get_url(path='twitch') }}">Twitch</a></p>
-                        <p class="phase-schedule" hidden>Our <a target="_blank" href="{{ get_url(path='schedule') }}">schedule</a> has been released!</p>
-                        <p class="phase-during" hidden>WASD is now <strong><a target="_blank" href="{{ get_url(path='twitch') }}">live on Twitch</a></strong>!</p>
-                        <p class="phase-during" hidden>Donate <strong><a target="_blank" href="{{ get_url(path='donate') }}"> on Tiltify!</a></strong>!</p>
-                        <p class="phase-after" hidden><strong>WASD {{ e.event_year }} has finished!</strong> Thanks for supporting us and SpecialEffect!</p>
-                        <p class="phase-after" hidden>More info on WASD {{ e.event_year | int + 1}} will be released soon ...</p>
+                        <p data-phase="upcoming sub sub-closed schedule" hidden><strong>WASD {{ e.event_year }}</strong> starts on <strong>{{ e.event_start_date }}</strong>.</p>
+                        <p data-phase="upcoming" hidden>Submissions open on <strong>{{ e.submissions_open_date }}</strong> in <strong data-countdown></strong>.</p>
+                        <p data-phase="sub" hidden><strong>Submissions close</strong> on <strong>{{ e.subs_close_date }}</strong> in <strong data-countdown></strong>.</p>
+                        <p data-phase="sub" hidden><b>Want to take part?</b> Run submissions now open!</p>
+                        <p data-phase="sub-closed" hidden>Submissions are now closed, schedule will follow shortly.</p>
+                        <p data-phase="sub-closed schedule" hidden>WASD starts in <strong data-countdown></strong>.</p>
+                        <p data-phase="schedule" hidden>Visit us at {{ e.campus_location }} or on <a target="_blank" href="{{ get_url(path='twitch') }}">Twitch</a></p>
+                        <p data-phase="schedule" hidden>Our <a target="_blank" href="{{ get_url(path='schedule') }}">schedule</a> has been released!</p>
+                        <p data-phase="during" hidden>WASD is now <strong><a target="_blank" href="{{ get_url(path='twitch') }}">live on Twitch</a></strong>!</p>
+                        <p data-phase="during" hidden>Donate <strong><a target="_blank" href="{{ get_url(path='donate') }}">on Tiltify!</a></strong></p>
+                        <p data-phase="after" hidden><strong>WASD {{ e.event_year }} has finished!</strong> Thanks for supporting us and SpecialEffect!</p>
+                        <p data-phase="after" hidden>More info on WASD {{ e.event_year | int + 1 }} will be released soon ...</p>
+                        <noscript><p><strong>WASD {{ e.event_year }}</strong> &middot; <strong>{{ e.event_date_range }}</strong></p><p>For the latest event updates, visit our <a href="{{ get_url(path='discord') }}">Discord</a>.</p></noscript>
                     </div>
                 </div>
                 <div class="buttons">
-                    <a class="phase-sub button fs-5" target="_blank" href="{{ get_url(path='signup') }}">Sign up</a>
-                    <a class="phase-sub button fs-5" href="{{ get_url(path='howto') }}">How To</a>
-                    <a class="phase-sub phase-sub-closed button fs-5" href="{{ get_url(path='contribute') }}">Contribute</a>
-                    <a class="phase-schedule phase-during button fs-5" href="{{ get_url(path='schedule') }}" hidden>See the Schedule!</a>
-                    <a class="phase-sub-closed phase-schedule button fs-5" href="{{ get_url(path='guides/runner') }}" hidden>Runners Guide</a>
-                    <a class="phase-sub-closed phase-schedule button fs-5" href="{{ get_url(path='guides/travel') }}" hidden>Travel Guide</a>
-                    <a class="phase-during button fs-5" href="{{ get_url(path='twitch') }}" hidden>Watch Us!</a>
-                    <a class="phase-during button fs-5" href="{{ get_url(path='donate') }}" hidden>Donate</a>
+                    <a class="button fs-5" data-phase="sub" target="_blank" href="{{ get_url(path='signup') }}" hidden>Sign up</a>
+                    <a class="button fs-5" data-phase="sub" href="{{ get_url(path='howto') }}" hidden>How To</a>
+                    <a class="button fs-5" data-phase="sub sub-closed" href="{{ get_url(path='contribute') }}" hidden>Contribute</a>
+                    <a class="button fs-5" data-phase="schedule during" data-requires-schedule href="{{ get_url(path='schedule') }}" hidden>See the Schedule!</a>
+                    <a class="button fs-5" data-phase="sub-closed schedule" href="{{ get_url(path='guides/runner') }}" hidden>Runners Guide</a>
+                    <a class="button fs-5" data-phase="sub-closed schedule" href="{{ get_url(path='guides/travel') }}" hidden>Travel Guide</a>
+                    <a class="button fs-5" data-phase="during" href="{{ get_url(path='twitch') }}" hidden>Watch Us!</a>
+                    <a class="button fs-5" data-phase="during" href="{{ get_url(path='donate') }}" hidden>Donate</a>
                 </div>
             </div>
         </div>

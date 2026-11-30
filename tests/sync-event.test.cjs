@@ -1,0 +1,36 @@
+const { test } = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const os = require('node:os');
+const path = require('node:path');
+const { spawnSync } = require('node:child_process');
+const root = path.resolve(__dirname, '..');
+
+test('event generator handles BST, cross-year labels, redirects and drift', t => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'wasd-event-'));
+    t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
+    for (const folder of ['scripts', 'data']) fs.mkdirSync(path.join(dir, folder));
+    for (const file of ['scripts/sync-event.cjs', 'data/event.json', 'config.toml', 'redirects.conf']) fs.copyFileSync(path.join(root, file), path.join(dir, file));
+    const run = (...args) => spawnSync(process.execPath, [path.join(dir, 'scripts/sync-event.cjs'), ...args], { encoding: 'utf8' });
+    const eventPath = path.join(dir, 'data/event.json');
+    const event = JSON.parse(fs.readFileSync(eventPath));
+    assert.equal(run('--check').status, 0);
+    Object.assign(event, { year: 2027, submissions_open_at: '2026-12-02T12:00:00Z', submissions_close_at: '2027-02-19T23:59:00Z', starts_at: '2027-03-20T10:00:00Z', ends_at: '2027-03-21T20:00:00Z', schedule_expected_on: '2027-02-22', schedule_published: false });
+    event.links.signup = 'https://example.org/new-event';
+    fs.writeFileSync(eventPath, JSON.stringify(event));
+    assert.notEqual(run('--check').status, 0);
+    const result = run();
+    assert.equal(result.status, 0, result.stderr);
+    const config = fs.readFileSync(path.join(dir, 'config.toml'), 'utf8');
+    const redirects = fs.readFileSync(path.join(dir, 'redirects.conf'), 'utf8');
+    assert.match(config, /submissions_open_date = "2nd Dec 2026"/);
+    assert.match(config, /event_start_date = "20th Mar 2027"/);
+    assert.match(config, /event_date_range = "20-21st Mar"/);
+    assert.match(config, /show_schedule = false/);
+    assert.match(redirects, /return 302 "https:\/\/example.org\/new-event"/);
+    assert.match(redirects, /return 301 https:\/\/discord.gg\//);
+    assert.equal(run('--check').status, 0);
+    event.ends_at = event.starts_at;
+    fs.writeFileSync(eventPath, JSON.stringify(event));
+    assert.notEqual(run().status, 0);
+});

@@ -31,9 +31,14 @@ jobs:
 
       - name: Setup Node
         uses: actions/setup-node@v7
+        with:
+          node-version: "22"
 
       - name: Install PurgeCSS per package-lock
         run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: Check generated files and event tests
+        run: npm run check
 
       - name: Build site
         run: sh ./build.sh
