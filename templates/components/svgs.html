@@ -1,5 +1,5 @@
 {% component svgs.icon(name) -%}
-    <svg class="bi" aria-hidden="true" focusable="false"><use href="/icon-packs/bootstrap-icons-1.13.2.svg#{{ name }}"/></svg>
+    <svg class="bi" aria-hidden="true" focusable="false"><use href="/icon-packs/bootstrap-icons-1.13.2.svg?h={{ get_hash(path="icon-packs/bootstrap-icons-1.13.2.svg", sha_type=256, base64=false) }}#{{ name }}"/></svg>
 {%- endcomponent svgs.icon %}
 
 {% component svgs.stopwatch() %}
