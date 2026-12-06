@@ -46,7 +46,7 @@
       "id": "oengus-24270",
       "unlisted": false,
       "game": "Super Mario 3D World + Bowser's Fury",
-      "category": "Super Mario 3D World - Any%",
+      "category": "Any%",
       "runners": [
         "Podz"
       ],
@@ -139,7 +139,7 @@
       "id": "oengus-24276",
       "unlisted": false,
       "game": "Portal 2",
-      "category": "Inbounds No SLA",
+      "category": "Inbounds (No SLA)",
       "runners": [
         "Fridge"
       ],
@@ -159,7 +159,7 @@
       "id": "oengus-24670",
       "unlisted": false,
       "game": "Celeste",
-      "category": "Any% Race",
+      "category": "Any% (Race)",
       "runners": [
         "Smol_Panda",
         "OblivionWing"
@@ -179,7 +179,7 @@
       "id": "oengus-24281",
       "unlisted": true,
       "game": "Dokapon Kingdom",
-      "category": "Any% w/o AI",
+      "category": "Any% (w/o AI)",
       "runners": [
         "miss_oranje_disco_dancer"
       ],
@@ -234,7 +234,7 @@
       "id": "oengus-24284",
       "unlisted": false,
       "game": "SuperTux",
-      "category": "Any% v0.5.1 Forest",
+      "category": "Any% (v0.5.1 Forest)",
       "runners": [
         "Servalot"
       ],

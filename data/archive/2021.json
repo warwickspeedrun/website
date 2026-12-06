@@ -118,7 +118,7 @@
       "id": "oengus-4945",
       "unlisted": false,
       "game": "Quake II",
-      "category": "Easy Any%",
+      "category": "Any% (Easy)",
       "runners": [
         "blurael"
       ],
@@ -136,7 +136,7 @@
       "id": "oengus-4946",
       "unlisted": false,
       "game": "Devil May Cry",
-      "category": "Any% Normal",
+      "category": "Any% (Normal)",
       "runners": [
         "SpenceSpeedruns"
       ],
@@ -154,7 +154,7 @@
       "id": "oengus-4948",
       "unlisted": false,
       "game": "Vision Soft Reset",
-      "category": "100% - True Ending",
+      "category": "100% (True Ending)",
       "runners": [
         "Jahva"
       ],
@@ -170,7 +170,7 @@
       "id": "oengus-4949",
       "unlisted": false,
       "game": "Furi",
-      "category": "Speedrun Mode, Legacy",
+      "category": "Speedrun Mode (Legacy)",
       "runners": [
         "jai_"
       ],
@@ -204,7 +204,7 @@
       "id": "oengus-4951",
       "unlisted": false,
       "game": "Shadow of the Tomb Raider",
-      "category": "Glitched Any%",
+      "category": "Any% (Glitched)",
       "runners": [
         "zed0"
       ],
@@ -256,7 +256,7 @@
       "id": "oengus-4953",
       "unlisted": false,
       "game": "Sonic the Hedgehog 2",
-      "category": "Sonic - Beat the Game",
+      "category": "Beat the Game (Sonic)",
       "runners": [
         "liam122221"
       ],
@@ -275,7 +275,7 @@
       "id": "oengus-4956",
       "unlisted": false,
       "game": "SCP: Containment Breach v1.3.11",
-      "category": "Any% w/o Oob (GBE1)",
+      "category": "Any% (No OoB, GBE1)",
       "runners": [
         "blurael"
       ],
@@ -293,7 +293,7 @@
       "id": "oengus-4957",
       "unlisted": false,
       "game": "Doom 2016",
-      "category": "100% Classic",
+      "category": "100% (Classic)",
       "runners": [
         "danejerus"
       ],
@@ -309,7 +309,7 @@
       "id": "oengus-4958",
       "unlisted": false,
       "game": "Super Mario Galaxy",
-      "category": "Any% [Luigi]",
+      "category": "Any% (Luigi)",
       "runners": [
         "Podz"
       ],
