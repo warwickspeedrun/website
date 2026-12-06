@@ -6,10 +6,9 @@
     {% set archive_url = "/archive/" %}
     <main id="archive-main" class="container archive-shell py-4" tabindex="-1">
         <p><a href="{{ archive_url }}">{{ <svgs.icon name="arrow-left" /> }} Back to the archive</a></p>
-        <header class="archive-header archive-header--summary">
+        <header class="archive-header">
             <h1>{{ section.title }}</h1>
             {{ section.content | safe }}
-            {{ <archive.summary items={[["Total runs & demos", stats.completed]]} /> }}
         </header>
         <nav class="archive-jumps" aria-label="Statistics sections">
             <p>On this page:</p>
@@ -17,6 +16,8 @@
                 <li><a href="#participation">Runs by edition</a></li>
                 <li><a href="#runners">Runner participation</a></li>
                 <li><a href="#games">Games</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#platforms">Platforms</a></li>
                 <li><a href="#commentary">Commentary</a></li>
                 <li><a href="#fundraising">Fundraising by edition</a></li>
             </ul>
@@ -38,6 +39,16 @@
         <div class="archive-section-heading" id="games" tabindex="-1"><h2>Most frequently run games</h2></div>
 
         {% set rows = stats.games %}
+        {% include "parts/archive/ranking.html" %}
+
+        <div class="archive-section-heading" id="categories" tabindex="-1"><h2>Most frequently run categories</h2></div>
+
+        {% set rows = stats.categories %}
+        {% include "parts/archive/ranking.html" %}
+
+        <div class="archive-section-heading" id="platforms" tabindex="-1"><h2>Most frequently used platforms</h2></div>
+
+        {% set rows = stats.platforms %}
         {% include "parts/archive/ranking.html" %}
 
         <div class="archive-section-heading" id="commentary" tabindex="-1"><h2>Commentary credits</h2></div>

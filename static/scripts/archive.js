@@ -6,6 +6,7 @@ const exactFilters = {
     edition: run => [run.edition],
     platform: run => [run.platform],
     game: run => [run.game],
+    category: run => [run.category],
     runner: run => run.runners,
     commentator: run => run.commentators
 };
@@ -19,7 +20,7 @@ function filterValue(key, value) {
 function matchesFilters(run, filters, terms) {
     if (!filterKeys.every(key => !filters[key] || exactFilters[key](run).some(value => filterValue(key, value) === filters[key]))) return false;
     if (!terms.length) return true;
-    run.searchText ??= normaliseSearch([run.editionTitle, run.game, run.element.querySelector(".archive-category")?.textContent, run.runners.join(", "), run.platform, run.element.textContent].join(" "));
+    run.searchText ??= normaliseSearch([run.editionTitle, run.game, run.category, run.runners.join(", "), run.platform, run.element.textContent].join(" "));
     return terms.every(term => run.searchText.includes(term));
 }
 
@@ -69,6 +70,7 @@ function initArchive(root) {
             edition: element.dataset.editionId,
             editionTitle: element.dataset.edition,
             game: run.dataset.game || "",
+            category: run.querySelector(".archive-category")?.textContent || "",
             runners: [...run.querySelectorAll("[data-runner-name]")].map(name => name.textContent),
             commentators: [...run.querySelectorAll("[data-commentator-name]")].map(name => name.textContent),
             platform: run.dataset.platform || "",
@@ -108,7 +110,7 @@ function initArchive(root) {
             control.value = [...control.options].some(option => option.value === initial[key]) ? initial[key] : "";
         }
 
-        if (advanced && controls.some(([key, control]) => ["game", "runner", "commentator"].includes(key) && control.value)) advanced.open = true;
+        if (advanced && controls.some(([key, control]) => ["game", "category", "runner", "commentator"].includes(key) && control.value)) advanced.open = true;
     }
 
     let eligible = [];

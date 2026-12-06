@@ -16,7 +16,7 @@
                 <a class="button archive-action" href="/archive/incentives/">{{ <svgs.icon name="gift" /> }} Incentives &amp; extras</a>
                 {{ <archive.external_action url="https://www.youtube.com/@WarwickSpeedrun" label="YouTube channel" icon="youtube" /> }}
             </div>
-            {{ <archive.summary items={[["Event editions", stats.editions], ["Archived runs", stats.summary.runs], ["Unique games", stats.summary.games], ["Unique runners", stats.summary.runners]]} /> }}
+            {{ <archive.summary items={[["Event editions", stats.editions], ["Archived runs", stats.summary.runs], ["Unique runners", stats.summary.runners], ["Unique games", stats.summary.games], ["Unique categories", stats.summary.categories], ["Unique platforms", stats.summary.platforms]]} /> }}
         </header>
 
         {% set highlight_scroll = false %}

@@ -11,7 +11,7 @@ function bars(rows, key) {
 function rankings(runs, field, query) {
     const counts = new Map();
     for (const { run, edition } of runs) {
-        const names = new Map((field === "game" ? [run.game] : run[field] || []).map(name => [normalise(name), name]));
+        const names = new Map([run[field]].flat().filter(Boolean).map(name => [normalise(name), name]));
         for (const [key, name] of names) {
             if (field === "commentators" && key === "??") continue;
             if (!counts.has(key)) counts.set(key, { name, count: 0, editions: new Set(), query: `${query}=${encodeURIComponent(key)}` });
@@ -40,15 +40,16 @@ function calculate(editions) {
     const known = annual.filter(e => e.fundraising_applicable && e.raised_pence != null);
     const runs = chronological.flatMap(e => e.runs);
     return {
-        summary: { ...summary(runs), games: new Set(runs.map(run => normalise(run.game))).size },
+        summary: { ...summary(runs), games: new Set(runs.map(run => normalise(run.game))).size, categories: new Set(runs.map(run => run.category).filter(Boolean).map(normalise)).size, platforms: new Set(runs.map(run => run.platform).filter(Boolean).map(normalise)).size },
         edition_summaries: chronological.map(e => ({ id: e.id, ...summary(e.runs), timed: e.runs.filter(run => run.final_time).length })),
-        completed: completed.length,
         fundraising_total: known.length ? money(known.reduce((sum,e) => sum + e.raised_pence,0)) : null,
         editions: annual.length,
         fundraising: bars(annual, "raised_pence").map(({ title, raised, fundraising_applicable, percent }) => ({ title, raised, fundraising_applicable, percent })),
         participation: bars(annual, "count").map(({ title, count, percent }) => ({ title, count, percent })),
         runners: rankings(completed, "runners", "runner"),
         games: rankings(completed, "game", "game"),
+        categories: rankings(completed, "category", "category"),
+        platforms: rankings(completed, "platform", "platform"),
         commentators: rankings(completed, "commentators", "commentator")
     };
 }
@@ -66,4 +67,7 @@ function main() {
     console.log(`Generated archive statistics for ${editions.length} editions`);
 }
 
-try { main(); } catch (e) { console.error(e.message); process.exitCode = 1; }
+if (require.main === module) {
+    try { main(); } catch (e) { console.error(e.message); process.exitCode = 1; }
+}
+module.exports = { calculate };
