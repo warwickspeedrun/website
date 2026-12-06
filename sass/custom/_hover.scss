@@ -1,52 +1,34 @@
-// 75% Opacity -> 100% at hover
+// 75% opacity -> 100% at hover
 .opacity-hover {
     opacity: 75%;
     transition: opacity .25s;
 
-    &:hover {
+    &:hover, &:focus-visible {
         opacity: 100%;
     }
 }
 
-// 50% Opacity -> 75% at hover
+// 50% opacity -> 75% at hover
 .low-opacity-hover {
     opacity: 50%;
     transition: opacity .25s;
 
-    &:hover {
+    &:hover, &:focus-visible {
         opacity: 75%;
     }
 }
 
-// Silhouette makes the image solid white/black
-[data-bs-theme="light"] .silhouette,
-[data-bs-theme="dark"] .silhouette.inv {
+// silhouette makes the image solid white/black
+[data-bs-theme="light"] .silhouette > :is(img, svg) {
     filter: brightness(0);
     -webkit-filter: brightness(0);
 }
 
-[data-bs-theme="dark"] .silhouette,
-[data-bs-theme="light"] .silhouette.inv {
+[data-bs-theme="dark"] .silhouette > :is(img, svg) {
     filter: brightness(0) invert(1);
     -webkit-filter: brightness(0) invert(1);
 }
 
-// White hover combines opacity hover and silhoutte 
-.white-hover {
-    transition: all 0.25s;
-}
-
-.white-hover:hover {
-    filter: none;
-    -webkit-filter: none;
-    opacity: 100%;
-}
-
-// Greyish primary text colour -> pure white/black on hover
-.link-card {
-    transition: color .25s;
-}
-
-.link-card:hover {
-    @extend .text-body-emphasis;
+@media (prefers-reduced-motion: reduce) {
+  .opacity-hover, .low-opacity-hover { transition: none; }
 }

@@ -1,61 +1,30 @@
+{% component svgs.icon(name) -%}
+    <svg class="bi" aria-hidden="true" focusable="false"><use href="/icon-packs/bootstrap-icons-1.13.2.svg#{{ name }}"/></svg>
+{%- endcomponent svgs.icon %}
+
 {% component svgs.stopwatch() %}
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 366 293">
-    <g fill="none" fill-rule="evenodd">
-        <circle class="body-stroke" cx="234" cy="161" r="128" stroke-width="7"/>
-        <circle class="body-stroke" cx="234" cy="161" r="103" stroke-width="7"/>
-        <rect class="body-stroke" width="50" height="20" x="209" y="3" stroke-width="5" rx="4"/>
-        <path class="body-stroke"  stroke-linecap="square" stroke-width="5" d="M222.5 25v8M246.5 25v8"/>
-        <path class="body-stroke"  stroke-linecap="round" stroke-width="5" d="M234.5 58v20"/>
-        <path class="tertiary-stroke" id="stopwatch-hand" stroke-linecap="round" stroke-width="7" d="M234.5 91v70"/>
-        <circle class="tertiary-stroke background-fill" cx="234" cy="161" r="15" stroke-width="7"/>
-        <path class="body-stroke"  stroke-linecap="round" stroke-width="5" d="M234.5 244v20M317 161h20M131.5 161h20"/>
-        <path class="body-stroke"  stroke-width="5"
-              d="M314.0000007 59.60660186l5.55583903-5.55583903c3.3671751-3.3671751 8.5862966-1.51522878 15.65736441 5.55583903 7.07106781 7.07106781 8.92301413 12.2901893 5.55583903 15.6573644l-5.55583903 5.55583903-21.21320343-21.21320343z"/>
-        <path class="primary-stroke" stroke-linecap="round" stroke-width="10" d="M93.5 141H61"/>
-        <path class="secondary-stroke" stroke-linecap="round" stroke-width="10" d="M93.5 181H82.8680706"/>
-        <path class="primary-stroke" stroke-linecap="round" stroke-width="10"
-              d="M67.5 181H47.25M98.5 121H67.2361411M98.5 201H71.7077562"/>
-        <path class="secondary-stroke" stroke-linecap="round" stroke-width="10" d="M46.5 141H38"/>
-        <path class="primary-stroke" stroke-linecap="round" stroke-width="10" d="M106.5 101h-3"/>
-        <path class="secondary-stroke" stroke-linecap="round" stroke-width="10" d="M106.5 221h-3"/>
-        <path class="primary-stroke" stroke-linecap="round" stroke-width="10" d="M92.5 161H28.2692099"/>
-        <path class="tertiary-stroke" stroke-linecap="round" stroke-width="10" d="M122 253H48"/>
-        <path class="tertiary-stroke" stroke-linecap="round" stroke-width="10" d="M63 221H25M83 101H63M9.79126393 161H5"/>
-        <path class="tertiary-stroke" stroke-linecap="round" stroke-width="10" d="M147 49h-43"/>
-        <path class="tertiary-stroke" stroke-linecap="round" stroke-width="10" d="M84 49H66"/>
-    </g>
-</svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 366 293">
+        <g fill="none" fill-rule="evenodd">
+            <circle class="body-stroke" cx="234" cy="161" r="128" stroke-width="7"/>
+            <circle class="body-stroke" cx="234" cy="161" r="103" stroke-width="7"/>
+            <rect class="body-stroke" width="50" height="20" x="209" y="3" stroke-width="5" rx="4"/>
+            <path class="body-stroke" stroke-linecap="square" stroke-width="5" d="M222.5 25v8M246.5 25v8"/>
+            <path class="body-stroke" stroke-linecap="round" stroke-width="5" d="M234.5 58v20"/>
+            <path class="tertiary-stroke" id="stopwatch-hand" stroke-linecap="round" stroke-width="7" d="M234.5 91v70"/>
+            <circle class="tertiary-stroke background-fill" cx="234" cy="161" r="15" stroke-width="7"/>
+            <path class="body-stroke" stroke-linecap="round" stroke-width="5" d="M234.5 244v20M317 161h20M131.5 161h20"/>
+            <path class="body-stroke" stroke-width="5" d="M314.0000007 59.60660186l5.55583903-5.55583903c3.3671751-3.3671751 8.5862966-1.51522878 15.65736441 5.55583903 7.07106781 7.07106781 8.92301413 12.2901893 5.55583903 15.6573644l-5.55583903 5.55583903-21.21320343-21.21320343z"/>
+            <path class="primary-stroke" stroke-linecap="round" stroke-width="10" d="M93.5 141H61"/>
+            <path class="secondary-stroke" stroke-linecap="round" stroke-width="10" d="M93.5 181H82.8680706"/>
+            <path class="primary-stroke" stroke-linecap="round" stroke-width="10" d="M67.5 181H47.25M98.5 121H67.2361411M98.5 201H71.7077562"/>
+            <path class="secondary-stroke" stroke-linecap="round" stroke-width="10" d="M46.5 141H38"/>
+            <path class="primary-stroke" stroke-linecap="round" stroke-width="10" d="M106.5 101h-3"/>
+            <path class="secondary-stroke" stroke-linecap="round" stroke-width="10" d="M106.5 221h-3"/>
+            <path class="primary-stroke" stroke-linecap="round" stroke-width="10" d="M92.5 161H28.2692099"/>
+            <path class="tertiary-stroke" stroke-linecap="round" stroke-width="10" d="M122 253H48"/>
+            <path class="tertiary-stroke" stroke-linecap="round" stroke-width="10" d="M63 221H25M83 101H63M9.79126393 161H5"/>
+            <path class="tertiary-stroke" stroke-linecap="round" stroke-width="10" d="M147 49h-43"/>
+            <path class="tertiary-stroke" stroke-linecap="round" stroke-width="10" d="M84 49H66"/>
+        </g>
+    </svg>
 {% endcomponent svgs.stopwatch %}
-
-{% component svgs.hero_wave() %}
-<svg id="hero-wave-mask" class="wave" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 142">
-    <g fill="none" fill-rule="evenodd">
-        <path class="wave-tint" d="M0 142h1440V30.9999997c-168.30243 38.8000679-331.54474 59.2070567-489.726918 61.2209662C712.999813 95.2418302 501.330499 8.35625208 334.252643.97570722 222.867406-3.94465603 111.449858 12.4778854 0 50.2433316V142z" />
-        <path class="wave-mask" d="M0 142h1440.76408V41.7496602c-217.4358 50.4864131-406.47299 77.1638928-567.111578 80.0324388-240.957881 4.302819-367.332301-78.675841-534.410157-86.0563858C227.857108 30.8053499 114.776326 39.1241339 0 60.6820651V142z" />
-    </g>
-</svg>
-{% endcomponent svgs.hero_wave %}
-
-{% component svgs.event_top_wave(wave: bool = true) %}
-<svg id="event-top-mask"{% if wave %} class="wave"{% endif %} preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1439 162">
-    <path fill="var(--bs-body-bg)" fill-rule="evenodd" d="M1439 0c-65.34635 47.313797-157.35286 78.980464-276.01953 95C984.980469 119.029304 699 67.029304 461 82.029304 240.338064 95.936569 158.056382 140.76457 30.8945727 158.37993 20.9030912 159.76403 10.6345327 160.98011 0 162L-2 0h1441z" />
-</svg>
-{% endcomponent svgs.event_top_wave %}
-
-{% component svgs.event_bottom_wave(wave: bool = true) %}
-<svg id="event-bottom-mask"{% if wave %} class="wave"{% endif %} preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 141">
-    <path fill="var(--bs-body-bg)" fill-rule="evenodd" d="M0 .10914c87.12525 46.49599 178.68374 73.86863 274.67547 82.11792C418.66306 94.60099 740 24.0293 978 39.0293c220.661936 13.90727 302.943618 58.73527 430.1054273 76.35063 9.9914815 1.3841 21.26004 2.60018 31.8945727 3.62007v22H0V.10914z" />
-</svg>
-{% endcomponent svgs.event_bottom_wave %}
-
-{% component svgs.footer_wave() %}
-<svg id="footer-wave" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 97">
-    <path fill="var(--bs-body-bg)" fill-rule="evenodd"
-        d="M1440.3432403 0H.343244l-.34324 16.74966c217.4358 50.48641 406.47299 77.16389 567.111578 80.03244 240.957881 4.30282 367.332301-78.67584 534.410157-86.05639 111.385237-4.92036 224.466019 3.39842 339.242345 24.95636L1440.3432403 0z" />
-</svg>
-{% endcomponent svgs.footer_wave %}
-
-{% component svgs.bluesky() %}
-{# Bootstrap Icons Bluesky (MIT): https://icons.getbootstrap.com/icons/bluesky/ #}
-<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M3.468 1.948C5.303 3.325 7.276 6.118 8 7.616c.725-1.498 2.698-4.29 4.532-5.668C13.855.955 16 .186 16 2.632c0 .489-.28 4.105-.444 4.692-.572 2.04-2.653 2.561-4.504 2.246 3.236.551 4.06 2.375 2.281 4.2-3.376 3.464-4.852-.87-5.23-1.98-.07-.204-.103-.3-.103-.218 0-.081-.033.014-.102.218-.379 1.11-1.855 5.444-5.231 1.98-1.778-1.825-.955-3.65 2.28-4.2-1.85.315-3.932-.205-4.503-2.246C.28 6.737 0 3.12 0 2.632 0 .186 2.145.955 3.468 1.948"/></svg>
-{% endcomponent svgs.bluesky %}

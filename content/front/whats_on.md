@@ -1,38 +1,39 @@
 +++
+render = false
 +++
 
-<div class="content">
+<div class="whats-on-item">
 
-#### Weekend-Long Stream
-![A wide-angle shot of the event](/nvc_ims/speedrunning.jpg)
+### Weekend-Long Stream
+<p>{{ <images.whats_on path="assets/whats-on/stream.webp" alt="A shot of the Twitch stream on Piazza Big Screen" /> }}</p>
 
-Two days of speedrunning in aid of [SpecialEffect](https://specialeffect.org) live on Warwick campus and streamed live on the WASD [Twitch channel](https://warwickspeed.run/twitch). Come and say hi!
-
-</div>
-
-<div class="content">
-
-#### Practice Space
-![A runner practicing at the event](/nvc_ims/practise.jpg)
-
-The practice area is a dedicated space for you to trim off some seconds or master that difficult skip while waiting for your run.
+Watch the runs in person, cheer on the runners and come say hi! If you can't make it to campus, follow along on our [Twitch channel](/twitch).
 
 </div>
 
+<div class="whats-on-item">
 
-<div class="content">
+### Sidequests
+<p>{{ <images.whats_on path="assets/whats-on/sus.webp" alt="A person in an Among Us costume navigating the Warwick campus" /> }}</p>
 
-#### Welcoming Community
-![Spectators enjoying themselves at the event](/nvc_ims/community.jpg)
+As part of fundraising, we embark on increasingly whacky sidequests.
+
+</div>
+
+
+<div class="whats-on-item">
+
+### Welcoming Community
+<p>{{ <images.whats_on path="assets/whats-on/postcard.webp" alt="People enjoying themselves at the event" /> }}</p>
 
 Our events have a wonderful sense of community and we welcome everyone with open arms!
 
 </div>
 
-<div class="content">
+<div class="whats-on-item">
 
-#### Convenient Facilities
-![Nearby food outlets and grocers make it easy to stay well fed and hydrated](/nvc_ims/facilities.jpg)
+### Facilities
+<p>{{ <images.whats_on path="assets/whats-on/coop.webp" alt="Nearby food outlets and grocers make it easy to stay well fed and hydrated" /> }}</p>
 
 There are plenty of convenient local shops and facilities, from grocery stores to coffee shops.
 

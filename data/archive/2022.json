@@ -1,0 +1,453 @@
+{
+  "id": "2022",
+  "title": "WASD 2022",
+  "outline": "#FFAF00",
+  "logo": "images/archive/2022/logo.webp",
+  "starts_on": "2022-06-18",
+  "ends_on": "2022-06-19",
+  "venue": "The Climb, Junction Building, University of Warwick (& Online)",
+  "charity": "SpecialEffect",
+  "raised_pence": 53969,
+  "sources": [
+    {
+      "label": "Original schedule",
+      "url": "https://oengus.io/marathon/wasd-2022/schedule/1"
+    },
+    {
+      "label": "VOD playlist",
+      "url": "https://www.youtube.com/playlist?list=PL0cMFmWyMFGKv9h4ZWQGmKw_RzBHWzJqB"
+    },
+    {
+      "label": "Fundraising campaign",
+      "url": "https://tiltify.com/@warwickspeedrun/wasd-2022"
+    }
+  ],
+  "cover": "images/archive/2022/cover.webp",
+  "runs": [
+    {
+      "id": "oengus-19491",
+      "unlisted": false,
+      "game": "The Legend of Zelda: Ocarina of Time",
+      "category": "Bingo",
+      "runners": [
+        "mutantaura"
+      ],
+      "commentators": [
+        "Keegan",
+        "??"
+      ],
+      "platform": "Nintendo 64",
+      "estimate": "01:45:00",
+      "final_time": "01:40:10",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=8zx-JW6LFOY",
+      "notes": null
+    },
+    {
+      "id": "oengus-19492",
+      "unlisted": false,
+      "game": "Minesweeper",
+      "category": "Combined time",
+      "runners": [
+        "dardhong"
+      ],
+      "commentators": [
+        "Keegan",
+        "??"
+      ],
+      "platform": "PC",
+      "estimate": "00:30:00",
+      "final_time": "00:26:49",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=j_CRkJ99hpM",
+      "notes": null
+    },
+    {
+      "id": "oengus-19493",
+      "unlisted": false,
+      "game": "F.E.A.R.",
+      "category": "any%",
+      "runners": [
+        "Draiga"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": "00:58:00",
+      "final_time": "00:59:27",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=FPwGsN2EUaA",
+      "notes": null
+    },
+    {
+      "id": "oengus-19494",
+      "unlisted": false,
+      "game": "Cuphead",
+      "category": "All Bosses 1.1+",
+      "runners": [
+        "Kev360"
+      ],
+      "commentators": [
+        "Keegan",
+        "Noah"
+      ],
+      "platform": "PC",
+      "estimate": "00:38:00",
+      "final_time": "00:34:36",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=7mIv-Z9HAok",
+      "notes": null
+    },
+    {
+      "id": "oengus-19495",
+      "unlisted": false,
+      "game": "Into The Breach",
+      "category": "2-Islands Hard-Mode",
+      "runners": [
+        "Panini_Cupcake"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": "00:27:00",
+      "final_time": "00:26:57",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=bw8y5tulWSs",
+      "notes": null
+    },
+    {
+      "id": "oengus-19496",
+      "unlisted": false,
+      "game": "Mario Kart 8 Deluxe",
+      "category": "16 Tracks, Items, 200cc",
+      "runners": [
+        "eiko"
+      ],
+      "commentators": [
+        "Keegan",
+        "??"
+      ],
+      "platform": "Nintendo Switch 1",
+      "estimate": "00:35:00",
+      "final_time": "00:34:57",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=Tg0PvMVxLUE",
+      "notes": null
+    },
+    {
+      "id": "oengus-19497",
+      "unlisted": false,
+      "game": "Pokemon Yellow",
+      "category": "Any%",
+      "runners": [
+        "smallpence"
+      ],
+      "commentators": [],
+      "platform": "Game Boy Advance",
+      "estimate": "00:15:00",
+      "final_time": "00:02:10",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=HRCoH1QHdQc",
+      "notes": null
+    },
+    {
+      "id": "oengus-19498",
+      "unlisted": false,
+      "game": "Celeste",
+      "category": "Any%",
+      "runners": [
+        "script",
+        "Blimmo"
+      ],
+      "commentators": [
+        "Keegan",
+        "??"
+      ],
+      "platform": "PC",
+      "estimate": "01:00:00",
+      "final_time": "00:51:49",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=vCqQCgPVfno",
+      "notes": null
+    },
+    {
+      "id": "oengus-19499",
+      "unlisted": false,
+      "game": "Devil May Cry",
+      "category": "All Collectibles - Normal",
+      "runners": [
+        "SpenceSpeedruns"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": "01:10:00",
+      "final_time": "01:06:40",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=Wd71fq7f7hA",
+      "notes": null
+    },
+    {
+      "id": "oengus-19500",
+      "unlisted": false,
+      "game": "Factorio",
+      "category": "Any%",
+      "runners": [
+        "Zaspar"
+      ],
+      "commentators": [
+        "Kobai",
+        "Bumblebee"
+      ],
+      "platform": "PC",
+      "estimate": "01:40:00",
+      "final_time": "01:32:02",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=Bhc7z3EteMw",
+      "notes": null
+    },
+    {
+      "id": "oengus-19501",
+      "unlisted": false,
+      "game": "Jazz Jackrabbit 2",
+      "category": "Jazz",
+      "runners": [
+        "Treylina"
+      ],
+      "commentators": [
+        "??"
+      ],
+      "platform": "PC",
+      "estimate": "00:25:00",
+      "final_time": "00:22:16",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=gmR_a5jRetg",
+      "notes": null
+    },
+    {
+      "id": "oengus-19504",
+      "unlisted": false,
+      "game": "Resident Evil Survivor",
+      "category": "New Game+",
+      "runners": [
+        "awesomessprime"
+      ],
+      "commentators": [],
+      "platform": "PS1",
+      "estimate": "00:50:00",
+      "final_time": "00:34:50",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=ONh5y5uSF80",
+      "notes": null
+    },
+    {
+      "id": "oengus-19505",
+      "unlisted": false,
+      "game": "Toy Story 2: Buzz Lightyear To The Rescue",
+      "category": "Any%",
+      "runners": [
+        "electric_man17"
+      ],
+      "commentators": [],
+      "platform": "PS1",
+      "estimate": "00:50:00",
+      "final_time": "00:46:23",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=R7-PLo_h8s8",
+      "notes": null
+    },
+    {
+      "id": "oengus-19506",
+      "unlisted": false,
+      "game": "RAGE",
+      "category": "Any%",
+      "runners": [
+        "danejerus"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": "02:05:00",
+      "final_time": "01:52:53",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=bC8a4EaAgtE",
+      "notes": null
+    },
+    {
+      "id": "oengus-19507",
+      "unlisted": false,
+      "game": "Deathsmiles IIX: Makai no Merry Christmas!",
+      "category": "Follett Score Attempt",
+      "runners": [
+        "bunniestbunrena"
+      ],
+      "commentators": [],
+      "platform": "Nintendo Switch 1",
+      "estimate": "00:45:00",
+      "final_time": "00:34:19",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=xp1jDyO8py0",
+      "notes": null
+    },
+    {
+      "id": "oengus-19508",
+      "unlisted": false,
+      "game": "Kingdom Hearts 2 Final Mix (Randomizer)",
+      "category": "All Blue Numbers",
+      "runners": [
+        "Zoggoth"
+      ],
+      "commentators": [
+        "Cognition"
+      ],
+      "platform": "PS2",
+      "estimate": "02:30:00",
+      "final_time": "02:11:06",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=vfqV1YvOdbA",
+      "notes": null
+    },
+    {
+      "id": "oengus-19509",
+      "unlisted": false,
+      "game": "Haven",
+      "category": "Any% Good ending",
+      "runners": [
+        "tricrow"
+      ],
+      "commentators": [
+        "Keegan"
+      ],
+      "platform": "PC",
+      "estimate": "00:51:00",
+      "final_time": "00:52:00",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=t6GUuNnMfeU",
+      "notes": null
+    },
+    {
+      "id": "oengus-19510",
+      "unlisted": false,
+      "game": "Mirror's Edge",
+      "category": "Any%",
+      "runners": [
+        "squiddenhid420"
+      ],
+      "commentators": [
+        "Keegan",
+        "??"
+      ],
+      "platform": "PC",
+      "estimate": "01:00:00",
+      "final_time": "00:51:03",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=gWNEuJQ3NIQ",
+      "notes": null
+    },
+    {
+      "id": "oengus-19511",
+      "unlisted": false,
+      "game": "Jet Set Radio Future",
+      "category": "Any%",
+      "runners": [
+        "Acebats"
+      ],
+      "commentators": [
+        "Keegan",
+        "??"
+      ],
+      "platform": "Xbox",
+      "estimate": "01:50:00",
+      "final_time": "01:49:23",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=M1tySDpxGCc",
+      "notes": null
+    },
+    {
+      "id": "oengus-19512",
+      "unlisted": false,
+      "game": "Dead Rising 2: Off the Record",
+      "category": "TimeSkip",
+      "runners": [
+        "Hudsonbtw"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": "01:10:00",
+      "final_time": "01:11:21",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=E6XohtnvEkk",
+      "notes": null
+    },
+    {
+      "id": "oengus-19514",
+      "unlisted": false,
+      "game": "Hollow Knight",
+      "category": "Pantheon of Hallownest",
+      "runners": [
+        "Jahva"
+      ],
+      "commentators": [
+        "??"
+      ],
+      "platform": "PC",
+      "estimate": "00:40:00",
+      "final_time": "00:33:23",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=LGmAbUiRYd0",
+      "notes": null
+    },
+    {
+      "id": "oengus-19515",
+      "unlisted": false,
+      "game": "Celeste",
+      "category": "Farewell (With DK Bongos)",
+      "runners": [
+        "R0bit"
+      ],
+      "commentators": [
+        "Jahva",
+        "Will",
+        "Kevin"
+      ],
+      "platform": "PC",
+      "estimate": "01:00:00",
+      "final_time": "00:48:15",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=fn2cSuG1zbg",
+      "notes": null
+    },
+    {
+      "id": "oengus-19516",
+      "unlisted": false,
+      "game": "Mario Teaches Typing",
+      "category": "Typed: 3000",
+      "runners": [
+        "eiko"
+      ],
+      "commentators": [
+        "Keegan"
+      ],
+      "platform": "MS-DOS",
+      "estimate": "00:15:00",
+      "final_time": "00:05:40",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=wcZb6BIbvOs",
+      "notes": "IGT 03:47 - world record!"
+    },
+    {
+      "id": "youtube-7a4150554c50636a667334",
+      "unlisted": false,
+      "game": "Portal",
+      "category": "Any% Glitchless",
+      "runners": [
+        "3gotistical"
+      ],
+      "commentators": [
+        "??"
+      ],
+      "platform": "PC",
+      "estimate": "00:28:00",
+      "final_time": "00:25:27",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=zAPULPcjfs4",
+      "notes": null
+    }
+  ]
+}

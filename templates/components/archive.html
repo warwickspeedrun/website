@@ -1,0 +1,179 @@
+{% component archive.edition_logo(edition) %}
+    <span class="archive-edition-logo" aria-hidden="true">
+        {% if edition?.logo %}
+            {% if edition.logo is ending_with(pat=".svg") %}
+                <img src="/{{ edition.logo }}" alt="" width="64" height="64" loading="lazy" decoding="async">
+            {% else %}
+                {{ <images.responsive path={edition.logo} widths={[64,128]} sizes="64px" /> }}
+            {% endif %}
+        {% else %}
+            {{ <svgs.icon name="calendar-event" /> }}
+        {% endif %}
+    </span>
+{% endcomponent archive.edition_logo %}
+
+{% component archive.thumbnail(vod, cover = "", playable = true, eager = false) %}
+    <div class="archive-thumbnail">
+        {% set thumbnail = cover %}
+        {% if not thumbnail and vod and "https://www.youtube.com/watch?v=" in vod %}
+            {% set video_id = (vod | split(pat="v=") | last | split(pat="&") | first | split(pat="#") | first) %}
+            {% set thumbnail = "assets/thumbnails/" ~ video_id ~ ".jpg" %}
+        {% elif not thumbnail and vod and "https://youtu.be/" in vod %}
+            {% set video_id = (vod | split(pat="/") | last | split(pat="?") | first | split(pat="#") | first) %}
+            {% set thumbnail = "assets/thumbnails/" ~ video_id ~ ".jpg" %}
+        {% endif %}
+
+        {% if thumbnail %}
+            {{ <images.responsive path={thumbnail} widths={[320,640]} sizes="(min-width: 768px) 320px, (min-width: 576px) 250px, calc(100vw - 48px)" eager={eager} quality={75} /> }}
+        {% endif %}
+
+        {% if playable %}
+            <span class="archive-play" aria-hidden="true">{{ <svgs.icon name="play-fill" /> }} Watch {{ <svgs.icon name="box-arrow-up-right" /> }}</span>
+        {% endif %}
+    </div>
+{% endcomponent archive.thumbnail %}
+
+{% component archive.money(pence) %}£{{ ((pence - pence % 100) / 100) | int }}.{% if pence % 100 < 10 %}0{% endif %}{{ pence % 100 }}{% endcomponent archive.money %}
+
+{% component archive.dates(edition) %}
+    {% if edition.starts_on and edition.ends_on %}
+        {% set start_month = edition.starts_on | date(format="%Y-%m") %}
+        {% set end_month = edition.ends_on | date(format="%Y-%m") %}
+        {% set start_year = edition.starts_on | date(format="%Y") %}
+        {% set end_year = edition.ends_on | date(format="%Y") %}
+
+        {% if edition.starts_on == edition.ends_on %}
+            <time datetime="{{ edition.starts_on }}">{{ edition.starts_on | date(format="%e %b %Y") | trim }}</time>
+        {% elif start_month == end_month %}
+            <time datetime="{{ edition.starts_on }}">{{ edition.starts_on | date(format="%e") | trim }}</time>-<time datetime="{{ edition.ends_on }}">{{ edition.ends_on | date(format="%e %b %Y") | trim }}</time>
+        {% elif start_year == end_year %}
+            <time datetime="{{ edition.starts_on }}">{{ edition.starts_on | date(format="%e %b") | trim }}</time> - <time datetime="{{ edition.ends_on }}">{{ edition.ends_on | date(format="%e %b %Y") | trim }}</time>
+        {% else %}
+            <time datetime="{{ edition.starts_on }}">{{ edition.starts_on | date(format="%e %b %Y") | trim }}</time> - <time datetime="{{ edition.ends_on }}">{{ edition.ends_on | date(format="%e %b %Y") | trim }}</time>
+        {% endif %}
+    {% endif %}
+{% endcomponent archive.dates %}
+
+{% component archive.edition_card(edition, url) %}
+    {% set recordings = [run.vod for run in edition.runs if run.vod and not run?.unlisted] %}
+    <a class="archive-edition-card"{% if edition?.outline %} style="--edition-outline: {{ edition.outline }}"{% endif %} href="{{ url }}">
+        {% set cover = edition?.cover or "" %}
+        {% if recordings | length > 0 %}
+            {{ <archive.thumbnail vod={recordings | first} cover={cover} playable={false} /> }}
+        {% else %}
+            {{ <archive.thumbnail vod={none} cover={cover} playable={false} /> }}
+        {% endif %}
+
+        <div class="archive-edition-body">
+            <div class="archive-edition-name">{{ <archive.edition_logo edition={edition} /> }}<h3>{{ edition.title }}</h3></div>
+
+            <p class="archive-muted archive-edition-date">
+                {% if edition.starts_on and edition.ends_on %}
+                    {{ <archive.dates edition={edition} /> }}
+                {% else %}
+                    Date not recorded
+                {% endif %}
+            </p>
+            <p class="archive-edition-count">{{ edition.runs | length }} {% if edition.runs | length == 1 %}run{% else %}runs{% endif %}</p>
+
+            {% if edition.raised_pence is defined and edition.raised_pence != none %}
+                <p class="archive-raised">{{ <archive.money pence={edition.raised_pence} /> }} raised</p>
+            {% endif %}
+
+            <span class="archive-more">Explore event {{ <svgs.icon name="arrow-right" /> }}</span>
+        </div>
+    </a>
+{% endcomponent archive.edition_card %}
+
+{% component archive.extra_card(recording, outline = "") %}
+    <article class="archive-run"{% if outline %} style="--edition-outline: {{ outline }}"{% endif %}>
+        <a class="archive-run-media" href="{{ recording.vod }}" target="_blank" rel="noopener noreferrer" aria-label="Watch {{ recording.title }} (opens in a new tab)">
+            {{ <archive.thumbnail vod={recording.vod} /> }}
+        </a>
+
+        <div class="archive-run-body">
+            <h3 class="archive-run-title">{{ recording.title }}</h3>
+
+            {% if recording.threshold_pence != none %}
+                <p class="archive-raised mb-2">Donation milestone: {{ <archive.money pence={recording.threshold_pence} /> }}</p>
+            {% endif %}
+        </div>
+    </article>
+{% endcomponent archive.extra_card %}
+
+{% component archive.run_card(run, edition, edition_url, run_heading = "h3", featured = false, eager = false) %}
+    <article class="archive-run"{% if edition?.outline %} style="--edition-outline: {{ edition.outline }}"{% endif %}{% if not featured %} id="{{ edition.id }}-{{ run.id }}" tabindex="-1" data-archive-run data-vod="{% if run.vod %}true{% else %}false{% endif %}" data-game="{{ run.game }}" data-platform="{{ run.platform or '' }}"{% endif %}>
+        {% if run.vod %}
+            <a class="archive-run-media" href="{{ run.vod }}" target="_blank" rel="noopener noreferrer" aria-label="Watch {{ run.game }}{% if run.category %} - {{ run.category }}{% endif %} ({{ run.runners | join(sep=', ') }}, {{ edition.title }}) (opens in a new tab)">
+                {{ <archive.thumbnail vod={run.vod} eager={eager} /> }}
+            </a>
+        {% endif %}
+        <div class="archive-run-body">
+            {% if run_heading == "h4" %}
+                <h4 class="archive-run-title">
+            {% else %}
+                <h3 class="archive-run-title">
+            {% endif %}
+            {{ run.game }}
+            {% if run_heading == "h4" %}</h4>{% else %}</h3>{% endif %}
+
+            {% if run.category %}
+                <p class="archive-category">{{ run.category }}</p>
+            {% endif %}
+
+            {% if featured %}
+                <p class="archive-runners">{{ run.runners | join(sep=", ") }}</p>
+            {% else %}
+                {% if run.runners | length > 0 %}
+                    <p class="archive-runners">{{ <svgs.icon name="person" /> }} {% for runner in run.runners %}<span data-runner-name>{{ runner }}</span>{% if not loop.last %}, {% endif %}{% endfor %}</p>
+                {% endif %}
+
+                {% if run.commentators is defined and run.commentators %}
+                    <p class="archive-runners">{{ <svgs.icon name="mic" /> }} Commentary: {% for name in run.commentators %}{% if name == "??" %}<span>Unknown commentator</span>{% else %}<span data-commentator-name>{{ name }}</span>{% endif %}{% if not loop.last %}, {% endif %}{% endfor %}</p>
+                {% endif %}
+            {% endif %}
+
+            <div class="archive-run-meta">
+                {% if run.platform %}
+                    <span>{{ <svgs.icon name="controller" /> }} {{ run.platform }}</span>
+                {% endif %}
+
+                {% if run.final_time %}
+                    <span>Time: {{ run.final_time }}</span>
+                {% endif %}
+
+                {% if not featured and run.status != "completed" %}
+                    <span>{% if run.status == "scheduled" %}Scheduled (unverified){% elif run.status == "cancelled" %}Cancelled{% else %}Unverified{% endif %}</span>
+                {% endif %}
+
+                {% if not featured and not run.vod %}
+                    <span>No recording</span>
+                {% endif %}
+            </div>
+
+            {% if not featured and run.notes %}
+                <p class="archive-muted archive-notes">{{ run.notes }}</p>
+            {% endif %}
+
+            {% if featured %}
+                <a class="archive-permalink" href="{{ edition_url }}#{{ edition.id }}-{{ run.id }}" aria-label="{{ edition.title }}: {{ run.game }} archive entry">{{ edition.title }} {{ <svgs.icon name="arrow-right" /> }}</a>
+            {% else %}
+                <a class="archive-permalink" href="{{ edition_url }}#{{ edition.id }}-{{ run.id }}" aria-label="Permalink: {{ run.game }} - {{ run.category or 'run' }} ({{ run.runners | join(sep=', ') }}, {{ edition.title }})">Permalink</a>
+            {% endif %}
+        </div>
+    </article>
+{% endcomponent archive.run_card %}
+
+{% component archive.summary(items) %}
+    <div class="archive-summary">
+        <dl class="archive-stats">
+            {% for item in items %}
+                <div><dt>{{ item[0] }}</dt><dd>{{ item[1] }}</dd></div>
+            {% endfor %}
+        </dl>
+    </div>
+{% endcomponent archive.summary %}
+
+{% component archive.external_action(url, label, icon, icon_after = false) -%}
+    <a class="button archive-action" href="{{ url }}" target="_blank" rel="noopener noreferrer">{% if not icon_after %}{{ <svgs.icon name={icon} /> }} {% endif %}{{ label }}{% if icon_after %} {{ <svgs.icon name={icon} /> }}{% endif %} <span class="visually-hidden">(opens in a new tab)</span></a>
+{%- endcomponent archive.external_action %}

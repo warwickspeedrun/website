@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+{% block main_extra %}{% endblock %}
+{% block outercontents %}
+    {% include "parts/archive/navigation.html" %}
+    {% set stats = load_data(path="data/archive-statistics.json") %}
+    <main id="archive-main" class="container archive-shell py-4" tabindex="-1" data-archive="{{ stats.summary.runs }}">
+        <header class="archive-header archive-header--summary">
+            <h1>{{ section.title }}</h1>
+
+            {{ section.content | safe }}
+
+            <div class="archive-actions">
+                <a class="button archive-action" href="#all-runs">{{ <svgs.icon name="search" /> }} Browse runs</a>
+                <a class="button archive-action" href="#past-events">Previous events</a>
+                <a class="button archive-action" href="/archive/statistics/">Statistics</a>
+                <a class="button archive-action" href="/archive/incentives/">{{ <svgs.icon name="gift" /> }} Incentives &amp; extras</a>
+                {{ <archive.external_action url="https://www.youtube.com/@WarwickSpeedrun" label="YouTube channel" icon="youtube" /> }}
+            </div>
+            {{ <archive.summary items={[["Event editions", stats.editions], ["Archived runs", stats.summary.runs], ["Unique games", stats.summary.games], ["Unique runners", stats.summary.runners]]} /> }}
+        </header>
+
+        {% set highlight_scroll = false %}
+        {% include "parts/archive/highlights.html" %}
+
+        <div class="archive-section-heading" id="past-events" tabindex="-1">
+            <h2>Explore past events</h2>
+        </div>
+
+        <div class="archive-editions">
+            {% for event_page in section.pages | reverse %}
+                {% set edition = load_data(path="data/archive/" ~ event_page.extra.archive_id ~ ".json") %}
+                {{ <archive.edition_card edition={edition} url={event_page.path} /> }}
+            {% endfor %}
+        </div>
+
+        <div class="archive-section-heading" id="all-runs" tabindex="-1">
+            <h2>All runs</h2>
+        </div>
+
+        {% include "parts/archive/filters.html" %}
+        <nav class="archive-jumps" aria-label="Jump to an edition" data-archive-jumps>
+            <p>Jump to an edition:</p>
+            <ul>
+                {% for event_page in section.pages | reverse %}
+                    <li data-archive-jump="{{ event_page.extra.archive_id }}"><a href="#runs-{{ event_page.extra.archive_id }}">{{ event_page.title }}</a></li>
+                {% endfor %}
+            </ul>
+        </nav>
+
+        <div class="archive-catalogue" data-archive-catalogue data-view="gallery">
+            {% for event_page in section.pages | reverse %}
+                {% set edition = load_data(path="data/archive/" ~ event_page.extra.archive_id ~ ".json") %}
+                {% set runs = [run for run in edition.runs if not run?.unlisted] %}
+
+                <div class="archive-group" id="runs-{{ edition.id }}" tabindex="-1" data-archive-group style="--archive-run-count: {{ runs | length }}" data-edition="{{ edition.title }}" data-edition-id="{{ edition.id }}">
+                    <div class="archive-group-heading">
+                        <h3>{{ edition.title }}</h3><a href="{{ event_page.path }}">Event details <span class="visually-hidden">for {{ edition.title }}</span> {{ <svgs.icon name="arrow-right" /> }}</a>
+                    </div>
+
+                    {% set edition_url = event_page.path %}
+                    {% set run_heading = "h4" %}
+                    {% include "parts/archive/runs.html" %}
+                </div>
+            {% endfor %}
+        </div>
+        <p class="archive-empty" data-archive-empty hidden>No runs match your filters.</p>
+    </main>
+    <script src="/scripts/archive.js?h={{ get_hash(path='scripts/archive.js', sha_type=256, base64=false) }}" defer></script>
+{% endblock outercontents %}

@@ -1,25 +1,21 @@
 <section id="whats-on" class="section">
     <div class="container">
-        <h1>What's On</h1>
+        <h2>What's On</h2>
         <hr class="title-divider">
-        <div class="content">
-            <p>
-            WASD is held in-person, so come along and support the runners!</p>
-        </div>
         <div class="whats-on-wrapper">
             {{ <md.get_content path="front/whats_on.md" /> | safe }}
         </div>
 
-        <div data-phase="sub" hidden>
-            <div class="row justify-content-center mt-4">
-                <div class="col-lg-8">
-                    <div class="content text-center">
-                        <p>Want to take part in WASD {{ e.event_year }}? <strong>Submit a run!</strong></p>
-                        <p><a target="_blank" href="{{ get_url(path='signup') }}" class="button fs-5 sign-up">Sign up</a></p>
-                        <p><small>Sign ups close on {{ e.subs_close_date }}.</small></p>
+        {% if e.has_signup %}
+            <div data-phase="sub" hidden>
+                <div class="row justify-content-center mt-4">
+                    <div class="col-lg-8">
+                        <div class="home-submit text-center">
+                            <a target="_blank" rel="noopener noreferrer" href="/signup" class="button fs-5 sign-up">Submit a run</a>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
+        {% endif %}
     </div>
 </section>

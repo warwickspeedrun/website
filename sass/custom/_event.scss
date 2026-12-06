@@ -1,72 +1,53 @@
 .event-wrapper {
-  background-image: var(--wasd-event-image, url('/images/event-bg.png')), $wasd-gradient;
-  background-size: cover;
-  background-position: center;
+  background: var(--wasd-page-background);
 
   position: relative;
 
   & .backing {
-    border-radius: 40px;
     padding: 20px;
   }
 
-  & .content {
+  & .event-card {
+    position: relative;
+    overflow-wrap: anywhere;
 
     & p,
-    & h4,
     & li {
-      color: var(--bs-body-color, $wasd-accent-text);
-    }
-
-    & h4:not(:first-child) {
-      margin-top: 1.2em;
-    }
-
-    & iframe {
-      margin-top: 1.2em;
-      border-radius: 1em;
-      width: 100%;
-      height: 400px;
-
-      // box-shadow: 0 3px 6px rgba(darken($wasd-footer, 15%), 0.3);
+      color: var(--bs-body-color, $wasd-interaction-light);
     }
 
     & img {
       border-radius: 1em;
 
       box-shadow: 0 2px 4px rgba(black, 0.2);
-      width: calc(100% - 4em);
-      margin-left: 2em;
-      margin-right: 2em;
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      margin-inline: auto;
       margin-bottom: 1em;
     }
   }
 
-  & #setup-text {
-    color: rgba(black, 0.85);
-  }
-
-  & #event-bottom-mask,
-  & #event-top-mask {
-    position: relative;
-  }
-
-  & #event-bottom-mask {
-    margin-bottom: -7px;
-  }
-
-
-  & #event {
-    min-height: 500px;
-    position: relative;
-
-    & #event-title {
-      color: rgba(black, 0.9);
-    }
-
-    & hr {
-      border-color: rgba(black, 0.9) !important;
-    }
+  // over artwork
+  & #event-title {
+    color: var(--bs-body-color);
 
   }
+
+  // separate homepage artwork from content
+  border-block: var(--wasd-section-edge-width) solid var(--wasd-section-edge);
+  padding-block: var(--wasd-section-space);
+  & .section > .container > .row > .col-lg-6 {
+    display: flex;
+    min-width: 0;
+  }
+  & .section > .container > .row > .col-lg-6 > .backing {
+    width: 100%;
+  }
+  & #event-title { margin-top: 0; }
+  & #event .backing h3 { font-size: 1.35rem; line-height: 1.4; }
+  & .backing > :first-child { margin-top: 0; }
+  & .backing > :last-child { margin-bottom: 0; }
+  & .section > .container > .row { margin-top: 0; }
+  & .section > .container > .row > .col-lg-12 { margin-top: 0; }
 }

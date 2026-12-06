@@ -1,7 +1,14 @@
-/prod
-/draft
-/bin
-/nvc_ims
-/node_modules
+/prod/
+/draft/
+/public/
+/bin/
+/node_modules/
+.DS_Store
 .DS_STORE
+*.log
 /sass/_palette.scss
+/data/archive-statistics.json
+
+# generated at build
+/assets/thumbnails/
+/static/processed_images/

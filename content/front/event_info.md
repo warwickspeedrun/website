@@ -1,38 +1,27 @@
 +++
+render = false
 +++
 
 <div class="col-lg-6">
-<div class="content backing">
+<div class="event-card backing">
 
-Warwick's Awesome Speedruns and Demos (WASD) is a 2-day speedrunning marathon run yearly at the University of Warwick, UK.
+<h3>Taking part</h3>
 
-WASD is the *largest* student-led speedrunning event in the UK! WASD is back for {{ config.extra.event_year }}, kicking off on {{ config.extra.event_start_date }} at: <a target="_blank" href="{{ config.extra.campus_location_url }}">{{ config.extra.campus_location }}, University of Warwick, UK</a>!
+Our [runner guide](/guides/runner/) covers the equipment, event setup and what to expect on the day. If you're learning your first run, our [beginner's guide](/guides/learn/) can help you get started.
 
-We'll have great fun speedrunning, spectating and commentating a whole host of games, as well as doing various silly donation incentives to spice things up more!
-
-The event raises money for [SpecialEffect](https://specialeffect.org.uk), a charity which develops and provides assistive technology to help people with disabilities to play games.
-
-To date, we have raised over {{ config.extra.money_raised }}!
+Alongside the runs, we also have donation incentives, from extra challenges to silly activities. There's plenty to get involved with behind the scenes too, including volunteering and commentary.
 
 </div>
 </div>
 
 <div class="col-lg-6">
-<div class="content backing">
+<div class="event-card backing">
 
-<h4>When?</h4>
+<h3>Visiting and getting in touch</h3>
 
-WASD {{ config.extra.event_year }} begins on **{{ config.extra.event_start_date }}**.
+Find us at the <a target="_blank" rel="noopener noreferrer" href="{{ config.extra.campus_location_url }}">{{ config.extra.campus_location }}, University of Warwick</a>. Our [travel guide](/guides/travel/) has information on getting to campus.
 
-WASD submissions close on **{{ config.extra.subs_close_date }}**, with the schedule being released around **{{ config.extra.schedule_release_date }}**.
-
-<h4>Where?</h4>
-
-WASD {{ config.extra.event_year }} will be held on campus, as well as streamed live on the WASD [Twitch channel](https://warwickspeed.run/twitch).
-
-<h4>Who?</h4>
-
-WASD is primarily ran by the [University of Warwick Computing Society](https://uwcs.co.uk). You can get in contact with us by [email](mailto:contact@warwickspeed.run) or on [Discord](/discord).
+WASD is primarily organised by student volunteers. If you have questions, get in touch by [email](mailto:contact@warwickspeed.run) or on [Discord](/discord).
 
 </div>
 </div>

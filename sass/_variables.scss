@@ -1,45 +1,54 @@
 @import "palette";
 
-$wasd-gradient: linear-gradient(5deg, $wasd-primary 5%, $wasd-gradient-start 70%);
-
 // need to set bootstrap overrides *before* importing it
+$primary: $wasd-interaction-light;
 $body-bg: $wasd-surface-light;
-$body-emphasis-color: $wasd-accent-text;
+$body-color: $wasd-surface-dark;
+$body-emphasis-color: $wasd-page-dark;
+$body-bg-dark: $wasd-surface-dark;
+$body-secondary-bg-dark: $wasd-surface-dark-secondary;
+$body-tertiary-bg-dark: $wasd-surface-dark-tertiary;
+$body-color-dark: $wasd-surface-light;
 $body-emphasis-color-dark: $wasd-surface-light;
+$link-color: $wasd-interaction-light;
+$link-hover-color: darken($wasd-interaction-light, 10%);
+$link-color-dark: $wasd-interaction-dark;
+$link-hover-color-dark: lighten($wasd-interaction-dark, 10%);
 
 @font-face {
     font-family: 'Montserrat';
-    src: url('/fonts/montserrat-v26-latin-regular.woff2');
+    src: url('/fonts/montserrat-5.3.0-latin.woff2') format('woff2');
+    font-weight: 100 900;
+    font-display: swap;
 }
 
+// match approx width etc of montserrat
 @font-face {
-    font-family: 'Montserrat';
-    src: url('/fonts/montserrat-v26-latin-600.woff2');
-    font-weight: 600;
+    font-family: 'Montserrat fallback';
+    src: local('Arial');
+    size-adjust: 113.7%;
+    ascent-override: 85.14%;
+    descent-override: 22.08%;
+    line-gap-override: 0%;
 }
 
-$font-family-sans-serif: "Montserrat", system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+$font-family-sans-serif: "Montserrat", "Montserrat fallback", system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 $headings-font-family: $font-family-sans-serif;
 
 $hr-margin-y: 1.5rem;
 $border-width: 3px;
 
-$card-border-width: 0;
+$card-border-width: 1px;
+$card-border-color: var(--wasd-border);
 $card-border-radius: 1rem;
 
-// Same as bootstrap default
+// same as bootstrap default
 $spacer: 1rem !default;
-$s0: 0;
-$s1: $spacer * .25;
 $s2: $spacer * .5;
 $s3: $spacer;
-$s4: $spacer * 1.5;
-$s5: $spacer * 3;
 
 $container-max-widths: (
     sm: 540px,
     md: 720px,
-    lg: 960px,
-    xl: 960px,
-    xxl: 960px
+    lg: 960px
 );

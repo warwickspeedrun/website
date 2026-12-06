@@ -1,0 +1,71 @@
+{% extends "base.html" %}
+{% block main_extra %}{% endblock %}
+{% block outercontents %}
+    {% include "parts/archive/navigation.html" %}
+    {% set edition = load_data(path="data/archive/" ~ page.extra.archive_id ~ ".json") %}
+    {% set stats = load_data(path="data/archive-statistics.json") %}
+    {% set edition_summary = [item for item in stats.edition_summaries if item.id == edition.id] | first %}
+    {% set inventory = load_data(path="data/incentive-recordings.json") %}
+    {% set_global extras = [] %}
+    {% for playlist in inventory.playlists %}
+        {% set edition_extras = [recording for recording in playlist.recordings if recording.edition_id == edition.id] %}
+        {% set_global extras = [...extras, ...edition_extras] %}
+    {% endfor %}
+
+    <main id="archive-main" class="container archive-shell py-4" tabindex="-1" data-archive="{{ edition_summary.runs }}">
+        <p><a href="/archive/">{{ <svgs.icon name="arrow-left" /> }} Back to the archive</a></p>
+        <header class="archive-header archive-edition-header"{% if edition?.outline %} style="--edition-outline: {{ edition.outline }}"{% endif %}>
+
+            <div class="archive-edition-name">
+                {{ <archive.edition_logo edition={edition} /> }}<h1>{{ edition.title }}</h1>
+            </div>
+            {% if edition.starts_on and edition.ends_on %}
+                <p>{{ <svgs.icon name="calendar-event" /> }} {{ <archive.dates edition={edition} /> }}</p>
+            {% endif %}
+
+            {% if edition.venue %}
+                <p>{{ <svgs.icon name="geo-alt" /> }} {{ edition.venue }}</p>
+            {% endif %}
+
+            {% if edition.charity %}
+                <p>{{ <svgs.icon name="heart" /> }} Supporting {{ edition.charity }}{% if edition.raised_pence is defined and edition.raised_pence != none %} · {{ <archive.money pence={edition.raised_pence} /> }} raised{% endif %}</p>
+            {% endif %}
+
+            {{ page.content | safe }}
+            <p class="archive-muted">Recordings open in a new tab.</p>
+
+            <div class="archive-actions">
+                <a class="button archive-action" href="#all-runs">{{ <svgs.icon name="search" /> }} Browse runs</a>
+                {% for source in edition.sources %}
+                    {{ <archive.external_action url={source.url} label={source.label} icon="box-arrow-up-right" icon_after={true} /> }}
+                {% endfor %}
+                {% if extras | length > 0 %}
+                    <a class="button archive-action" href="#event-extras">{{ <svgs.icon name="gift" /> }} Incentives &amp; extras ({{ extras | length }})</a>
+                {% endif %}
+            </div>
+            {{ <archive.summary items={[["Archived runs", edition_summary.runs], ["Recorded times", edition_summary.timed], ["Unique runners", edition_summary.runners]]} /> }}
+        </header>
+
+        <div class="archive-section-heading" id="all-runs" tabindex="-1"><h2>Runs &amp; showcases</h2><p class="archive-muted">Browse the recordings from this edition.</p></div>
+        {% include "parts/archive/filters.html" %}
+        {% set edition_url = page.path %}
+        {% set run_heading = "h3" %}
+        {% set runs = edition.runs %}
+        <div class="archive-catalogue" data-archive-catalogue data-view="gallery">
+            <div data-archive-group data-edition="{{ edition.title }}" data-edition-id="{{ edition.id }}">
+                {% include "parts/archive/runs.html" %}
+            </div>
+        </div>
+        <p class="archive-empty" data-archive-empty hidden>No runs match your filters.</p>
+
+        {% if extras | length > 0 %}
+            <div class="archive-section-heading" id="event-extras" tabindex="-1"><h2>Donation incentives &amp; extras</h2><p><a href="/archive/incentives/">Browse extras from all editions {{ <svgs.icon name="arrow-right" /> }}</a></p></div>
+            <div class="archive-runs">
+                {% for recording in extras %}
+                    {{ <archive.extra_card recording={recording} outline={edition?.outline or ""} /> }}
+                {% endfor %}
+            </div>
+        {% endif %}
+    </main>
+    <script src="/scripts/archive.js?h={{ get_hash(path='scripts/archive.js', sha_type=256, base64=false) }}" defer></script>
+{% endblock outercontents %}

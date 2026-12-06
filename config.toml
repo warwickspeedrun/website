@@ -26,21 +26,21 @@ paths_keep_dates = true
 [extra]
 # data/event.json --> npm run event, not manual modification here
 # BEGIN GENERATED EVENT
-event_year = "2026"
-submissions_open_time = ""
-submissions_open_date = "-"
-sub_close_time = "2026-01-31T23:59:00Z"
-subs_close_date = "31st Jan"
-schedule_release_date = "2nd Feb"
-show_schedule = true
-countdown_time = "2026-02-14T10:00:00Z"
-end_time = "2026-02-15T21:00:00Z"
-event_start_date = "14th Feb 2026"
-event_date_range = "14-15th Feb"
+event_year = "2027"
+submissions_open_time = "2026-12-07T23:00:00Z"
+submissions_open_date = "7th Dec 2026"
+sub_close_time = "2027-02-19T23:59:00Z"
+subs_close_date = "19th Feb"
+schedule_release_date = "22nd Feb"
+show_schedule = false
+has_signup = false
+has_donate = false
+has_volunteer = false
+countdown_time = "2027-03-13T10:00:00Z"
+end_time = "2027-03-14T21:00:00Z"
+event_date_range = "13-14th Mar"
 campus_location = "SU Atrium"
 campus_location_url = "https://link.mazemap.com/BF97vtlk"
-money_raised = "£17,000"
-signup_link = "https://oengus.fun/WASD2026"
 # END GENERATED EVENT
 
 website_point_of_contact = "Raven"

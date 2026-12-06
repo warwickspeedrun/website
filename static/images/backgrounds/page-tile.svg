@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="384" viewBox="0 0 96 384" fill="none" stroke-width="2">
+  <style>
+    svg { stroke: #fff; stroke-opacity: .08; }
+    @media (prefers-color-scheme: light) { svg { stroke: #111218; stroke-opacity: .10; } }
+  </style>
+  <rect x="8.72" y="12.72" width="80.56" height="80.56" rx="15.51"/>
+  <rect x="-39.28" y="108.72" width="80.56" height="80.56" rx="15.51"/>
+  <rect x="56.72" y="108.72" width="80.56" height="80.56" rx="15.51"/>
+  <rect x="-63.28" y="204.72" width="80.56" height="80.56" rx="15.51"/>
+  <rect x="32.72" y="204.72" width="80.56" height="80.56" rx="15.51"/>
+  <rect x="-15.28" y="300.72" width="80.56" height="80.56" rx="15.51"/>
+  <rect x="80.72" y="300.72" width="80.56" height="80.56" rx="15.51"/>
+</svg>

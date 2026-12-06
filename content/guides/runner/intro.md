@@ -1,4 +1,5 @@
 +++
+render = false
 +++
 
 WASD {{ config.extra.event_year }} will be on-site at the University of Warwick, UK, in the <a target="_blank" href="{{ config.extra.campus_location_url }}">{{ config.extra.campus_location }}</a>, and streamed live to [Twitch](/twitch).

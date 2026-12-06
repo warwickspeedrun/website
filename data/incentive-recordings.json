@@ -1,0 +1,206 @@
+{
+  "playlists": [
+    {
+      "source": {
+        "label": "Donation Incentives",
+        "url": "https://www.youtube.com/playlist?list=PL0cMFmWyMFGLfjKrvDL6uaL5YrpRSxu5Z"
+      },
+      "recordings": [
+        {
+          "edition_id": "2025",
+          "title": "Baby Food & Spicy Noodles",
+          "vod": "https://www.youtube.com/watch?v=wwbeYlmbDaQ",
+          "threshold_pence": null
+        },
+        {
+          "edition_id": "2025",
+          "title": "Return of the Shake",
+          "vod": "https://www.youtube.com/watch?v=nHyxlAuJVX8",
+          "threshold_pence": null
+        },
+        {
+          "edition_id": "2025",
+          "title": "Return of THE Lethal Shake 2 & More Baby Food",
+          "vod": "https://www.youtube.com/watch?v=ZGBlVDrjw0k",
+          "threshold_pence": null
+        },
+        {
+          "edition_id": "2025",
+          "title": "Kirby & Maid Tour Campus",
+          "vod": "https://www.youtube.com/watch?v=fRzPb5G2LX0",
+          "threshold_pence": null
+        },
+        {
+          "edition_id": "2024",
+          "title": "Lethal Shake 1",
+          "vod": "https://www.youtube.com/watch?v=wQXxArb53Q4",
+          "threshold_pence": null
+        },
+        {
+          "edition_id": "2024",
+          "title": "Lethal Shakes 2 & 3",
+          "vod": "https://www.youtube.com/watch?v=PYjPrr1TVa8",
+          "threshold_pence": null
+        },
+        {
+          "edition_id": "2024",
+          "title": "Mario & Luigi Find a Flagpole",
+          "vod": "https://www.youtube.com/watch?v=xECJ8IhI9NM",
+          "threshold_pence": null
+        },
+        {
+          "edition_id": "2024",
+          "title": "Mario Flagpole Clips",
+          "vod": "https://www.youtube.com/watch?v=UrGBPgx7-BY",
+          "threshold_pence": null
+        },
+        {
+          "edition_id": "2024",
+          "title": "Drenching our Commentators in Purple!",
+          "vod": "https://www.youtube.com/watch?v=CsAugYJ9xaY",
+          "threshold_pence": null
+        },
+        {
+          "edition_id": "2023",
+          "title": "🏁 6.4 Scoville Hot Sauce, Binley Mega Trippy (WASD 2023)",
+          "vod": "https://www.youtube.com/watch?v=KdtVxP-9FPY",
+          "threshold_pence": null
+        },
+        {
+          "edition_id": "2023",
+          "title": "🏁 60k Scoville Hot Sauce Challenge (WASD 2023)",
+          "vod": "https://www.youtube.com/watch?v=Oc_lcEquiS4",
+          "threshold_pence": null
+        },
+        {
+          "edition_id": "2023",
+          "title": "🏁 600k Hot Sauce, Amogus Campus Lap (WASD 2023)",
+          "vod": "https://www.youtube.com/watch?v=twdLPC7Jea8",
+          "threshold_pence": null
+        },
+        {
+          "edition_id": "2023",
+          "title": "🏁 Amogus Campus Lap, Part 2 (WASD 2023)",
+          "vod": "https://www.youtube.com/watch?v=2r9SVxwu2LM",
+          "threshold_pence": null
+        }
+      ]
+    },
+    {
+      "source": {
+        "label": "WASD 2026 - Donation Incentives & Extras",
+        "url": "https://www.youtube.com/playlist?list=PL0cMFmWyMFGKZYNHF1USZReRbOISy8vxW"
+      },
+      "recordings": [
+        {
+          "edition_id": "2026",
+          "title": "WASD GOES TO FRANCE",
+          "vod": "https://www.youtube.com/watch?v=w1g3tpzdqLw",
+          "threshold_pence": null
+        },
+        {
+          "edition_id": "2026",
+          "title": "£150: Is it mayonnaise, or custard?",
+          "vod": "https://www.youtube.com/watch?v=aDKIWtBZarI",
+          "threshold_pence": 15000
+        },
+        {
+          "edition_id": "2026",
+          "title": "£275: Campus Any%",
+          "vod": "https://www.youtube.com/watch?v=P3NDD6IeD0o",
+          "threshold_pence": 27500
+        },
+        {
+          "edition_id": "2026",
+          "title": "[Beat 2022 WASD] £539.69: Stock Shots",
+          "vod": "https://www.youtube.com/watch?v=wpzf2i3B83o",
+          "threshold_pence": 53969
+        },
+        {
+          "edition_id": "2026",
+          "title": "[Beat 2021 Summer WASD] £621.69: WASD gives out flowers",
+          "vod": "https://www.youtube.com/watch?v=sV13ZmcwKN0",
+          "threshold_pence": 62169
+        },
+        {
+          "edition_id": "2026",
+          "title": "£876.64: Valentine's - Shove a cucumber through someone's letterbox",
+          "vod": "https://www.youtube.com/watch?v=xrlWnnFbn6s",
+          "threshold_pence": 87664
+        },
+        {
+          "edition_id": "2026",
+          "title": "[Beat 2025 WASD] £1190: Sentenced to Birmingham",
+          "vod": "https://www.youtube.com/watch?v=2Rx0x5eoKUc",
+          "threshold_pence": 119000
+        },
+        {
+          "edition_id": "2026",
+          "title": "[Beat 2024 WASD] £1616.96: Squash Bath",
+          "vod": "https://www.youtube.com/watch?v=XFehrkP-l1U",
+          "threshold_pence": 161696
+        },
+        {
+          "edition_id": "2026",
+          "title": "SQUASH BATH BUT BIG SCREEN",
+          "vod": "https://www.youtube.com/watch?v=c_rHGCl8lnc",
+          "threshold_pence": null
+        },
+        {
+          "edition_id": "2026",
+          "title": "Day 2 Donation Incentive Update",
+          "vod": "https://www.youtube.com/watch?v=Ml36YjsCgIw",
+          "threshold_pence": null
+        },
+        {
+          "edition_id": "2026",
+          "title": "£1850: Lethal Shake 4 [AUDIENCE CHOICE]",
+          "vod": "https://www.youtube.com/watch?v=CMoNKwuJB5A",
+          "threshold_pence": 185000
+        },
+        {
+          "edition_id": "2026",
+          "title": "Lethal Shake 4 Results",
+          "vod": "https://www.youtube.com/watch?v=fDdxlE6ukJk",
+          "threshold_pence": null
+        },
+        {
+          "edition_id": "2026",
+          "title": "£3000: Name the Monster flavour blindfolded",
+          "vod": "https://www.youtube.com/watch?v=WU0FqhWCjYY",
+          "threshold_pence": 300000
+        },
+        {
+          "edition_id": "2026",
+          "title": "£3500: WASD Ukelele Apology Video",
+          "vod": "https://www.youtube.com/watch?v=iyy6PnlRee4",
+          "threshold_pence": 350000
+        },
+        {
+          "edition_id": "2026",
+          "title": "£4000: Horror Film (feat. Nothing But The Humanities Building)",
+          "vod": "https://www.youtube.com/watch?v=cp-D8MLA9Pg",
+          "threshold_pence": 400000
+        },
+        {
+          "edition_id": "2026",
+          "title": "More Donations & Big Speeches",
+          "vod": "https://www.youtube.com/watch?v=G2LDlZhqka4",
+          "threshold_pence": null
+        },
+        {
+          "edition_id": "2026",
+          "title": "More Speeches & Fanfic",
+          "vod": "https://www.youtube.com/watch?v=QLFBuuNKoAY",
+          "threshold_pence": null
+        },
+        {
+          "edition_id": "2026",
+          "title": "£5000: Raven gets their ear pierced",
+          "vod": "https://www.youtube.com/watch?v=fOQWIS7shdY",
+          "threshold_pence": 500000
+        }
+      ]
+    }
+  ]
+}

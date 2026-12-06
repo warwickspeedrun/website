@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+{% block main_extra %}{% endblock %}
+{% block outercontents %}
+    {% include "parts/archive/navigation.html" %}
+    {% set stats = load_data(path="data/archive-statistics.json") %}
+    {% set archive_url = "/archive/" %}
+    <main id="archive-main" class="container archive-shell py-4" tabindex="-1">
+        <p><a href="{{ archive_url }}">{{ <svgs.icon name="arrow-left" /> }} Back to the archive</a></p>
+        <header class="archive-header archive-header--summary">
+            <h1>{{ section.title }}</h1>
+            {{ section.content | safe }}
+            {{ <archive.summary items={[["Total runs & demos", stats.completed]]} /> }}
+        </header>
+        <nav class="archive-jumps" aria-label="Statistics sections">
+            <p>On this page:</p>
+            <ul>
+                <li><a href="#participation">Runs by edition</a></li>
+                <li><a href="#runners">Runner participation</a></li>
+                <li><a href="#games">Games</a></li>
+                <li><a href="#commentary">Commentary</a></li>
+                <li><a href="#fundraising">Fundraising by edition</a></li>
+            </ul>
+        </nav>
+
+        <div class="archive-section-heading" id="participation" tabindex="-1"><h2>Runs by edition</h2></div>
+
+        <ul class="archive-chart">
+            {% for row in stats.participation %}
+                <li><span>{{ row.title }}</span><span class="archive-chart-value">{{ row.count }}</span><span class="archive-chart-track" aria-hidden="true"><span class="archive-chart-fill" style="width: {{ row.percent }}%"></span></span></li>
+            {% endfor %}
+        </ul>
+
+        <div class="archive-section-heading" id="runners" tabindex="-1"><h2>Most frequent runners</h2></div>
+
+        {% set rows = stats.runners %}
+        {% include "parts/archive/ranking.html" %}
+
+        <div class="archive-section-heading" id="games" tabindex="-1"><h2>Most frequently run games</h2></div>
+
+        {% set rows = stats.games %}
+        {% include "parts/archive/ranking.html" %}
+
+        <div class="archive-section-heading" id="commentary" tabindex="-1"><h2>Commentary credits</h2></div>
+
+        {% if stats.commentators | length > 0 %}
+            {% set rows = stats.commentators %}
+            {% include "parts/archive/ranking.html" %}
+        {% else %}
+            <p>No commentary credits have been added yet.</p>
+        {% endif %}
+
+        <div class="archive-section-heading" id="fundraising" tabindex="-1"><h2>Fundraising by edition</h2></div>
+
+        <p>Total raised: <strong>{{ stats.fundraising_total or 'Not recorded' }}</strong></p>
+        <ul class="archive-chart archive-chart-money">
+            {% for row in stats.fundraising %}
+                <li>
+                    <span>{{ row.title }}</span>
+                    <span class="archive-chart-value">
+                        {% if not row.fundraising_applicable %}
+                            Not applicable
+                        {% else %}
+                            {{ row.raised or 'Not recorded' }}
+                        {% endif %}
+                    </span>
+
+                    {% if row.raised != none %}
+                        <span class="archive-chart-track" aria-hidden="true"><span class="archive-chart-fill" style="width: {{ row.percent }}%"></span></span>
+                    {% endif %}
+                </li>
+            {% endfor %}
+        </ul>
+    </main>
+{% endblock outercontents %}

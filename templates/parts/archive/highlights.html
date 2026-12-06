@@ -1,0 +1,37 @@
+{% set highlights = load_data(path="data/archive-highlights.json") %}
+{% set_global visible_highlights = [] %}
+
+{% for highlight in highlights %}
+    {% set featured_edition = load_data(path="data/archive/" ~ highlight.edition_id ~ ".json") %}
+    {% set featured = [run for run in featured_edition.runs if run.id == highlight.run_id and not run?.unlisted] %}
+
+    {% if featured | length > 0 %}
+        {% set run = featured | first %}
+        {% set_global visible_highlights = [...visible_highlights, [featured_edition, run]] %}
+    {% endif %}
+{% endfor %}
+{% if visible_highlights | length > 0 %}
+    <div class="archive-section-heading{% if highlight_scroll %} highlight-strip-heading{% endif %}">
+        <div>
+            <h2>Tasters of WASD</h2>
+        </div>
+
+        {% if highlight_scroll %}
+            <div class="highlight-strip-controls" data-highlight-controls role="group" aria-label="Scroll featured runs" hidden>
+                <button type="button" class="highlight-strip-arrow" data-highlight-prev aria-label="Previous featured run" aria-controls="home-highlight-runs">{{ <svgs.icon name="chevron-left" /> }}</button>
+                <button type="button" class="highlight-strip-arrow" data-highlight-next aria-label="Next featured run" aria-controls="home-highlight-runs">{{ <svgs.icon name="chevron-right" /> }}</button>
+            </div>
+        {% endif %}
+    </div>
+    {% if highlight_scroll %}<div class="highlight-strip-frame" data-highlight-frame>{% endif %}
+    <div class="archive-runs archive-highlights{% if highlight_scroll %} archive-highlights-scroll{% endif %}"{% if highlight_scroll %} id="home-highlight-runs" data-highlight-scroll tabindex="0" role="region" aria-label="Featured runs"{% endif %}>
+        {% for highlight in visible_highlights %}
+            {% set featured_edition = highlight[0] %}
+            {% set run = highlight[1] %}
+            {% set featured_page = get_page(path='archive/' ~ featured_edition.id ~ '.md') %}
+            {{ <archive.run_card run={run} edition={featured_edition} edition_url={featured_page.path} featured={true} eager={not highlight_scroll and loop.first} /> }}
+        {% endfor %}
+    </div>
+
+    {% if highlight_scroll %}</div>{% endif %}
+{% endif %}

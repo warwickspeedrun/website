@@ -1,37 +1,49 @@
 <section id="about" class="section">
     <div class="container">
         <div>
-            <div class="content clearfix">
+            <div class="home-intro clearfix">
                 <div id="stopwatch-column" class="float-lg-end d-none d-lg-block ms-3 my-5 pt-5 pb-3">
                     {{ <svgs.stopwatch /> }}
                 </div>
-                <h1>Warwick's Awesome Speedruns and Demos</h1>
+
+                <h2>Warwick's Awesome Speedruns and Demos</h2>
                 <hr class="title-divider">
                 {{ <md.get_content path="front/intro.md" /> | safe }}
+                {% set stats = load_data(path="data/archive-statistics.json") %}
+                {% if stats.fundraising_total != none %}
+                    <p>To date, WASD has raised {{ stats.fundraising_total }}!</p>
+                {% endif %}
             </div>
         </div>
 
-        <div id="timeline-container">
+        <section class="home-timeline" aria-labelledby="timeline-title">
             {% include "parts/timeline.html" %}
-        </div>
-        <div class="logo-level">
-            <h4>Partners</h4>
-            {{ <md.get_content path="front/partners.html" /> }}
+        </section>
+
+        <div class="archive-shell home-highlights" data-highlight-strip>
+            {% set highlight_scroll = true %}
+            {% include "parts/archive/highlights.html" %}
+            <p class="home-highlights-more"><a href="/archive/#all-runs">Explore all runs and demos {{ <svgs.icon name="arrow-right" /> }}</a></p>
         </div>
 
-        {% set spon = <md.get_content path="front/sponsors.html" /> -%}
+        <div class="logo-level">
+            <h3>Partners</h3>
+            {{ <md.get_content path="assets/front/partners.html" /> }}
+        </div>
+
+        {% set spon = <md.get_content path="assets/front/sponsors.html" /> -%}
         {% if spon | trim != "" %}
 
         <div class="logo-level">
-            <h4>Sponsors</h4>
+            <h3>Sponsors</h3>
             {{ spon | safe }}
         </div>
         {% endif %}
         <div class="logo-level">
-            <h4>Supporting</h4>
+            <h3>Supporting</h3>
             <div class="logos">
                 <a class="opacity-hover" href="https://www.specialeffect.org.uk">
-                    <img src="{{ get_url(path='images/specialeffect.png') }}" alt="SpecialEffect" style="height: auto" />
+                    {{ <images.responsive path="assets/specialeffect.webp" widths={[320,500]} sizes="(max-width: 340px) calc(100vw - 24px), 316px" alt="SpecialEffect" quality={70} /> }}
                 </a>
             </div>
         </div>

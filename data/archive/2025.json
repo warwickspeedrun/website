@@ -1,0 +1,300 @@
+{
+  "id": "2025",
+  "title": "WASD 2025",
+  "outline": "#15B228",
+  "logo": "images/archive/2025/logo.webp",
+  "starts_on": "2025-02-08",
+  "ends_on": "2025-02-09",
+  "venue": "Esports Centre, University of Warwick",
+  "charity": "SpecialEffect",
+  "raised_pence": 119000,
+  "sources": [
+    {
+      "label": "Original schedule",
+      "url": "https://oengus.io/marathon/wasd2025/schedule/wasd2025"
+    },
+    {
+      "label": "VOD playlist",
+      "url": "https://www.youtube.com/playlist?list=PL0cMFmWyMFGL4WzLSBVEJ_fWD4JXlggpj"
+    },
+    {
+      "label": "Fundraising campaign",
+      "url": "https://tiltify.com/@warwickspeedrun/wasd-2025"
+    }
+  ],
+  "cover": "images/archive/2025/cover.webp",
+  "runs": [
+    {
+      "id": "oengus-43423",
+      "unlisted": false,
+      "game": "Splatoon 2: Octo Expansion",
+      "category": "Any% No Death Abuse",
+      "runners": [
+        "archivepizza"
+      ],
+      "commentators": [
+        "Keegan",
+        "Pick"
+      ],
+      "platform": "Nintendo Switch 1",
+      "estimate": "01:50:00",
+      "final_time": "01:26:59.92",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=io05I5Upx8Y",
+      "notes": null
+    },
+    {
+      "id": "oengus-43410",
+      "unlisted": false,
+      "game": "Pui Pui Molcar Let's! Molcar Party!",
+      "category": "All Minigames",
+      "runners": [
+        "InkyBat"
+      ],
+      "commentators": [],
+      "platform": "Nintendo Switch 1",
+      "estimate": "00:25:00",
+      "final_time": "00:15:54.46",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=AJp1DGRudqM",
+      "notes": null
+    },
+    {
+      "id": "oengus-43409",
+      "unlisted": false,
+      "game": "Power Rangers Time Force",
+      "category": "Any%",
+      "runners": [
+        "Deano95HD"
+      ],
+      "commentators": [
+        "Keegan"
+      ],
+      "platform": "PS1",
+      "estimate": "00:40:00",
+      "final_time": "00:29:32.14",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=jKFx-IODM-0",
+      "notes": null
+    },
+    {
+      "id": "oengus-43413",
+      "unlisted": false,
+      "game": "Genopanic",
+      "category": "Any% Race",
+      "runners": [
+        "ViperUK",
+        "brokenhyperlink"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": "01:40:00",
+      "final_time": "01:20:45.97",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=gv8Qa-OpVxU",
+      "notes": null
+    },
+    {
+      "id": "oengus-43411",
+      "unlisted": false,
+      "game": "Harry Potter and the Chamber of Secrets",
+      "category": "Any% Debug",
+      "runners": [
+        "Deano95HD"
+      ],
+      "commentators": [
+        "Keegan"
+      ],
+      "platform": "Game Boy Advance",
+      "estimate": "00:25:00",
+      "final_time": "00:20:13.79",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=j48eUQ4za3s",
+      "notes": null
+    },
+    {
+      "id": "oengus-43416",
+      "unlisted": false,
+      "game": "Kirby and the Forgotten Land",
+      "category": "Any% no HSJs",
+      "runners": [
+        "OblivionWing"
+      ],
+      "commentators": [
+        "Noah"
+      ],
+      "platform": "Nintendo Switch 1",
+      "estimate": "02:10:00",
+      "final_time": "02:00:42.66",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=OAzwk3VJj80",
+      "notes": null
+    },
+    {
+      "id": "oengus-43452",
+      "unlisted": false,
+      "game": "Pizza Tower",
+      "category": "Any% No Major Glitches Peppino",
+      "runners": [
+        "Flibbabumbo"
+      ],
+      "commentators": [
+        "OblivionWing",
+        "Noah"
+      ],
+      "platform": "PC",
+      "estimate": "01:30:00",
+      "final_time": "01:22:51.92",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=JRpqAdzUZgI",
+      "notes": null
+    },
+    {
+      "id": "oengus-43418",
+      "unlisted": false,
+      "game": "GGG - Jump King, Pogostuck, Getting Over It",
+      "category": "God Gamer Gauntlet",
+      "runners": [
+        "Tom",
+        "thelz31"
+      ],
+      "commentators": [
+        "Keegan",
+        "archivepizza"
+      ],
+      "platform": "PC",
+      "estimate": "00:45:00",
+      "final_time": "00:22:54.58",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=lY_opoyGKC4",
+      "notes": null
+    },
+    {
+      "id": "oengus-43420",
+      "unlisted": false,
+      "game": "Mario Kart Wii",
+      "category": "32 Tracks, No Items, Race",
+      "runners": [
+        "Flynt",
+        "Dams",
+        "Ayorastar"
+      ],
+      "commentators": [
+        "Raven",
+        "Ray",
+        "Keegan"
+      ],
+      "platform": "Wii",
+      "estimate": "01:50:00",
+      "final_time": "01:24:00.18",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=mWSRZnZ93t0",
+      "notes": null
+    },
+    {
+      "id": "oengus-43422",
+      "unlisted": false,
+      "game": "Kirby Star Allies",
+      "category": "Guest Star ???? Star Allies Go!",
+      "runners": [
+        "InkyBat"
+      ],
+      "commentators": [
+        "Noah",
+        "Keegan"
+      ],
+      "platform": "Nintendo Switch 1",
+      "estimate": "01:15:00",
+      "final_time": "01:05:04.64",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=ZTtSHphlrfA",
+      "notes": null
+    },
+    {
+      "id": "oengus-43426",
+      "unlisted": false,
+      "game": "Metal Gear Solid 3: Snake Eater",
+      "category": "Any% (or All Kerotans) European Extreme",
+      "runners": [
+        "NickRPGreen"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": "01:25:00",
+      "final_time": "01:38:18.42",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=XVw3HGGaLwQ",
+      "notes": null
+    },
+    {
+      "id": "oengus-43425",
+      "unlisted": false,
+      "game": "Geoguessr",
+      "category": "50 Country Streak NM (An Arbitrary World)",
+      "runners": [
+        "Zach",
+        "bozbez"
+      ],
+      "commentators": [
+        "Millie",
+        "Dixonary",
+        "frkon"
+      ],
+      "platform": "N/A",
+      "estimate": "00:40:00",
+      "final_time": "00:46:40.73",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=PLcaiiKzVro",
+      "notes": null
+    },
+    {
+      "id": "oengus-43415",
+      "unlisted": false,
+      "game": "Resident Evil: Code: Veronica X",
+      "category": "Any % - Glitched W/ Door Skip",
+      "runners": [
+        "SpenceSpeedruns"
+      ],
+      "commentators": [],
+      "platform": "PS3",
+      "estimate": "01:45:00",
+      "final_time": "01:26:54.73",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=i8amB-c74HY",
+      "notes": null
+    },
+    {
+      "id": "oengus-43427",
+      "unlisted": false,
+      "game": "Unsighted",
+      "category": "Any%",
+      "runners": [
+        "Skuullty"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": "00:40:00",
+      "final_time": "00:28:45.74",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=HEmx8Gv6_Ls",
+      "notes": null
+    },
+    {
+      "id": "oengus-43428",
+      "unlisted": false,
+      "game": "Celeste",
+      "category": "Bingo Race",
+      "runners": [
+        "Cecelia42",
+        "Snowy"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": "01:00:00",
+      "final_time": "01:04:59.06",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=mpeaZfwVwVo",
+      "notes": "DONATION WARS"
+    }
+  ]
+}

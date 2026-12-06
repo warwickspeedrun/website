@@ -1,0 +1,294 @@
+{
+  "id": "2023",
+  "title": "WASD 2023",
+  "outline": "#3A84E0",
+  "logo": "images/archive/2023/logo.webp",
+  "starts_on": "2023-02-11",
+  "ends_on": "2023-02-12",
+  "venue": "SU Atrium, University of Warwick",
+  "charity": "SpecialEffect",
+  "raised_pence": 134536,
+  "sources": [
+    {
+      "label": "Original schedule",
+      "url": "https://oengus.io/marathon/wasd2023/schedule/1"
+    },
+    {
+      "label": "VOD playlist",
+      "url": "https://www.youtube.com/playlist?list=PL0cMFmWyMFGJfZ_QQoANN5_FYeYio1BHf"
+    },
+    {
+      "label": "Fundraising campaign",
+      "url": "https://tiltify.com/@warwickspeedrun/wasd-2023"
+    }
+  ],
+  "cover": "images/archive/2023/cover.webp",
+  "runs": [
+    {
+      "id": "oengus-24269",
+      "unlisted": false,
+      "game": "Chippy",
+      "category": "Gauntlet",
+      "runners": [
+        "RisingStar"
+      ],
+      "commentators": [
+        "Keegan"
+      ],
+      "platform": "PC",
+      "estimate": "01:00:00",
+      "final_time": "00:50:02",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=i2tEI-gYr78",
+      "notes": null
+    },
+    {
+      "id": "oengus-24270",
+      "unlisted": false,
+      "game": "Super Mario 3D World + Bowser's Fury",
+      "category": "Super Mario 3D World - Any%",
+      "runners": [
+        "Podz"
+      ],
+      "commentators": [
+        "Keegan"
+      ],
+      "platform": "Nintendo Switch 1",
+      "estimate": "01:50:00",
+      "final_time": "01:43:33",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=YWqHor1Zwkg",
+      "notes": null
+    },
+    {
+      "id": "oengus-24271",
+      "unlisted": false,
+      "game": "Hollow Knight",
+      "category": "Cartographer (Dapper Mapper)",
+      "runners": [
+        "HarryTalks"
+      ],
+      "commentators": [
+        "mat.k"
+      ],
+      "platform": "PC",
+      "estimate": "00:50:00",
+      "final_time": "00:54:07",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=kePARTr801s",
+      "notes": null
+    },
+    {
+      "id": "oengus-24673",
+      "unlisted": false,
+      "game": "Hades",
+      "category": "3 Weapons (Modded)",
+      "runners": [
+        "Pick"
+      ],
+      "commentators": [
+        "Samit",
+        "mat.k"
+      ],
+      "platform": "PC",
+      "estimate": "01:10:00",
+      "final_time": "00:55:24",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=b1ePKR-y6uM",
+      "notes": null
+    },
+    {
+      "id": "oengus-24274",
+      "unlisted": false,
+      "game": "osu!mania (4 keys)",
+      "category": "5 x 6*+ S rank speedrun",
+      "runners": [
+        "grhkm"
+      ],
+      "commentators": [
+        "Samit",
+        "Keegan"
+      ],
+      "platform": "PC",
+      "estimate": "00:20:00",
+      "final_time": "00:23:01",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=zfYbXcsUqgo",
+      "notes": null
+    },
+    {
+      "id": "oengus-24275",
+      "unlisted": false,
+      "game": "Mario Kart Wii",
+      "category": "32 Tracks (No Items)",
+      "runners": [
+        "IronScorpion"
+      ],
+      "commentators": [
+        "Keegan",
+        "Samit"
+      ],
+      "platform": "Wii U",
+      "estimate": "01:30:00",
+      "final_time": "01:23:55",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=Icdp2llnWJ4",
+      "notes": null
+    },
+    {
+      "id": "oengus-24276",
+      "unlisted": false,
+      "game": "Portal 2",
+      "category": "Inbounds No SLA",
+      "runners": [
+        "Fridge"
+      ],
+      "commentators": [
+        "Samit",
+        "mat.k",
+        "Henry"
+      ],
+      "platform": "PC",
+      "estimate": "01:10:00",
+      "final_time": "01:06:29",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=C69qzrRZ_pI",
+      "notes": null
+    },
+    {
+      "id": "oengus-24670",
+      "unlisted": false,
+      "game": "Celeste",
+      "category": "Any% Race",
+      "runners": [
+        "Smol_Panda",
+        "OblivionWing"
+      ],
+      "commentators": [
+        "Keegan",
+        "Samit"
+      ],
+      "platform": "PC",
+      "estimate": "01:10:00",
+      "final_time": "01:00:36",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=i7xjCLAg-60",
+      "notes": null
+    },
+    {
+      "id": "oengus-24281",
+      "unlisted": true,
+      "game": "Dokapon Kingdom",
+      "category": "Any% w/o AI",
+      "runners": [
+        "miss_oranje_disco_dancer"
+      ],
+      "commentators": [
+        "Keegan"
+      ],
+      "platform": "Wii",
+      "estimate": "01:40:00",
+      "final_time": "01:41:37",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=RkbD04R80zk",
+      "notes": null
+    },
+    {
+      "id": "oengus-24672",
+      "unlisted": false,
+      "game": "Metal Gear (MSX)",
+      "category": "100% (PS2 PAL)",
+      "runners": [
+        "hau5test"
+      ],
+      "commentators": [
+        "Keegan"
+      ],
+      "platform": "PS2",
+      "estimate": "00:35:00",
+      "final_time": "00:35:34",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=7usv_xT24y4",
+      "notes": null
+    },
+    {
+      "id": "oengus-24283",
+      "unlisted": false,
+      "game": "Sonic & Knuckles",
+      "category": "Any%",
+      "runners": [
+        "pho"
+      ],
+      "commentators": [
+        "Keegan",
+        "??"
+      ],
+      "platform": "Sega Genesis",
+      "estimate": "00:35:00",
+      "final_time": "00:29:10",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=bymVM-Sz84s",
+      "notes": null
+    },
+    {
+      "id": "oengus-24284",
+      "unlisted": false,
+      "game": "SuperTux",
+      "category": "Any% v0.5.1 Forest",
+      "runners": [
+        "Servalot"
+      ],
+      "commentators": [
+        "Keegan",
+        "mat.k"
+      ],
+      "platform": "PC",
+      "estimate": "00:20:00",
+      "final_time": "00:16:20",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=vojx7jdiPeM",
+      "notes": null
+    },
+    {
+      "id": "oengus-24285",
+      "unlisted": false,
+      "game": "Splatoon 3",
+      "category": "Any% (2.0.0+)",
+      "runners": [
+        "Pick"
+      ],
+      "commentators": [
+        "Keegan",
+        "Samit",
+        "mat.k",
+        "??"
+      ],
+      "platform": "Nintendo Switch 1",
+      "estimate": "01:20:00",
+      "final_time": "01:13:28",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=00IS27Lezy0",
+      "notes": null
+    },
+    {
+      "id": "oengus-24286",
+      "unlisted": false,
+      "game": "Zool (sega master system)",
+      "category": "Relay Race",
+      "runners": [
+        "pho",
+        "3gotistical"
+      ],
+      "commentators": [
+        "Keegan",
+        "Joel"
+      ],
+      "platform": "Sega Master System",
+      "estimate": "00:10:00",
+      "final_time": "00:09:18",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=YKJ_8cKXQzM",
+      "notes": "Shoutout everyone else!"
+    }
+  ]
+}

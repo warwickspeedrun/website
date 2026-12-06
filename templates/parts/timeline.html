@@ -1,21 +1,25 @@
-<h4 id="timeline-title">Timeline</h4>
+<h2 id="timeline-title">Event timeline</h2>
 <div id="timeline-div">
-    <ul class="timeline" id="timeline">
+    <ol class="timeline" id="timeline">
         <li class="tl-elem" data-milestone="opens">
             <div class="timestamp">{{ e.submissions_open_date }}</div>
             <div class="status">Submissions Open</div>
+            <span class="timeline-state" data-milestone-state hidden></span>
         </li>
         <li class="tl-elem" data-milestone="closes">
             <div class="timestamp">{{ e.subs_close_date }}</div>
             <div class="status">Submissions Close</div>
+            <span class="timeline-state" data-milestone-state hidden></span>
         </li>
         <li class="tl-elem" data-milestone="schedule">
             <div class="timestamp">{{ e.schedule_release_date }}</div>
             <div class="status">{% if e.show_schedule %}Schedule Released{% else %}Schedule Release (expected){% endif %}</div>
+            <span class="timeline-state" data-milestone-state hidden></span>
         </li>
         <li class="tl-elem" data-milestone="event">
             <div class="timestamp">{{ e.event_date_range }}</div>
             <div class="status">WASD!</div>
+            <span class="timeline-state" data-milestone-state hidden></span>
         </li>
-    </ul>
+    </ol>
 </div>

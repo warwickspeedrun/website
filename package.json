@@ -5,11 +5,14 @@
   "scripts": {
     "theme": "node scripts/sync-theme.cjs",
     "theme:check": "node scripts/sync-theme.cjs --check",
-    "serve": "npm run sync && zola serve",
+    "serve": "npm run sync && npm run archive:thumbnails && ./bin/zola serve",
     "event": "node scripts/sync-event.cjs",
     "event:check": "node scripts/sync-event.cjs --check",
-    "sync": "npm run theme && npm run event",
+    "sync": "npm run theme && npm run event && npm run archive:check && npm run archive:stats",
     "test": "node --test",
-    "check": "npm run theme:check && npm run event:check && npm test"
+    "check": "npm run theme:check && npm run event:check && npm run archive:check && npm test",
+    "archive:check": "node scripts/archive.cjs check",
+    "archive:stats": "node scripts/archive-stats.cjs",
+    "archive:thumbnails": "node scripts/archive-thumbnails.cjs"
   }
 }

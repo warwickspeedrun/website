@@ -1,0 +1,37 @@
+{% component images.responsive(path, widths, sizes, alt = "", eager = false, quality = 82, link_width = 0, link_label = "") -%}
+    {%- set source_hash = get_hash(path=path, sha_type=256, base64=false) -%}
+    {%- set metadata = get_image_metadata(path=path) -%}
+    {%- set largest = widths | last -%}
+
+    {%- if metadata.width < largest -%}
+        {%- set largest = metadata.width -%}
+    {%- endif -%}
+
+    {%- set image = resize_image(path=path, width=largest, op="fit_width", format="webp", quality=quality) -%}
+    {%- set src = "/processed_images/" ~ (image.url | split(pat="/processed_images/") | last) ~ "?h=" ~ source_hash -%}
+
+    {%- set srcset = [] -%}
+    {%- for width in widths -%}
+        {%- if width < largest -%}
+            {%- set variant = resize_image(path=path, width=width, op="fit_width", format="webp", quality=quality) -%}
+            {%- set url = "/processed_images/" ~ (variant.url | split(pat="/processed_images/") | last) ~ "?h=" ~ source_hash -%}
+            {%- set_global srcset = [...srcset, url ~ " " ~ variant.width ~ "w"] -%}
+        {%- endif -%}
+    {%- endfor -%}
+    {%- set srcset = [...srcset, src ~ " " ~ image.width ~ "w"] -%}
+
+    {% if link_width -%}
+        {% set link = resize_image(path=path, width=link_width, op="fit_width", format="webp", quality=quality) -%}
+        <a href="/processed_images/{{ link.url | split(pat="/processed_images/") | last }}?h={{ source_hash }}" aria-label="{{ link_label }}">
+    {%- endif -%}
+    <img src="{{ src }}" srcset="{{ srcset | join(sep=', ') }}" sizes="{{ sizes }}" width="{{ image.width }}" height="{{ image.height }}"{% if eager %} loading="eager" fetchpriority="high"{% else %} loading="lazy" decoding="async"{% endif %} alt="{{ alt }}">{% if link_width %}</a>{% endif %}
+
+{%- endcomponent images.responsive %}
+
+{% component images.whats_on(path, alt) -%}
+    {{ <images.responsive path={path} widths={[480,800,960,1440]} sizes="(min-width: 992px) 460px, (min-width: 768px) 696px, (min-width: 576px) 516px, calc(100vw - 24px)" alt={alt} /> }}
+{%- endcomponent images.whats_on %}
+
+{% component images.guide(path, widths, alt, quality = 82, link_width = 0, link_label = "") -%}
+    {{ <images.responsive path={path} widths={widths} sizes="(min-width: 992px) 412px, (min-width: 768px) 648px, (min-width: 576px) 468px, calc(100vw - 56px)" alt={alt} quality={quality} link_width={link_width} link_label={link_label} /> }}
+{%- endcomponent images.guide %}

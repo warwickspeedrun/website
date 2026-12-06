@@ -1,0 +1,7 @@
+services:
+  warwickspeedrun:
+    container_name: warwickspeedrun
+    image: warwickspeedrun
+    ports:
+      - "1111:80"  # prod
+      - "1112:81"  # draft

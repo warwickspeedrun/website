@@ -1,0 +1,10 @@
+**
+!Dockerfile
+!nginx.conf
+!redirects.conf
+!prod/
+!prod/public/
+!prod/public/**
+!draft/
+!draft/public/
+!draft/public/**

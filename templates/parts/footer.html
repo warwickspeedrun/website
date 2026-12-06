@@ -1,25 +1,18 @@
 <footer class="footer">
-    {{ <svgs.footer_wave /> }}
 
-    <div class="section">
+    <div class="footer-content">
         <div class="container">
-            <div class="row align-items-end">
-                <div class="col-lg-4 text-center text-md-start">
-                    <h3 class="socials-title">Socials</h3>
-                        <ul class="socials ps-0">
-                            <li><a target="_blank" href="{{ get_url(path='discord') }}" aria-label="WASD Discord"><i class="bi bi-discord"></i></a></li>
-                            <li><a target="_blank" href="{{ get_url(path='bluesky') }}" aria-label="WASD Bluesky">{{ <svgs.bluesky /> }}</a></li>
-                            <li><a target="_blank" href="{{ get_url(path='twitch') }}" aria-label="WASD Twitch"><i class="bi bi-twitch"></i></a></li>
-                            <li><a target="_blank" href="{{ get_url(path='vods') }}" aria-label="WASD VODs"><i
-                                class="bi bi-youtube"></i></a></li>
-                        </ul>
-                </div>
-                <div class="col-lg-8">
-                    <div id="copyright" class="content text-center">
-                        <p>Copyright &copy; <a target="_blank" href="https://uwcs.co.uk">University of Warwick Computing
-                            Society</a>.<br>Originally built by <a target="_blank" href="https://github.com/davidjrichardson">David
-                            Richardson</a>; Currently maintained by <a target="_blank" href="{{ e.website_point_link }}">{{ e.website_point_of_contact }}</a>; Hosted by <a target="_blank" href="https://github.com/uwcs">UWCS Tech Team</a></p>
-                    </div>
+            <div class="footer-details">
+                <h2 class="socials-title">Find us elsewhere</h2>
+                <ul class="socials list-unstyled">
+                    <li><a target="_blank" rel="noopener" href="/discord" aria-label="WASD Discord">{{ <svgs.icon name="discord" /> }}</a></li>
+                    <li><a target="_blank" rel="noopener" href="/bluesky" aria-label="WASD Bluesky">{{ <svgs.icon name="bluesky" /> }}</a></li>
+                    <li><a target="_blank" rel="noopener" href="/twitch" aria-label="WASD Twitch">{{ <svgs.icon name="twitch" /> }}</a></li>
+                    <li><a target="_blank" rel="noopener" href="https://www.youtube.com/@WarwickSpeedrun" aria-label="WASD YouTube (opens in a new tab)">{{ <svgs.icon name="youtube" /> }}</a></li>
+                    <li><a target="_blank" rel="noopener" href="https://www.instagram.com/warwick_speedrun/" aria-label="WASD Instagram (opens in a new tab)">{{ <svgs.icon name="instagram" /> }}</a></li>
+                </ul>
+                <div id="copyright">
+                    <p>Originally built by <a target="_blank" rel="noopener" href="https://github.com/davidjrichardson">David Richardson</a>; currently maintained by <a target="_blank" rel="noopener" href="{{ e.website_point_link }}">{{ e.website_point_of_contact }}</a>; hosted by <a target="_blank" rel="noopener" href="https://github.com/uwcs">UWCS Tech Team</a>.</p>
                 </div>
             </div>
         </div>

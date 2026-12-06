@@ -1,7 +1,7 @@
 .navbar {
     width: 100%;
     z-index: 5;
-    padding-top: 25px;
+    padding-block: clamp(1rem, 2vw, 1.5rem) .5rem;
 
     & .navbar-nav {
         display: flex;
@@ -9,15 +9,27 @@
         justify-content: space-between;
         align-items: center;
         flex-wrap: wrap;
-        flex-grow: 1;
+        gap: .65rem;
         width: 100%;
+        padding: 0;
+    }
+    & .nav-link {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: .4rem;
+        text-align: center;
+        line-height: 1.5;
+        padding: 10px 20px;
+        min-height: 44px;
+    }
+    & #dark-mode .icon { line-height: 1; }
 
-        height: auto;
-        padding: 0 1.5rem;
-
-        @include media-breakpoint-up(lg) {
-            flex-grow: 0;
-            height: 60px;
+    @media (max-width: 575.98px) {
+        & .navbar-nav {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
         }
+        & .nav-link { padding-inline: .5rem; min-width: 0; }
     }
 }

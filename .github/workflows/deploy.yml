@@ -37,8 +37,17 @@ jobs:
       - name: Install PurgeCSS per package-lock
         run: npm ci --ignore-scripts --no-audit --no-fund
 
-      - name: Check generated files and event tests
+      - name: Validate config and test
         run: npm run check
+
+      - name: Cache downloaded and processed images
+        uses: actions/cache@v6
+        with:
+          path: |
+            assets/thumbnails
+            static/processed_images
+          key: wasd-images-v2-${{ hashFiles('data/archive/*.json', 'data/incentive-recordings.json', 'assets/whats-on/*', 'templates/components/images.html') }}
+          restore-keys: wasd-images-v2-
 
       - name: Build site
         run: sh ./build.sh

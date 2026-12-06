@@ -1,42 +1,58 @@
-<div class="hero wasd-gradient">
+<div class="hero">
     {{ <navigation.bar home={true} /> }}
 
     <div class="hero-body">
         <div class="container">
             <div class="hero-items">
-                <img id="keys-logo" src="{{ get_url(path='images/header-logo.svg') }}" alt="WASD square-based logo" fetchpriority="high" />
-                <div class="descriptor-box">
-                    <div class="backing">
-                        <p>The largest student-led speedrunning marathon in the UK, supporting <a target="_blank" href="https://specialeffect.org.uk">SpecialEffect</a>.</p>
-                        <p data-phase="upcoming sub sub-closed schedule" hidden><strong>WASD {{ e.event_year }}</strong> starts on <strong>{{ e.event_start_date }}</strong>.</p>
+                <h1 class="hero-logo"><img id="keys-logo" width="511" height="368" src="/{{ assets.brand.header }}" alt="WASD {{ e.event_year }} - Speedrunning for charity" fetchpriority="high" /></h1>
+                <div class="hero-copy backing">
+                    <p class="hero-dates">{{ e.event_date_range }} · {{ e.campus_location }}</p>
+                    <div class="hero-description">
+                        <p>The largest student-led speedrunning marathon in the UK, supporting <a target="_blank" rel="noopener noreferrer" href="https://specialeffect.org.uk">SpecialEffect</a>.</p>
                         <p data-phase="upcoming" hidden>Submissions open on <strong>{{ e.submissions_open_date }}</strong> in <strong data-countdown></strong>.</p>
-                        <p data-phase="sub" hidden><strong>Submissions close</strong> on <strong>{{ e.subs_close_date }}</strong> in <strong data-countdown></strong>.</p>
-                        <p data-phase="sub" hidden><b>Want to take part?</b> Run submissions now open!</p>
+                        {% if e.has_signup %}
+                            <p data-phase="sub" hidden><strong>Submissions close</strong> on <strong>{{ e.subs_close_date }}</strong> in <strong data-countdown></strong>.</p>
+                            <p data-phase="sub" hidden><strong>Run submissions are open!</strong> First-time runners and demos are welcome.</p>
+                        {% else %}
+                            <p data-phase="sub" hidden>Run submissions are not yet available, but will be as soon as possible. Check our <a href="/discord">Discord</a> for updates.</p>
+                        {% endif %}
                         <p data-phase="sub-closed" hidden>Submissions are now closed, schedule will follow shortly.</p>
                         <p data-phase="sub-closed schedule" hidden>WASD starts in <strong data-countdown></strong>.</p>
-                        <p data-phase="schedule" hidden>Visit us at {{ e.campus_location }} or on <a target="_blank" href="{{ get_url(path='twitch') }}">Twitch</a></p>
-                        <p data-phase="schedule" hidden>Our <a target="_blank" href="{{ get_url(path='schedule') }}">schedule</a> has been released!</p>
-                        <p data-phase="during" hidden>WASD is now <strong><a target="_blank" href="{{ get_url(path='twitch') }}">live on Twitch</a></strong>!</p>
-                        <p data-phase="during" hidden>Donate <strong><a target="_blank" href="{{ get_url(path='donate') }}">on Tiltify!</a></strong></p>
+                        <p data-phase="schedule" hidden>Visit us at {{ e.campus_location }} or on <a target="_blank" rel="noopener noreferrer" href="/twitch">Twitch</a></p>
+                        {% if e.show_schedule %}
+                            <p data-phase="schedule" hidden>Our <a target="_blank" rel="noopener noreferrer" href="/schedule">schedule</a> has been released!</p>
+                        {% endif %}
+                        <p data-phase="during" hidden>WASD is now <strong><a target="_blank" rel="noopener noreferrer" href="/twitch">live on Twitch</a></strong>!</p>
+                        {% if e.has_donate %}
+                            <p data-phase="during" hidden>Donate <strong><a target="_blank" rel="noopener noreferrer" href="/donate">on Tiltify!</a></strong></p>
+                        {% endif %}
                         <p data-phase="after" hidden><strong>WASD {{ e.event_year }} has finished!</strong> Thanks for supporting us and SpecialEffect!</p>
                         <p data-phase="after" hidden>More info on WASD {{ e.event_year | int + 1 }} will be released soon ...</p>
-                        <noscript><p><strong>WASD {{ e.event_year }}</strong> &middot; <strong>{{ e.event_date_range }}</strong></p><p>For the latest event updates, visit our <a href="{{ get_url(path='discord') }}">Discord</a>.</p></noscript>
+                        <noscript><p>Submissions: {{ e.submissions_open_date }} - {{ e.subs_close_date }}. For the latest event updates, visit our <a href="/discord">Discord</a>.</p></noscript>
                     </div>
                 </div>
                 <div class="buttons">
-                    <a class="button fs-5" data-phase="sub" target="_blank" href="{{ get_url(path='signup') }}" hidden>Sign up</a>
-                    <a class="button fs-5" data-phase="sub" href="{{ get_url(path='howto') }}" hidden>How To</a>
-                    <a class="button fs-5" data-phase="sub sub-closed" href="{{ get_url(path='contribute') }}" hidden>Contribute</a>
-                    <a class="button fs-5" data-phase="schedule during" data-requires-schedule href="{{ get_url(path='schedule') }}" hidden>See the Schedule!</a>
-                    <a class="button fs-5" data-phase="sub-closed schedule" href="{{ get_url(path='guides/runner') }}" hidden>Runners Guide</a>
-                    <a class="button fs-5" data-phase="sub-closed schedule" href="{{ get_url(path='guides/travel') }}" hidden>Travel Guide</a>
-                    <a class="button fs-5" data-phase="during" href="{{ get_url(path='twitch') }}" hidden>Watch Us!</a>
-                    <a class="button fs-5" data-phase="during" href="{{ get_url(path='donate') }}" hidden>Donate</a>
+                    {% if e.has_signup %}
+                        <a class="button fs-5" data-phase="sub" target="_blank" rel="noopener noreferrer" href="/signup" hidden>Submit a run</a>
+                    {% endif %}
+                    <a class="button fs-5" data-phase="upcoming sub" href="/guides/learn/" hidden>New to speedrunning?</a>
+                    {% if e.has_volunteer %}
+                        <a class="button fs-5" data-phase="sub sub-closed" href="/contribute" hidden>Contribute</a>
+                    {% endif %}
+                    {% if e.show_schedule %}
+                        <a class="button fs-5" data-phase="schedule during" href="/schedule" hidden>See the Schedule!</a>
+                    {% endif %}
+                    <a class="button fs-5" data-phase="upcoming sub sub-closed schedule" href="/guides/runner/" hidden>Runner guide</a>
+                    <a class="button fs-5" data-phase="sub-closed schedule" href="/guides/travel/" hidden>Travel Guide</a>
+                    <a class="button fs-5" data-phase="during" href="/twitch" hidden>Watch Us!</a>
+                    {% if e.has_donate %}
+                        <a class="button fs-5" data-phase="during" href="/donate" hidden>Donate</a>
+                    {% endif %}
+                    <a class="button fs-5" data-phase="after" href="/archive/" hidden>Explore past runs</a>
+                    <noscript><a class="button" href="/guides/runner/">Runner guide</a>{% if e.has_signup %} <a class="button" href="/signup">Submission information</a>{% endif %}</noscript>
                 </div>
             </div>
         </div>
     </div>
-
-    {{ <svgs.hero_wave /> }}
 
 </div>

@@ -1,0 +1,345 @@
+{
+  "id": "2021",
+  "title": "WASD 2021",
+  "outline": "#4A19BA",
+  "logo": "images/archive/2021/logo.webp",
+  "starts_on": "2021-02-13",
+  "ends_on": "2021-02-14",
+  "venue": "Online via Twitch",
+  "charity": "SpecialEffect",
+  "raised_pence": 142815,
+  "cover": "images/archive/2021/cover.webp",
+  "sources": [
+    {
+      "label": "Original schedule",
+      "url": "https://oengus.io/marathon/wasd-2021/schedule/1"
+    },
+    {
+      "label": "VOD playlist",
+      "url": "https://www.youtube.com/playlist?list=PL0cMFmWyMFGLN1r6gZlciuI2v7dnM-ag-"
+    },
+    {
+      "label": "Fundraising campaign",
+      "url": "https://tiltify.com/@warwickspeedrun/wasd-2021"
+    }
+  ],
+  "runs": [
+    {
+      "id": "oengus-4939",
+      "unlisted": false,
+      "game": "Sound Voltex",
+      "category": "Showcase",
+      "runners": [
+        "Murtag"
+      ],
+      "commentators": [
+        "Zoggoth"
+      ],
+      "platform": "PC",
+      "estimate": "00:45:00",
+      "final_time": "00:52:41",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=bd1hlzqTyDk",
+      "notes": null
+    },
+    {
+      "id": "oengus-4940",
+      "unlisted": false,
+      "game": "Super Mario 3D World",
+      "category": "Mario%",
+      "runners": [
+        "QRL_Storm"
+      ],
+      "commentators": [
+        "Rockruff",
+        "Hex"
+      ],
+      "platform": "Wii U",
+      "estimate": "02:15:00",
+      "final_time": "02:05:18",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=lwgQvHPj-rw",
+      "notes": null
+    },
+    {
+      "id": "oengus-4942",
+      "unlisted": false,
+      "game": "Geoguessr",
+      "category": "3 Player UK 25k%",
+      "runners": [
+        "samthecoy",
+        "Dixonary",
+        "James"
+      ],
+      "commentators": [
+        "Itberyan"
+      ],
+      "platform": "PC",
+      "estimate": "00:40:00",
+      "final_time": "00:18:26",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=VdjntOfDYLU",
+      "notes": null
+    },
+    {
+      "id": "oengus-4943",
+      "unlisted": false,
+      "game": "Super Mario Galaxy 2",
+      "category": "Any%",
+      "runners": [
+        "Podz",
+        "Bandow"
+      ],
+      "commentators": [],
+      "platform": "Wii U (Virtual Console)",
+      "estimate": "03:25:00",
+      "final_time": "03:22:24",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=eehAByC5F6Y",
+      "notes": null
+    },
+    {
+      "id": "oengus-4944",
+      "unlisted": false,
+      "game": "Getting Over It with Bennet Foddy",
+      "category": "Snake%",
+      "runners": [
+        "Jahva"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": "00:07:00",
+      "final_time": "00:06:02",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=iMg-Ecrvrog",
+      "notes": null
+    },
+    {
+      "id": "oengus-4945",
+      "unlisted": false,
+      "game": "Quake II",
+      "category": "Easy Any%",
+      "runners": [
+        "blurael"
+      ],
+      "commentators": [
+        "Sleeper, Son of Spyro"
+      ],
+      "platform": "PC",
+      "estimate": "00:26:00",
+      "final_time": "00:23:57",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=BgT-95DskBM",
+      "notes": null
+    },
+    {
+      "id": "oengus-4946",
+      "unlisted": false,
+      "game": "Devil May Cry",
+      "category": "Any% Normal",
+      "runners": [
+        "SpenceSpeedruns"
+      ],
+      "commentators": [
+        "Cosmic"
+      ],
+      "platform": "PC",
+      "estimate": "00:53:00",
+      "final_time": "00:46:19",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=I5wO3CHx9SY",
+      "notes": null
+    },
+    {
+      "id": "oengus-4948",
+      "unlisted": false,
+      "game": "Vision Soft Reset",
+      "category": "100% - True Ending",
+      "runners": [
+        "Jahva"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": "00:40:00",
+      "final_time": "00:38:57",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=jw1Jew8y0Q4",
+      "notes": null
+    },
+    {
+      "id": "oengus-4949",
+      "unlisted": false,
+      "game": "Furi",
+      "category": "Speedrun Mode, Legacy",
+      "runners": [
+        "jai_"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": "00:40:00",
+      "final_time": "00:41:52",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=wc9IPvzB1Bk",
+      "notes": null
+    },
+    {
+      "id": "oengus-4950",
+      "unlisted": false,
+      "game": "Final Fantasy IX",
+      "category": "Any%",
+      "runners": [
+        "Zoggoth"
+      ],
+      "commentators": [
+        "Murtag"
+      ],
+      "platform": "PC",
+      "estimate": "08:00:00",
+      "final_time": "07:29:07",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=R-7jdtVUGyE",
+      "notes": null
+    },
+    {
+      "id": "oengus-4951",
+      "unlisted": false,
+      "game": "Shadow of the Tomb Raider",
+      "category": "Glitched Any%",
+      "runners": [
+        "zed0"
+      ],
+      "commentators": [
+        "rhiba"
+      ],
+      "platform": "PC",
+      "estimate": "01:30:00",
+      "final_time": "01:18:24",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=00ZSeBLT0Is",
+      "notes": null
+    },
+    {
+      "id": "oengus-4952",
+      "unlisted": false,
+      "game": "Metal Gear Solid",
+      "category": "All Bosses",
+      "runners": [
+        "SpenceSpeedruns"
+      ],
+      "commentators": [
+        "ApacheSmash"
+      ],
+      "platform": "PC",
+      "estimate": "01:20:00",
+      "final_time": "01:20:47",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=SjB-QWgWC1k",
+      "notes": null
+    },
+    {
+      "id": "oengus-4955",
+      "unlisted": false,
+      "game": "Good Job!",
+      "category": "Any%",
+      "runners": [
+        "morfeld"
+      ],
+      "commentators": [],
+      "platform": "Nintendo Switch 1",
+      "estimate": "03:20:00",
+      "final_time": "02:18:14",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=2JHQ6jZIFMk",
+      "notes": null
+    },
+    {
+      "id": "oengus-4953",
+      "unlisted": false,
+      "game": "Sonic the Hedgehog 2",
+      "category": "Sonic - Beat the Game",
+      "runners": [
+        "liam122221"
+      ],
+      "commentators": [
+        "Hachi",
+        "Shore"
+      ],
+      "platform": "Sega Genesis",
+      "estimate": "00:35:00",
+      "final_time": "00:26:11",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=S-QFilVIEOw",
+      "notes": null
+    },
+    {
+      "id": "oengus-4956",
+      "unlisted": false,
+      "game": "SCP: Containment Breach v1.3.11",
+      "category": "Any% w/o Oob (GBE1)",
+      "runners": [
+        "blurael"
+      ],
+      "commentators": [
+        "Itberyan"
+      ],
+      "platform": "PC",
+      "estimate": "00:07:00",
+      "final_time": "00:07:18",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=yM-gmrv7kfk",
+      "notes": null
+    },
+    {
+      "id": "oengus-4957",
+      "unlisted": false,
+      "game": "Doom 2016",
+      "category": "100% Classic",
+      "runners": [
+        "danejerus"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": "02:50:00",
+      "final_time": "02:49:05",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=F_4Q6nVpgEc",
+      "notes": null
+    },
+    {
+      "id": "oengus-4958",
+      "unlisted": false,
+      "game": "Super Mario Galaxy",
+      "category": "Any% [Luigi]",
+      "runners": [
+        "Podz"
+      ],
+      "commentators": [
+        "Bandow"
+      ],
+      "platform": "Wii U (Virtual Console)",
+      "estimate": "02:35:00",
+      "final_time": "02:33:29",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=Zw44qRAYNOM",
+      "notes": null
+    },
+    {
+      "id": "oengus-4954",
+      "unlisted": false,
+      "game": "Super Monkey's Ball",
+      "category": "Any%",
+      "runners": [
+        "Jahva"
+      ],
+      "commentators": [
+        "Zoggoth"
+      ],
+      "platform": "PC",
+      "estimate": "00:10:00",
+      "final_time": "00:09:52",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=MTzSYHMwbtE",
+      "notes": null
+    }
+  ]
+}

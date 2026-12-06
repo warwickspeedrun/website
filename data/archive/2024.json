@@ -1,0 +1,461 @@
+{
+  "id": "2024",
+  "title": "WASD 2024",
+  "outline": "#7E17C2",
+  "logo": "images/archive/2024/logo.webp",
+  "starts_on": "2024-02-03",
+  "ends_on": "2024-02-04",
+  "venue": "SU Atrium, University of Warwick",
+  "charity": "SpecialEffect",
+  "raised_pence": 161696,
+  "sources": [
+    {
+      "label": "Original schedule",
+      "url": "https://oengus.io/marathon/wasd2024/schedule/1"
+    },
+    {
+      "label": "VOD playlist",
+      "url": "https://www.youtube.com/playlist?list=PL0cMFmWyMFGLOTWXHBm6D_nJ9nOtHlmds"
+    },
+    {
+      "label": "Fundraising campaign",
+      "url": "https://tiltify.com/@warwickspeedrun/wasd-2024"
+    }
+  ],
+  "cover": "images/archive/2024/cover.webp",
+  "runs": [
+    {
+      "id": "oengus-31822",
+      "unlisted": false,
+      "game": "LittleBigPlanet",
+      "category": "Any% No-Overlord",
+      "runners": [
+        "liam122221"
+      ],
+      "commentators": [],
+      "platform": "PS3",
+      "estimate": "01:03:00",
+      "final_time": "00:53:43.02",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=OQ00Jr-WUsU",
+      "notes": null
+    },
+    {
+      "id": "oengus-31843",
+      "unlisted": false,
+      "game": "Super Mario 64",
+      "category": "16 Star",
+      "runners": [
+        "gingernips69420"
+      ],
+      "commentators": [
+        "Keegan",
+        "Samit"
+      ],
+      "platform": "Nintendo 64 (Emulator)",
+      "estimate": "00:20:00",
+      "final_time": "00:17:31.95",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=4TONtqWZOmo",
+      "notes": null
+    },
+    {
+      "id": "oengus-31821",
+      "unlisted": false,
+      "game": "Sonic CD (1993)",
+      "category": "Any%",
+      "runners": [
+        "3gotistical"
+      ],
+      "commentators": [
+        "liam122221",
+        "pho",
+        "Servalot",
+        "Keegan"
+      ],
+      "platform": "SegaCD (Emulator)",
+      "estimate": "00:30:00",
+      "final_time": "00:26:08.80",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=4teQ-KS1QDk",
+      "notes": null
+    },
+    {
+      "id": "oengus-31824",
+      "unlisted": false,
+      "game": "Driv3r",
+      "category": "All Timmy Vermicelli (All Cities)",
+      "runners": [
+        "ViperUK"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": "00:30:00",
+      "final_time": "00:23:28.22",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=pl92nbvh_1E",
+      "notes": null
+    },
+    {
+      "id": "oengus-31823",
+      "unlisted": false,
+      "game": "Sonic 2",
+      "category": "Glitchless",
+      "runners": [
+        "3gotistical"
+      ],
+      "commentators": [
+        "Samit",
+        "Servalot",
+        "liam122221",
+        "pho"
+      ],
+      "platform": "Sega Genesis",
+      "estimate": "00:30:00",
+      "final_time": "00:26:57.02",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=-r1O3Rm6y7A",
+      "notes": null
+    },
+    {
+      "id": "oengus-31825",
+      "unlisted": false,
+      "game": "Exit Path",
+      "category": "Any%",
+      "runners": [
+        "ViperUK"
+      ],
+      "commentators": [
+        "Keegan",
+        "Samit"
+      ],
+      "platform": "Web",
+      "estimate": "00:10:00",
+      "final_time": "00:06:46.07",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=-6TI-iVKeeo",
+      "notes": null
+    },
+    {
+      "id": "oengus-31839",
+      "unlisted": false,
+      "game": "Resident Evil 2 (1998)",
+      "category": "Any%/Zoolander%",
+      "runners": [
+        "SpenceSpeedruns"
+      ],
+      "commentators": [
+        "Keegan",
+        "Samit"
+      ],
+      "platform": "PC",
+      "estimate": "01:25:00",
+      "final_time": "00:57:42.49",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=FYrdc_5a3-g",
+      "notes": null
+    },
+    {
+      "id": "oengus-31820",
+      "unlisted": false,
+      "game": "Sonic the Hedgehog",
+      "category": "Beat the Game (Glitched)",
+      "runners": [
+        "pho",
+        "Servalot"
+      ],
+      "commentators": [
+        "liam122221",
+        "3gotistical"
+      ],
+      "platform": "Sega Genesis (Emulator)",
+      "estimate": "00:25:00",
+      "final_time": "00:28:58.96",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=rFGFq-tQIQU",
+      "notes": "Fun fact: pho beat Labryinth Zone using a Dance Dance Revolution Pad as a nerf!"
+    },
+    {
+      "id": "oengus-31827",
+      "unlisted": false,
+      "game": "Mario Quadrilogy",
+      "category": "SMB1, TLL, 2, 3",
+      "runners": [
+        "smythe"
+      ],
+      "commentators": [
+        "Ayorastar"
+      ],
+      "platform": "NES",
+      "estimate": "00:50:00",
+      "final_time": "00:36:50.50",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=yvLjXmEvmj4",
+      "notes": null
+    },
+    {
+      "id": "oengus-31826",
+      "unlisted": false,
+      "game": "Enter The Gungeon",
+      "category": "All Floors (Rainbow) (Bullet Past)",
+      "runners": [
+        "rizghaz11"
+      ],
+      "commentators": [
+        "Keegan",
+        "Samit"
+      ],
+      "platform": "PC",
+      "estimate": "01:15:00",
+      "final_time": "00:48:45.88",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=V0CRBOsaRmA",
+      "notes": null
+    },
+    {
+      "id": "oengus-31828",
+      "unlisted": false,
+      "game": "Refunct",
+      "category": "Trifecta",
+      "runners": [
+        "smythe"
+      ],
+      "commentators": [
+        "Keegan",
+        "Samit"
+      ],
+      "platform": "PC",
+      "estimate": "00:15:00",
+      "final_time": "00:10:35.14",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=A3sQP1KLiQI",
+      "notes": null
+    },
+    {
+      "id": "oengus-31883",
+      "unlisted": false,
+      "game": "Celeste",
+      "category": "Any%",
+      "runners": [
+        "Smol_Panda"
+      ],
+      "commentators": [
+        "Keegan"
+      ],
+      "platform": "PC",
+      "estimate": "00:40:00",
+      "final_time": "00:37:34.68",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=_8-WWBCuelA",
+      "notes": "feat. An Intense Muscle Stimulator:tm:"
+    },
+    {
+      "id": "oengus-31829",
+      "unlisted": false,
+      "game": "Pizza Tower",
+      "category": "Any% (No Major Glitches)",
+      "runners": [
+        "OblivionWing"
+      ],
+      "commentators": [
+        "Keegan",
+        "Smol_Panda"
+      ],
+      "platform": "PC",
+      "estimate": "01:45:00",
+      "final_time": "01:40:27.00",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=9whJeU0gdzw",
+      "notes": null
+    },
+    {
+      "id": "oengus-31842",
+      "unlisted": false,
+      "game": "Mario Kart Wii",
+      "category": "32 Tracks",
+      "runners": [
+        "IronScorpion",
+        "Ayorastar"
+      ],
+      "commentators": [
+        "Keegan",
+        "Samit"
+      ],
+      "platform": "Wii",
+      "estimate": "01:30:00",
+      "final_time": "01:29:17.76",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=4vxeA8lxL9E",
+      "notes": "Real ones know Mario & Luigi commentated this run"
+    },
+    {
+      "id": "oengus-31837",
+      "unlisted": false,
+      "game": "Metroid Fusion",
+      "category": "Any%",
+      "runners": [
+        "Faster319"
+      ],
+      "commentators": [
+        "Keegan"
+      ],
+      "platform": "Game Boy Advance (Emulator)",
+      "estimate": "01:50:00",
+      "final_time": "01:32:09.09",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=ITzi33KuawY",
+      "notes": null
+    },
+    {
+      "id": "oengus-31818",
+      "unlisted": false,
+      "game": "Hello Neighbour",
+      "category": "Glitchless",
+      "runners": [
+        "WandyLL"
+      ],
+      "commentators": [
+        "Keegan"
+      ],
+      "platform": "PC",
+      "estimate": "00:35:00",
+      "final_time": "00:32:37.64",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=a--Qi3E7WJU",
+      "notes": null
+    },
+    {
+      "id": "oengus-31835",
+      "unlisted": false,
+      "game": "Monster Hunter World: Iceborne",
+      "category": "Colossal Task",
+      "runners": [
+        "louwegi"
+      ],
+      "commentators": [
+        "Keegan",
+        "Vycery"
+      ],
+      "platform": "PC",
+      "estimate": "02:00:00",
+      "final_time": "01:50:40.18",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=o4LxYLZyeXM",
+      "notes": null
+    },
+    {
+      "id": "oengus-31831",
+      "unlisted": false,
+      "game": "Gunfire Reborn",
+      "category": "Full Game Zi Xiao Reincarnation 1",
+      "runners": [
+        "frkon"
+      ],
+      "commentators": [
+        "Keegan"
+      ],
+      "platform": "PC",
+      "estimate": "00:30:00",
+      "final_time": "00:22:38.49",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=KBspbVsH4XA",
+      "notes": null
+    },
+    {
+      "id": "oengus-31836",
+      "unlisted": false,
+      "game": "Furi",
+      "category": "Speedrun Mode - Legacy",
+      "runners": [
+        "jai_"
+      ],
+      "commentators": [
+        "Keegan",
+        "Smol_Panda"
+      ],
+      "platform": "PC",
+      "estimate": "00:45:00",
+      "final_time": "00:40:25.90",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=C4Fn-XqcnTQ",
+      "notes": null
+    },
+    {
+      "id": "oengus-31838",
+      "unlisted": false,
+      "game": "Celeste: Strawberry Jam",
+      "category": "Starfruit Supernova (Expert Heartside)",
+      "runners": [
+        "Pick"
+      ],
+      "commentators": [
+        "Smol_Panda",
+        "OblivionWing"
+      ],
+      "platform": "PC",
+      "estimate": "00:35:00",
+      "final_time": "00:42:12.40",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=3w0mp5_9qcs",
+      "notes": null
+    },
+    {
+      "id": "oengus-31840",
+      "unlisted": false,
+      "game": "Minecraft: Java Edition",
+      "category": "Any% RSG",
+      "runners": [
+        "beefsalad1"
+      ],
+      "commentators": [
+        "Keegan",
+        "Pick"
+      ],
+      "platform": "PC",
+      "estimate": "01:30:00",
+      "final_time": "01:27:51.29",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=x7urC11Sb4I",
+      "notes": null
+    },
+    {
+      "id": "oengus-31841",
+      "unlisted": false,
+      "game": "Rhythm Doctor",
+      "category": "Level Showcase (BLINDFOLDED)",
+      "runners": [
+        "Smol_Panda"
+      ],
+      "commentators": [
+        "Samit",
+        "Keegan",
+        "??"
+      ],
+      "platform": "PC",
+      "estimate": "01:00:00",
+      "final_time": "00:38:29.39",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=xDkji0MNVmk",
+      "notes": null
+    },
+    {
+      "id": "oengus-31832",
+      "unlisted": false,
+      "game": "Tomodachi Collection",
+      "category": "100 Miis",
+      "runners": [
+        "teeshirtis"
+      ],
+      "commentators": [
+        "Keegan",
+        "Samit"
+      ],
+      "platform": "Nintendo 3DS",
+      "estimate": "00:35:00",
+      "final_time": "00:37:24.79",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=njXrft25VQs",
+      "notes": "Shoutout everyone else (v2)!"
+    }
+  ]
+}

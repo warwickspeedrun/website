@@ -1,0 +1,250 @@
+{
+  "id": "2021-summer",
+  "title": "WASD Summer 2021",
+  "outline": "#C3ECFF",
+  "logo": "images/archive/2021-summer/logo.webp",
+  "starts_on": "2021-08-14",
+  "ends_on": "2021-08-15",
+  "venue": "Online via Twitch",
+  "charity": "SpecialEffect",
+  "raised_pence": 62169,
+  "sources": [
+    {
+      "label": "Original schedule",
+      "url": "https://oengus.io/marathon/wasd-s2021/schedule/1"
+    },
+    {
+      "label": "VOD playlist",
+      "url": "https://www.youtube.com/playlist?list=PL0cMFmWyMFGIQNSQjQM1F821g1m-zgMTJ"
+    },
+    {
+      "label": "Fundraising campaign",
+      "url": "https://tiltify.com/@warwickspeedrun/wasd-summer-2021"
+    }
+  ],
+  "cover": "images/archive/2021-summer/cover.webp",
+  "runs": [
+    {
+      "id": "oengus-9670",
+      "unlisted": false,
+      "game": "Aperture Tag",
+      "category": "Beat the game",
+      "runners": [
+        "infrabread"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": "00:30:00",
+      "final_time": "00:29:43",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=cUV7NG8tDM0",
+      "notes": null
+    },
+    {
+      "id": "oengus-9671",
+      "unlisted": false,
+      "game": "Klonoa 2: Lunatea's Veil",
+      "category": "Any%",
+      "runners": [
+        "NickRPGreen"
+      ],
+      "commentators": [],
+      "platform": "PS2",
+      "estimate": "01:50:00",
+      "final_time": "01:46:09",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=98BsWKaIyFc",
+      "notes": null
+    },
+    {
+      "id": "oengus-9672",
+      "unlisted": false,
+      "game": "Resident Evil Gun Survivor",
+      "category": "New Game Plus",
+      "runners": [
+        "awesomessprime"
+      ],
+      "commentators": [],
+      "platform": "Sega 32X",
+      "estimate": "00:40:00",
+      "final_time": "00:41:17",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=q_w63vi9T8A",
+      "notes": null
+    },
+    {
+      "id": "oengus-9680",
+      "unlisted": false,
+      "game": "Porsche Challenge",
+      "category": "Any%",
+      "runners": [
+        "ViperUK"
+      ],
+      "commentators": [],
+      "platform": "PS1",
+      "estimate": "00:50:00",
+      "final_time": "00:43:29",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=hwOTAOgMlvw",
+      "notes": null
+    },
+    {
+      "id": "oengus-9676",
+      "unlisted": false,
+      "game": "Cuphead",
+      "category": "All Bosses 1.1+",
+      "runners": [
+        "Kev360"
+      ],
+      "commentators": [
+        "Kirthar"
+      ],
+      "platform": "PC",
+      "estimate": "00:38:00",
+      "final_time": "00:34:59",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=XjJO2iTGoOE",
+      "notes": null
+    },
+    {
+      "id": "oengus-9675",
+      "unlisted": false,
+      "game": "Transistor",
+      "category": "Low%",
+      "runners": [
+        "fhnnhf"
+      ],
+      "commentators": [
+        "DavManDave"
+      ],
+      "platform": "PC",
+      "estimate": "00:52:00",
+      "final_time": "00:54:01",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=h2dpV_J0hbw",
+      "notes": null
+    },
+    {
+      "id": "oengus-9677",
+      "unlisted": false,
+      "game": "Rage 2",
+      "category": "New Game +",
+      "runners": [
+        "danejerus"
+      ],
+      "commentators": [
+        "Meta"
+      ],
+      "platform": "PC",
+      "estimate": "01:12:00",
+      "final_time": "01:14:10",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=DwT-1aYXGxM",
+      "notes": null
+    },
+    {
+      "id": "oengus-9682",
+      "unlisted": false,
+      "game": "Sonic the Hedgehog 2",
+      "category": "Sonic - Beat the Game",
+      "runners": [
+        "liam122221"
+      ],
+      "commentators": [
+        "Metraberryy"
+      ],
+      "platform": "Sega Genesis",
+      "estimate": "00:30:00",
+      "final_time": "00:23:26",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=aMmnVKl4bXs",
+      "notes": null
+    },
+    {
+      "id": "oengus-9683",
+      "unlisted": false,
+      "game": "Super Mario Galaxy",
+      "category": "Any%",
+      "runners": [
+        "ImJhay"
+      ],
+      "commentators": [
+        "Sallo93",
+        "Flygonman",
+        "eden8"
+      ],
+      "platform": "Wii U (Virtual Console)",
+      "estimate": "02:30:00",
+      "final_time": "02:25:57",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=BPq_N5YzbZc",
+      "notes": null
+    },
+    {
+      "id": "oengus-9681",
+      "unlisted": false,
+      "game": "007 Nightfire PC",
+      "category": "Any% - Operative",
+      "runners": [
+        "Sleepless"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": "01:05:00",
+      "final_time": "01:02:11",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=kX8k1q-6V2I",
+      "notes": null
+    },
+    {
+      "id": "oengus-9988",
+      "unlisted": false,
+      "game": "LittleBigPlanet 3",
+      "category": "Any% No-Create",
+      "runners": [
+        "liam122221"
+      ],
+      "commentators": [],
+      "platform": "PS3",
+      "estimate": "01:00:00",
+      "final_time": "00:54:40",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=R5dY-9xijug",
+      "notes": null
+    },
+    {
+      "id": "oengus-9686",
+      "unlisted": false,
+      "game": "Doom (2016)",
+      "category": "Legacy Redguard",
+      "runners": [
+        "danejerus"
+      ],
+      "commentators": [
+        "DyeLawn57"
+      ],
+      "platform": "PC",
+      "estimate": "01:45:00",
+      "final_time": "01:32:44",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=nZf1xczbHn0",
+      "notes": null
+    },
+    {
+      "id": "oengus-9684",
+      "unlisted": false,
+      "game": "The Legend of Zelda: Link's Awakening DX",
+      "category": "Any% (No WW/OoB)",
+      "runners": [
+        "Ryan Ford"
+      ],
+      "commentators": [],
+      "platform": "GBC",
+      "estimate": "00:57:00",
+      "final_time": "00:55:21",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=TJEWEk38Z6I",
+      "notes": null
+    }
+  ]
+}

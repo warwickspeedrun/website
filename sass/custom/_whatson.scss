@@ -1,29 +1,37 @@
 .whats-on-wrapper {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   grid-gap: 1em;
 
   @include media-breakpoint-up(lg) {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  & .content {
-
-    & h4 {
-      text-align: center;
-
-      font-size: 1.5rem;
-    }
+  & .whats-on-item {
 
     & p img {
       border-radius: 1em;
 
       box-shadow: 0 2px 4px rgba(black, 0.2);
-      width: calc(100% - 4em);
-      margin-left: 2em;
-      margin-right: 2em;
+      display: block;
+      width: 100%;
+      height: auto;
+      max-width: 100%;
+      margin-inline: auto;
       margin-bottom: 1em;
     }
   }
 
+}
+
+.site-home #whats-on .whats-on-wrapper {
+  & .whats-on-item { padding: .5rem 0; min-width: 0; position: relative; overflow-wrap: anywhere; }
+  & h3 { text-align: center; font-size: 1.35rem; margin: 0 0 .75rem; }
+  & p img { aspect-ratio: 16 / 9; object-fit: cover; }
+}
+
+.home-submit {
+  position: relative;
+  padding: clamp(.75rem, 3vw, 1.5rem) clamp(.75rem, 4vw, 2rem);
+  overflow-wrap: anywhere;
 }

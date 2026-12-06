@@ -8,9 +8,9 @@ weight = 3
 
 Warning: the University of Warwick is on the outskirts of **Coventry, not the town of Warwick!**
 
-<div class="whats-on-wrapper">
+<div class="guide-panels">
 
-<div class="content">
+<div class="backing guide-panel">
 
 ### Rail and Bus
 
@@ -22,7 +22,7 @@ There are frequent buses from [just outside Coventry Railway Station](https://go
 
 </div>
 
-<div class="content">
+<div class="backing guide-panel">
 
 ### Arriving by Car
 
@@ -34,10 +34,8 @@ Campus is walkable and fully wheelchair accessible. The <a target="_blank" href=
 </div>
 </div>
 
-<hr>
-
-<div class="whats-on-wrapper">
-<div class="content">
+<div class="guide-panels">
+<div class="backing guide-panel">
 
 ## Staying Nearby
 
@@ -49,7 +47,7 @@ If you'd like to be geographically closer, there is accomodation directly [on-ca
 
 </div>
 
-<div class="content">
+<div class="backing guide-panel">
 
 ## Eating around Campus
 

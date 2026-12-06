@@ -1,0 +1,182 @@
+{
+  "id": "2017",
+  "title": "WASD 2017",
+  "outline": "#3D53FF",
+  "logo": null,
+  "starts_on": "2017-06-27",
+  "ends_on": "2017-06-28",
+  "venue": "LIB2, University of Warwick",
+  "charity": null,
+  "fundraising_applicable": false,
+  "cover": "images/archive/2017/cover.webp",
+  "sources": [
+    {
+      "label": "VOD playlist",
+      "url": "https://www.youtube.com/playlist?list=PL0cMFmWyMFGI2lsiAhRaY0B1HrGP28OdB"
+    }
+  ],
+  "runs": [
+    {
+      "id": "youtube-646779306d79466d4b6c51",
+      "unlisted": false,
+      "game": "Undertale",
+      "category": "Genocide",
+      "runners": [
+        "Jessica"
+      ],
+      "commentators": [
+        "Zoggoth",
+        "Murtag",
+        "??"
+      ],
+      "platform": "PC",
+      "estimate": null,
+      "final_time": "01:21:10",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=dgy0myFmKlQ",
+      "notes": null
+    },
+    {
+      "id": "youtube-767566584b5566417a4667",
+      "unlisted": false,
+      "game": "Final Fantasy IX",
+      "category": "Any%",
+      "runners": [
+        "Zoggoth"
+      ],
+      "commentators": [
+        "Murtag"
+      ],
+      "platform": "PC",
+      "estimate": null,
+      "final_time": "08:36:54",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=vufXKUfAzFg",
+      "notes": null
+    },
+    {
+      "id": "youtube-316d6974713051556e4f59",
+      "unlisted": false,
+      "game": "F-Zero GX",
+      "category": "Max Speed All Staff Ghosts",
+      "runners": [
+        "Murtag"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": null,
+      "final_time": "01:34:32",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=1mitq0QUnOY",
+      "notes": null
+    },
+    {
+      "id": "youtube-5f55473453576a35385059",
+      "unlisted": false,
+      "game": "Mass Effect 2 + DLC",
+      "category": "NG+ Any%",
+      "runners": [
+        "Arcarius"
+      ],
+      "commentators": [
+        "Maddie"
+      ],
+      "platform": "PC",
+      "estimate": null,
+      "final_time": "02:24:46",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=_UG4SWj58PY",
+      "notes": null
+    },
+    {
+      "id": "youtube-35476e4652713355645073",
+      "unlisted": false,
+      "game": "Neverwinter Nights",
+      "category": "Any%",
+      "runners": [
+        "zed0"
+      ],
+      "commentators": [
+        "rhiba",
+        "Murtag"
+      ],
+      "platform": "PC",
+      "estimate": null,
+      "final_time": "00:45:10",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=5GnFRq3UdPs",
+      "notes": null
+    },
+    {
+      "id": "youtube-5f766d5377396f4a725738",
+      "unlisted": false,
+      "game": "Sheep, Dog 'n' Wolf",
+      "category": "Any%",
+      "runners": [
+        "Murtag"
+      ],
+      "commentators": [
+        "Zoggoth",
+        "??"
+      ],
+      "platform": "PC",
+      "estimate": null,
+      "final_time": "01:07:00",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=_vmSw9oJrW8",
+      "notes": null
+    },
+    {
+      "id": "youtube-69796d5765354954334759",
+      "unlisted": false,
+      "game": "Rise of the Tomb Raider",
+      "category": "Any%",
+      "runners": [
+        "zed0"
+      ],
+      "commentators": [
+        "rhiba"
+      ],
+      "platform": "PC",
+      "estimate": null,
+      "final_time": "01:11:08",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=iymWe5IT3GY",
+      "notes": null
+    },
+    {
+      "id": "youtube-6d4f75614a516b36767577",
+      "unlisted": false,
+      "game": "Trials Fusion",
+      "category": "Demo",
+      "runners": [
+        "Murtag"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": null,
+      "final_time": "00:41:52",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=mOuaJQk6vuw",
+      "notes": null
+    },
+    {
+      "id": "youtube-413846464c555975595755",
+      "unlisted": false,
+      "game": "osu!mania",
+      "category": "Flashlight Demo",
+      "runners": [
+        "TheImpasta"
+      ],
+      "commentators": [
+        "Murtag"
+      ],
+      "platform": "PC",
+      "estimate": null,
+      "final_time": "00:33:05",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=A8FFLUYuYWU",
+      "notes": null
+    }
+  ]
+}

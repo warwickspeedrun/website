@@ -4,7 +4,6 @@
 
 #about {
   position: relative;
-  // z-index: 20;
 
   & #stopwatch-column {
 
@@ -15,23 +14,18 @@
 
     & svg {
       width: 300px;
-      // max-width: 30%;
-    }
-
-    & svg .primary-fill {
-      fill: $wasd-stopwatch-primary;
     }
 
     & svg .primary-stroke {
-      stroke: $wasd-stopwatch-primary;
+      stroke: $wasd-brand-green;
     }
 
     & svg .secondary-stroke {
-      stroke: $wasd-accent
+      stroke: $wasd-brand-blue
     }
 
     & svg .tertiary-stroke {
-      stroke: $wasd-stopwatch-tertiary
+      stroke: $wasd-brand-yellow
     }
 
     & svg .background-fill {
@@ -43,45 +37,48 @@
     }
   }
 
-  // Partner Logos
-
+  // partner logos
   & .logo-level {
-    margin-top: 40px;
+    margin-top: 2rem;
 
-    & h4 {
+    & h3 {
+      font-size: 1.35rem;
       text-align: center;
       margin-bottom: 20px;
       color: var(--bs-body-color);
     }
 
-    // Logo row
+    // row
     & .logos {
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: start;
-      gap: 10px;
+      gap: 1.25rem;
 
       @include media-breakpoint-up(md) {
         flex-direction: row;
         flex-wrap: wrap;
         justify-content: space-evenly;
-        align-items: start;
-        gap: 0;
+        align-items: center;
+        gap: 1.25rem;
       }
 
-      // Logo
+      // logo
       & a {
-        max-height: 160px;
-        min-width: 25%;
+        max-width: min(100%, 20rem);
+        min-width: 0;
+        min-height: 44px;
+        align-items: center;
 
         display: flex;
         justify-content: center;
 
         & svg,
         & img {
-          max-height: inherit;
-          height: 100px;
+          max-height: 100px;
+          max-width: 100%;
+          height: auto;
           width: auto;
 
           & path {
@@ -92,3 +89,11 @@
     }
   }
 }
+
+// align to timeline so it doesn't look weird
+.home-intro {
+  position: relative;
+  overflow-wrap: anywhere;
+  & > :last-child { margin-bottom: 0; }
+}
+.site-home #about h2 { line-height: 1.3; }

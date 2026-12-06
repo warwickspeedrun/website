@@ -1,19 +1,75 @@
-.content {
-    position: relative;
-    padding: 1.5em 2em;
-}
-
-.content h2 {
-    margin-top: 0;
-}
-
 .col-lg-6 {
     flex-shrink: 1;
 }
 
-.stretched-link::after {
-    position: absolute;
-    inset: 0;
-    z-index: 100;
-    content: "";
+.guide-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: 1.25rem;
 }
+.guide-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+.guide-card p { margin: 0 0 .75rem; }
+.guide-more {
+    display: inline-flex;
+    gap: .4rem;
+    align-items: center;
+    align-self: flex-start;
+    min-height: 44px;
+    margin-top: auto;
+    text-decoration: underline;
+}
+
+.guide-section {
+    padding-block: 1.25rem var(--wasd-section-space);
+}
+#main > .guide-section:last-child { padding-bottom: 0; }
+.runner-intro { padding-bottom: 0; }
+.runner-setup #setup-text { margin-top: 0; }
+
+.guide-panels {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
+    align-items: stretch;
+
+    @include media-breakpoint-up(lg) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        &.guide-steps > .guide-panel:last-child:nth-child(odd) {
+            grid-column: 1 / -1;
+        }
+    }
+}
+.guide-panels + .guide-panels { margin-top: 1.25rem; }
+.guide-panel {
+    min-width: 0;
+    position: relative;
+    padding: clamp(1rem, 3vw, 1.5rem);
+    font-weight: 400;
+    overflow-wrap: anywhere;
+
+    > :first-child { margin-top: 0; }
+    > :last-child { margin-bottom: 0; }
+    h2, h3 { font-size: 1.35rem; line-height: 1.4; margin-bottom: .75rem; }
+    // second heading shouldn't run into preceding text
+    h2:not(:first-child), h3:not(:first-child) { margin-top: 1.25rem; }
+    ul, ol:not(.timeline) { padding-inline-start: 1.5rem; }
+    img { height: auto; }
+}
+
+.runner-setup .guide-panel img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    margin-inline: auto;
+    margin-bottom: 1em;
+    border-radius: 1em;
+    box-shadow: 0 2px 4px rgba(black, .2);
+}
+.guide-steps > .guide-panel:last-child > p { max-width: 85ch; }
+.guide-timeline { margin-top: 1.5rem; }
+.guide-timeline #timeline-title { margin-top: 0; }
+.guide-timeline .timeline { margin-bottom: 0; }

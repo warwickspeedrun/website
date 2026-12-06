@@ -1,0 +1,8 @@
+{
+  "brand": {
+    "header": "images/brand/header.svg",
+    "icon_png": "images/brand/icon.png"
+  },
+  "page": "images/backgrounds/page-tile.svg",
+  "footer": "images/backgrounds/footer.svg"
+}

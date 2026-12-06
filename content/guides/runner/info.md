@@ -1,9 +1,8 @@
 +++
+render = false
 +++
 
-<div class="whats-on-wrapper">
-
-<div class="content">
+<div id="loc_guide" class="backing guide-panel">
 
 ### Commentators
 
@@ -13,7 +12,7 @@ We can have in-person or online commentators, though in-person is a better exper
 
 </div>
 
-<div class="content">
+<div class="backing guide-panel">
 
 ### Donation Incentives
 
@@ -28,7 +27,5 @@ Donation incentives can be almost anything:
 - Or something completely wild -- my favourite from last year was donations sending players in our Celeste Race fetching strawberries in game while eating a strawberry in real life!
 
 Don't worry if you can't think of anything, we still have plenty of time, and we don't need one for every run.
-
-</div>
 
 </div>

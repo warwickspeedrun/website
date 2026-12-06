@@ -3,14 +3,14 @@
 {% block header %}{% endblock header %}
 {% block main_extra %}{% endblock %}
 {% block outercontents %}
-    {{ <navigation.bar front_page={config.base_url} /> }}
+    {{ <navigation.bar /> }}
 
     {% block content %}
-        <section id="about" class="section">
+        <section id="about" class="section guide-section">
             <div class="container">
                 <h1>WASD {{ e.event_year }} {% if resource.title %}{{"- " ~ resource.title }}{% endif %}</h1>
+                <hr class="title-divider">
                 {{ resource.content | safe }}
-                <!--Note slight limitation is it's a pain to do a sort by weight on an array of mixed sections and pages-->
                 {% if section %}
                     {% set guides = [] %}
 
@@ -21,17 +21,14 @@
                     {% set guides = [...guides, ...section.pages] %}
 
                     <p>We currently have {{ guides | length }} guides:</p>
-                    <div class="row">
+
+                    <div class="guide-grid">
                         {% for guide in guides %}
-                            {% if guide.path != "guides/_index" %}
-                                <div class="col-lg-6">
-                                    <div class="content backing">
-                                        <h2>{{ guide.title }}</h2>
-                                        <p>{{ guide.description }}</p>
-                                        <a class="ms-3" href="{{ guide.permalink }}">Read More >>></a>
-                                    </div>
-                                </div>
-                            {% endif %}
+                            <article class="backing guide-card guide-panel">
+                                <h2>{{ guide.title }}</h2>
+                                <p>{{ guide.description }}</p>
+                                <a class="guide-more" href="{{ guide.path }}">Read guide <span class="visually-hidden">: {{ guide.title }}</span> {{ <svgs.icon name="arrow-right" /> }}</a>
+                            </article>
                         {% endfor %}
                     </div>
                 {% endif %}

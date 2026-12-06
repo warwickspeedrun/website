@@ -1,0 +1,420 @@
+{
+  "id": "2026",
+  "title": "WASD 2026",
+  "outline": "#FFCF11",
+  "logo": "images/archive/2026/logo.webp",
+  "starts_on": "2026-02-14",
+  "ends_on": "2026-02-15",
+  "venue": "SU Atrium, University of Warwick",
+  "charity": "SpecialEffect",
+  "raised_pence": 503667,
+  "sources": [
+    {
+      "label": "Original schedule",
+      "url": "https://oengus.io/marathon/WASD2026/schedule/wasd2026"
+    },
+    {
+      "label": "VOD playlist",
+      "url": "https://www.youtube.com/playlist?list=PL0cMFmWyMFGJwnFyHz_vI_AHVLSkeb8WB"
+    },
+    {
+      "label": "Fundraising campaign",
+      "url": "https://tiltify.com/@warwickspeedrun/wasd-2026"
+    }
+  ],
+  "cover": "images/archive/2026/cover.webp",
+  "runs": [
+    {
+      "id": "oengus-50724",
+      "unlisted": false,
+      "game": "Crypt of the Necrodancer",
+      "category": "Story Mode",
+      "runners": [
+        "morraconda"
+      ],
+      "commentators": [
+        "Gabrio"
+      ],
+      "platform": "PC",
+      "estimate": "00:45:00",
+      "final_time": "00:40:58.33",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=ZLZ98Mr4ryk",
+      "notes": null
+    },
+    {
+      "id": "oengus-50725",
+      "unlisted": false,
+      "game": "Keep Talking and Nobody Explodes",
+      "category": "Any%",
+      "runners": [
+        "Gabrio"
+      ],
+      "commentators": [
+        "morraconda"
+      ],
+      "platform": "PC",
+      "estimate": "01:20:00",
+      "final_time": "01:42:09.99",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=XZWXrIk9BoI",
+      "notes": null
+    },
+    {
+      "id": "oengus-50726",
+      "unlisted": false,
+      "game": "Pseudoregalia",
+      "category": "100% No Out of Bounds (Map Update)",
+      "runners": [
+        "Wollom"
+      ],
+      "commentators": [
+        "R0bit"
+      ],
+      "platform": "PC",
+      "estimate": "00:36:00",
+      "final_time": "00:43:48.39",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=0u947ToLuvU",
+      "notes": null
+    },
+    {
+      "id": "oengus-50727",
+      "unlisted": false,
+      "game": "Hollow Knight",
+      "category": "Any% 1.4.3.2+ NMG",
+      "runners": [
+        "Turambar"
+      ],
+      "commentators": [
+        "Flynt"
+      ],
+      "platform": "PC",
+      "estimate": "00:50:00",
+      "final_time": "00:45:54.20",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=bWrin7QV9VU",
+      "notes": null
+    },
+    {
+      "id": "oengus-50729",
+      "unlisted": false,
+      "game": "Time Crisis 2",
+      "category": "Story Mode / Very Hard",
+      "runners": [
+        "SonicAnim"
+      ],
+      "commentators": [
+        "Flynt"
+      ],
+      "platform": "PS2",
+      "estimate": "00:25:00",
+      "final_time": "00:19:30.87",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=ojCdGThvdQg",
+      "notes": null
+    },
+    {
+      "id": "oengus-50730",
+      "unlisted": false,
+      "game": "Cuphead",
+      "category": "Version 1.1+ Any%",
+      "runners": [
+        "Lewzr"
+      ],
+      "commentators": [
+        "Kelvin"
+      ],
+      "platform": "PC",
+      "estimate": "00:36:00",
+      "final_time": "00:31:53.58",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=n31I0ZExr-4",
+      "notes": null
+    },
+    {
+      "id": "oengus-50731",
+      "unlisted": false,
+      "game": "Celeste",
+      "category": "Any% (Bongos Edition)",
+      "runners": [
+        "R0bit"
+      ],
+      "commentators": [
+        "Flynt"
+      ],
+      "platform": "PC",
+      "estimate": "01:15:00",
+      "final_time": "01:08:19.00",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=IbK7P4EoVBM",
+      "notes": null
+    },
+    {
+      "id": "oengus-50732",
+      "unlisted": false,
+      "game": "Call of Duty Mobile",
+      "category": "Demo Zombies Endless (20 Rounds + Exfil, No Squad)",
+      "runners": [
+        "Raven"
+      ],
+      "commentators": [
+        "Flynt",
+        "Ivy"
+      ],
+      "platform": "Android",
+      "estimate": "00:45:00",
+      "final_time": null,
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=pgqgyfa0kE0",
+      "notes": null
+    },
+    {
+      "id": "oengus-50733",
+      "unlisted": false,
+      "game": "Osu!mania",
+      "category": "Demo",
+      "runners": [
+        "Ivy"
+      ],
+      "commentators": [
+        "Flynt"
+      ],
+      "platform": "PC",
+      "estimate": "00:30:00",
+      "final_time": null,
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=304UTbZ1qnI",
+      "notes": null
+    },
+    {
+      "id": "oengus-50734",
+      "unlisted": false,
+      "game": "Mirror's Edge",
+      "category": "Any%",
+      "runners": [
+        "squiddenhid420"
+      ],
+      "commentators": [
+        "Jamie",
+        "??"
+      ],
+      "platform": "PC",
+      "estimate": "01:00:00",
+      "final_time": "00:56:43.28",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=rTSHbJzBkA0",
+      "notes": null
+    },
+    {
+      "id": "oengus-50735",
+      "unlisted": false,
+      "game": "Super Mario 64",
+      "category": "16 Star",
+      "runners": [
+        "Jezz"
+      ],
+      "commentators": [
+        "Flynt",
+        "Ivy"
+      ],
+      "platform": "Nintendo 64",
+      "estimate": "00:25:00",
+      "final_time": "00:23:52.68",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=3v3tt1q9C5w",
+      "notes": null
+    },
+    {
+      "id": "oengus-50736",
+      "unlisted": false,
+      "game": "Mario Kart Wii",
+      "category": "32 Tracks (No Skips, No Items)",
+      "runners": [
+        "Flynt",
+        "Kildy",
+        "Ivy",
+        "Raven"
+      ],
+      "commentators": [
+        "Jezz",
+        "Sicheng",
+        "Skylar"
+      ],
+      "platform": "Wii U (Emulator)",
+      "estimate": "01:45:00",
+      "final_time": "01:39:20.09",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=QRfSDi6opl8",
+      "notes": null
+    },
+    {
+      "id": "oengus-50739",
+      "unlisted": false,
+      "game": "Red Dead Redemption: Undead Nightmare",
+      "category": "Any%",
+      "runners": [
+        "Deano95HD"
+      ],
+      "commentators": [
+        "ViperUK"
+      ],
+      "platform": "PC",
+      "estimate": "01:10:00",
+      "final_time": "01:11:22.42",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=u1Bxd946B-c",
+      "notes": null
+    },
+    {
+      "id": "oengus-50740",
+      "unlisted": false,
+      "game": "Victory Heat Rally",
+      "category": "All Grand Prix",
+      "runners": [
+        "ViperUK"
+      ],
+      "commentators": [
+        "Deano95HD",
+        "brokenhyperlink"
+      ],
+      "platform": "PC",
+      "estimate": "01:25:00",
+      "final_time": "01:20:45.15",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=QtO-X1dJ8NM",
+      "notes": null
+    },
+    {
+      "id": "oengus-50818",
+      "unlisted": false,
+      "game": "Yohane the Parhelion -BLAZE in the DEEPBLUE-",
+      "category": "Any%",
+      "runners": [
+        "Leah"
+      ],
+      "commentators": [
+        "Flynt"
+      ],
+      "platform": "Nintendo Switch 1",
+      "estimate": "00:55:00",
+      "final_time": "00:51:31.98",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=I8mskyU5HzQ",
+      "notes": null
+    },
+    {
+      "id": "oengus-50742",
+      "unlisted": false,
+      "game": "Devil May Cry 2",
+      "category": "Any% Dante - Normal",
+      "runners": [
+        "SpenceSpeedruns"
+      ],
+      "commentators": [
+        "Flynt"
+      ],
+      "platform": "PC",
+      "estimate": "01:05:00",
+      "final_time": "00:54:38.91",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=HWIxW8EwVz0",
+      "notes": null
+    },
+    {
+      "id": "oengus-50743",
+      "unlisted": false,
+      "game": "Jim Henson's Bear in the Big Blue House (PS1)",
+      "category": "Adventure Easy (Turbo)",
+      "runners": [
+        "Kirisiac"
+      ],
+      "commentators": [
+        "Flynt"
+      ],
+      "platform": "PS2",
+      "estimate": "00:15:00",
+      "final_time": "00:09:15.89",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=OrDoGtN62XM",
+      "notes": null
+    },
+    {
+      "id": "oengus-50744",
+      "unlisted": false,
+      "game": "Jim Henson's Bear in the Big Blue House (PS1)",
+      "category": "Adventure Easy (Turboless)",
+      "runners": [
+        "Kirisiac"
+      ],
+      "commentators": [
+        "Flynt"
+      ],
+      "platform": "PS2",
+      "estimate": "00:15:00",
+      "final_time": "00:09:46.41",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=UVcB00ygEFs",
+      "notes": null
+    },
+    {
+      "id": "oengus-50745",
+      "unlisted": false,
+      "game": "GeoGuessr",
+      "category": "50 Unique Countries - AI Degenerated World",
+      "runners": [
+        "Zach",
+        "Millie"
+      ],
+      "commentators": [
+        "Ray",
+        "frkon"
+      ],
+      "platform": "PC",
+      "estimate": "00:35:00",
+      "final_time": "00:37:45.32",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=WKkaXSxGIQk",
+      "notes": null
+    },
+    {
+      "id": "oengus-50746",
+      "unlisted": false,
+      "game": "Fireboy and Watergirl 2: Light Temple",
+      "category": "100% (2P)",
+      "runners": [
+        "Orator",
+        "Xohan"
+      ],
+      "commentators": [
+        "Ewan",
+        "??"
+      ],
+      "platform": "Flash",
+      "estimate": "01:00:00",
+      "final_time": "01:20:20.74",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=RR9BNNzJEcY",
+      "notes": null
+    },
+    {
+      "id": "oengus-50747",
+      "unlisted": false,
+      "game": "Neon White",
+      "category": "White Heaven's Rush",
+      "runners": [
+        "Smol_Panda",
+        "KitsunEmc"
+      ],
+      "commentators": [
+        "LittleJ"
+      ],
+      "platform": "PC",
+      "estimate": "00:50:00",
+      "final_time": "00:49:13.07",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=xwEtGlzAqTc",
+      "notes": null
+    }
+  ]
+}

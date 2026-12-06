@@ -1,17 +1,16 @@
 .timeline {
-    @extend .clearfix;
     list-style-type: none;
     display: grid;
-    grid-template-columns: repeat(4, 20%);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     justify-content: center;
     padding: 0;
 
     & .timestamp {
-        padding: 20px 10px;
+        padding: 1rem .5rem;
         display: flex;
         flex-direction: column;
         align-items: center;
-        height: 1.5em;
+        min-height: 3em;
         justify-content: end;
         box-sizing: content-box;
     }
@@ -22,13 +21,13 @@
         justify-content: center;
         position: relative;
 
-        padding: 20px 10px;
+        padding: 1rem .5rem;
         border-top: 4px solid $wasd-timeline-pending;
         text-align: center;
     }
 
     & .status:before {
-        // Diamond
+        // diamond
         content: "";
         width: 25px;
         height: 25px;
@@ -38,71 +37,45 @@
         top: -15px;
         left: calc(50% - 12.5px);
 
-        background-color: $wasd-timeline-marker-background;
+        background-color: var(--bs-body-bg, #{$wasd-surface-light});
     }
 
     & .tl-elem[data-state="past"],
     & .tl-elem[data-state="current"] {
         & .status {
-            border-color: $wasd-accent;
+            border-color: $wasd-brand-blue;
         }
 
         & .status:before {
-            background-color: $wasd-accent;
+            background-color: $wasd-brand-blue;
             border: none;
         }
     }
 
+    & .tl-elem[data-state="current"] .status:before {
+        background-color: $wasd-brand-orange;
+    }
+
     & .tl-elem[data-state="current"] .status {
-        border-image: linear-gradient(to right, $wasd-accent 50%, $wasd-timeline-pending 50%) 100% 1;
+        border-image: linear-gradient(to right, $wasd-brand-blue 50%, $wasd-timeline-pending 50%) 100% 1;
     }
 }
 
-@include media-breakpoint-down(lg) {
-    #timeline-div {
-        display: flex;
-        justify-content: center;
-    }
+
+.home-timeline { padding: clamp(1.5rem, 3vw, 2.5rem) 0 .75rem; }
+.home-timeline .timeline { margin-bottom: 0; }
+.timeline-state { display: block; font-size: .85rem; text-align: center; font-weight: 600; margin-top: -.65rem; padding: .25rem; }
+.timeline .tl-elem { min-width: 0; overflow-wrap: anywhere; }
+@media (min-width: 768px) {
+    .timeline .status { min-height: 5rem; }
 }
-
-@include media-breakpoint-down(lg) {
-    .timeline {
-        list-style-type: none;
-        display: inline-block;
-
-
-        & .timestamp {
-            width: 100px;
-            align-items: end;
-            padding-right: 30px;
-            justify-content: center;
-            text-align: right;
-            height: auto;
-        }
-
-        & .tl-elem {
-
-            width: inherit;
-            display: flex;
-            flex-direction: row;
-            -webkit-flex-direction: row;
-        }
-
-        .tl-elem .status {
-            border-top: 0;
-            border-left: 4px solid $wasd-timeline-pending;
-            padding-left: 30px;
-        }
-
-        & .tl-elem[data-state="current"] .status {
-            border-image: linear-gradient(to bottom, $wasd-accent 50%, $wasd-timeline-pending 50%) 1 100%;
-        }
-
-        & .status:before {
-            left: -14.5px;
-            top: calc(50% - 12.5px);
-
-            z-index: 5;
-        }
-    }
+@media (max-width: 767.98px) {
+    .timeline { display: block; }
+    .timeline .tl-elem { display: grid; grid-template-columns: minmax(5.5rem, .8fr) minmax(0, 1.2fr); }
+    .timeline .timestamp { align-items: end; grid-row: 1 / span 2; justify-content: center; text-align: right; padding: .8rem 1.1rem .8rem .25rem; min-height: 0; }
+    .timeline .status { border-top: 0; border-left: 4px solid $wasd-timeline-pending; text-align: left; justify-content: start; padding: .8rem .25rem .4rem 1.25rem; }
+    .timeline .status:before { left: -14px; top: calc(50% - 12.5px); }
+    .timeline .tl-elem[data-state="current"] .status { border-image: linear-gradient(to bottom, $wasd-brand-blue 50%, $wasd-timeline-pending 50%) 1 100%; }
+    .timeline .tl-elem[data-state="past"] .timeline-state { border-color: $wasd-brand-blue; }
+    .timeline-state { grid-column: 2; text-align: left; margin: 0; padding: 0 .25rem .6rem 1.25rem; border-left: 4px solid $wasd-timeline-pending; }
 }

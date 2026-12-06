@@ -1,38 +1,29 @@
 {% extends "guide.html" %}
 
 {% block content %}
-    <section id="about" class="section">
+    <section id="about" class="section guide-section runner-intro">
         <div class="container">
-            <div class="content">
+            <div>
                 <h1>WASD {{ e.event_year }} - Runners Guide</h1>
                 <hr class="title-divider">
                 {{ <md.get_content path="guides/runner/intro.md" /> | safe }}
             </div>
 
-            {% include "parts/timeline.html" %}
+            <div class="backing guide-panel guide-timeline">
+                {% include "parts/timeline.html" %}
+                <script>{{ load_data(path="assets/event.js", format="plain") | safe }}</script>
+            </div>
         </div>
     </section>
-    <div class="event-wrapper">
-        {{ <svgs.event_top_wave wave={false} /> }}
 
-        <section id="content" class="section">
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-12">
-                        <h1 id="setup-text">Our Setup</h1>
-                    </div>
-                    {{ <md.get_content path="guides/runner/setup.md" /> | safe }}
-                </div>
-            </div>
-        </section>
-
-        {{ <svgs.event_bottom_wave wave={false} /> }}
-    </div>
-
-
-    <section id="loc_guide" class="section">
+    <section id="content" class="section guide-section runner-setup">
         <div class="container">
-            {{ <md.get_content path="guides/runner/info.md" /> | safe }}
+            <h2 id="setup-text">Our Setup</h2>
+            <hr class="title-divider">
+            <div class="guide-panels">
+                {{ <md.get_content path="guides/runner/setup.md" /> | safe }}
+                {{ <md.get_content path="guides/runner/info.md" /> | safe }}
+            </div>
         </div>
     </section>
 {% endblock content %}

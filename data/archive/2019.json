@@ -1,0 +1,283 @@
+{
+  "id": "2019",
+  "title": "WASD 2019",
+  "outline": "#FF96A2",
+  "logo": "images/archive/2019/logo.webp",
+  "starts_on": "2019-02-02",
+  "ends_on": "2019-02-03",
+  "venue": "LIB2, University of Warwick",
+  "charity": "SpecialEffect",
+  "raised_pence": 116000,
+  "sources": [
+    {
+      "label": "Original schedule",
+      "url": "https://horaro.org/wasd-2019"
+    },
+    {
+      "label": "VOD playlist",
+      "url": "https://www.youtube.com/playlist?list=PL0cMFmWyMFGKRVN1ABeQYKPyIkQSIBwld"
+    },
+    {
+      "label": "Fundraising campaign",
+      "url": "https://www.justgiving.com/fundraising/wasd2019"
+    }
+  ],
+  "cover": "images/archive/2019/cover.webp",
+  "runs": [
+    {
+      "id": "youtube-47635a5774493269765130",
+      "unlisted": false,
+      "game": "Dust: An Elysian Tail",
+      "category": "Any%, Warpless",
+      "runners": [
+        "Murtag"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": "00:50:00",
+      "final_time": "00:59:08",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=GcZWtI2ivQ0",
+      "notes": null
+    },
+    {
+      "id": "youtube-2d4a3350635a346c336f51",
+      "unlisted": false,
+      "game": "Hotline Miami",
+      "category": "Any% New Game+",
+      "runners": [
+        "Cursed1701"
+      ],
+      "commentators": [
+        "Murtag",
+        "distributive law"
+      ],
+      "platform": "PC",
+      "estimate": "00:24:00",
+      "final_time": "00:19:39",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=-J3PcZ4l3oQ",
+      "notes": null
+    },
+    {
+      "id": "youtube-4c42304a6d48564d447130",
+      "unlisted": false,
+      "game": "Super Monkey Ball 2",
+      "category": "Story Mode, All Levels",
+      "runners": [
+        "Amoeba"
+      ],
+      "commentators": [
+        "Murtag"
+      ],
+      "platform": "PC",
+      "estimate": "01:20:00",
+      "final_time": "00:33:47",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=LB0JmHVMDq0",
+      "notes": null
+    },
+    {
+      "id": "youtube-646d7438615078566a6434",
+      "unlisted": false,
+      "game": "Mario Kart 8 Deluxe",
+      "category": "48 Tracks, 150cc, Items",
+      "runners": [
+        "Murtag"
+      ],
+      "commentators": [
+        "Amoeba",
+        "Sleepless"
+      ],
+      "platform": "Nintendo Switch 1",
+      "estimate": "02:10:00",
+      "final_time": "02:07:53",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=dmt8aPxVjd4",
+      "notes": null
+    },
+    {
+      "id": "youtube-6f517330796937665a5a55",
+      "unlisted": false,
+      "game": "Super Mario Odyssey",
+      "category": "Jumpless",
+      "runners": [
+        "The_Marve11"
+      ],
+      "commentators": [
+        "Finnbar"
+      ],
+      "platform": "Nintendo Switch 1",
+      "estimate": "02:20:00",
+      "final_time": "01:37:51",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=oQs0yi7fZZU",
+      "notes": null
+    },
+    {
+      "id": "youtube-6c366e64626a685a613134",
+      "unlisted": false,
+      "game": "Spyro Reignited Trilogy",
+      "category": "Spyro 1, Any%",
+      "runners": [
+        "Zoggoth"
+      ],
+      "commentators": [
+        "Murtag",
+        "jai_",
+        "Jake"
+      ],
+      "platform": "PS4",
+      "estimate": "01:10:00",
+      "final_time": "01:00:37",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=l6ndbjhZa14",
+      "notes": null
+    },
+    {
+      "id": "youtube-3630365549495f56566c41",
+      "unlisted": false,
+      "game": "Tomb Raider (2013)",
+      "category": "Any% Glitched",
+      "runners": [
+        "zed0"
+      ],
+      "commentators": [
+        "rhiba"
+      ],
+      "platform": "PS4",
+      "estimate": "01:10:00",
+      "final_time": "01:21:12",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=606UII_VVlA",
+      "notes": null
+    },
+    {
+      "id": "youtube-754543597042736a533538",
+      "unlisted": false,
+      "game": "Human: Fall Flat",
+      "category": "Darkless, Co-Op, 1.4, No Extended Climb",
+      "runners": [
+        "Montagne",
+        "Kuzco"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": "00:30:00",
+      "final_time": "00:14:49",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=uECYpBsjS58",
+      "notes": null
+    },
+    {
+      "id": "youtube-4a59762d5f4b7164733445",
+      "unlisted": false,
+      "game": "Ratchet and Clank",
+      "category": "Any%",
+      "runners": [
+        "jakegt1"
+      ],
+      "commentators": [
+        "Zoggoth",
+        "Murtag",
+        "Harim"
+      ],
+      "platform": "PS4",
+      "estimate": "01:00:00",
+      "final_time": "00:40:30",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=JYv-_Kqds4E",
+      "notes": null
+    },
+    {
+      "id": "youtube-446d4330526c7449654977",
+      "unlisted": false,
+      "game": "Final Fantasy IX",
+      "category": "Any% HD",
+      "runners": [
+        "Zoggoth"
+      ],
+      "commentators": [
+        "Murtag"
+      ],
+      "platform": "PC",
+      "estimate": "08:30:00",
+      "final_time": "08:23:36",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=DmC0RltIeIw",
+      "notes": null
+    },
+    {
+      "id": "youtube-48306e524b70646e313959",
+      "unlisted": false,
+      "game": "Crash Team Racing",
+      "category": "Any%, Warpless",
+      "runners": [
+        "Natty"
+      ],
+      "commentators": [
+        "Murtag"
+      ],
+      "platform": "PS1",
+      "estimate": "00:55:00",
+      "final_time": "00:52:03",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=H0nRKpdn19Y",
+      "notes": null
+    },
+    {
+      "id": "youtube-494452684c757363397367",
+      "unlisted": false,
+      "game": "Furi",
+      "category": "Speedrun Mode, No Pause Glitch",
+      "runners": [
+        "jai_"
+      ],
+      "commentators": [
+        "Sleepless"
+      ],
+      "platform": "PC",
+      "estimate": "00:40:00",
+      "final_time": "00:44:26",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=IDRhLusc9sg",
+      "notes": null
+    },
+    {
+      "id": "youtube-526c616e6767316e722d30",
+      "unlisted": false,
+      "game": "Shadow of the Tomb Raider",
+      "category": "Any% Glitched",
+      "runners": [
+        "zed0"
+      ],
+      "commentators": [
+        "rhiba"
+      ],
+      "platform": "PC",
+      "estimate": "01:30:00",
+      "final_time": "01:24:58",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=Rlangg1nr-0",
+      "notes": null
+    },
+    {
+      "id": "youtube-6a665256776d65344f5030",
+      "unlisted": false,
+      "game": "Rabi-Ribi",
+      "category": "0%, 10 Town Members",
+      "runners": [
+        "Sleepless"
+      ],
+      "commentators": [
+        "samthecoy"
+      ],
+      "platform": "PC",
+      "estimate": "01:00:00",
+      "final_time": "01:06:11",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=jfRVwme4OP0",
+      "notes": null
+    }
+  ]
+}

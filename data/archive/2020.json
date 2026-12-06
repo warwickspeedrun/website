@@ -1,0 +1,462 @@
+{
+  "id": "2020",
+  "title": "WASD 2020",
+  "outline": "#8896FF",
+  "logo": "images/archive/2020/logo.webp",
+  "starts_on": "2020-02-01",
+  "ends_on": "2020-02-02",
+  "venue": "SU Atrium, University of Warwick",
+  "charity": "SpecialEffect",
+  "raised_pence": 226794,
+  "cover": "images/archive/2020/cover.webp",
+  "sources": [
+    {
+      "label": "Original schedule",
+      "url": "https://horaro.org/wasd-2020"
+    },
+    {
+      "label": "VOD playlist",
+      "url": "https://www.youtube.com/playlist?list=PL0cMFmWyMFGLamFzlu_7eJnV8X_3pLdvS"
+    },
+    {
+      "label": "Fundraising campaign",
+      "url": "https://tiltify.com/@warwickspeedrun/wasd-2020"
+    }
+  ],
+  "runs": [
+    {
+      "id": "youtube-4f72713261574d4a555130",
+      "unlisted": false,
+      "game": "Sekiro",
+      "category": "Shura - No Airswim",
+      "runners": [
+        "Murtag"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": "00:35:00",
+      "final_time": "00:30:33",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=Orq2aWMJUQ0",
+      "notes": null
+    },
+    {
+      "id": "youtube-426b6f3054784d4750566b",
+      "unlisted": false,
+      "game": "Fourtal",
+      "category": "Multiple Player Cooperative",
+      "runners": [
+        "distributive law",
+        "Nightingale33",
+        "samthecoy",
+        "Sleepless"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": "00:50:00",
+      "final_time": "00:58:07",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=Bko0TxMGPVk",
+      "notes": null
+    },
+    {
+      "id": "youtube-6e43702d52575363656234",
+      "unlisted": false,
+      "game": "MediEvil",
+      "category": "1998, Any%",
+      "runners": [
+        "SpenceSpeedruns"
+      ],
+      "commentators": [],
+      "platform": "PS1 (Emulator)",
+      "estimate": "01:30:00",
+      "final_time": "00:55:52",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=nCp-RWSceb4",
+      "notes": null
+    },
+    {
+      "id": "youtube-2d7342486d506533486930",
+      "unlisted": false,
+      "game": "Quake 2",
+      "category": "Easy, Any%",
+      "runners": [
+        "blurael"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": "00:30:00",
+      "final_time": "00:27:02",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=-sBHmPe3Hi0",
+      "notes": null
+    },
+    {
+      "id": "youtube-4f6c716533627239504663",
+      "unlisted": false,
+      "game": "Spyro Reignited Trilogy: Spyro the Dragon",
+      "category": "120%",
+      "runners": [
+        "Nost"
+      ],
+      "commentators": [
+        "Zoggoth"
+      ],
+      "platform": "PC",
+      "estimate": "01:55:00",
+      "final_time": "01:44:26",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=Olqe3br9PFc",
+      "notes": null
+    },
+    {
+      "id": "youtube-6559566531684b47534441",
+      "unlisted": false,
+      "game": "Sonic the Hedgehog 1",
+      "category": "Beat the Game%",
+      "runners": [
+        "pho"
+      ],
+      "commentators": [],
+      "platform": "Sega Genesis (Emulator)",
+      "estimate": "00:20:00",
+      "final_time": "00:30:10",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=eYVe1hKGSDA",
+      "notes": null
+    },
+    {
+      "id": "youtube-363474454e656255374c63",
+      "unlisted": false,
+      "game": "Pokemon Blue",
+      "category": "Glitched Any% NSC",
+      "runners": [
+        "blurael"
+      ],
+      "commentators": [],
+      "platform": "GBC",
+      "estimate": "00:20:00",
+      "final_time": "00:21:12",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=64tENebU7Lc",
+      "notes": null
+    },
+    {
+      "id": "youtube-356262765567504a5f6738",
+      "unlisted": false,
+      "game": "GTA 5",
+      "category": "Trevor%",
+      "runners": [
+        "stgi991"
+      ],
+      "commentators": [
+        "??"
+      ],
+      "platform": "PC",
+      "estimate": "02:00:00",
+      "final_time": "01:18:48",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=5bbvUgPJ_g8",
+      "notes": null
+    },
+    {
+      "id": "youtube-6b756f3974595f57393938",
+      "unlisted": false,
+      "game": "Super Monkey's Ball",
+      "category": "Any%",
+      "runners": [
+        "Zoggoth"
+      ],
+      "commentators": [
+        "samthecoy"
+      ],
+      "platform": "PC",
+      "estimate": "00:15:00",
+      "final_time": "00:11:50",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=kuo9tY_W998",
+      "notes": null
+    },
+    {
+      "id": "youtube-4d62533351414d4d7a6a34",
+      "unlisted": false,
+      "game": "Super Monkey's Bouncy Day",
+      "category": "Any%, Bonus Run",
+      "runners": [
+        "Zoggoth"
+      ],
+      "commentators": [
+        "samthecoy"
+      ],
+      "platform": "PC",
+      "estimate": "00:10:00",
+      "final_time": "00:08:30",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=MbS3QAMMzj4",
+      "notes": null
+    },
+    {
+      "id": "youtube-6f457957795f303877744d",
+      "unlisted": false,
+      "game": "Spelunky",
+      "category": "Hell%",
+      "runners": [
+        "Loki Nighton"
+      ],
+      "commentators": [
+        "blurael",
+        "John"
+      ],
+      "platform": "PC",
+      "estimate": "01:30:00",
+      "final_time": "01:08:24",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=oEyWy_08wtM",
+      "notes": null
+    },
+    {
+      "id": "youtube-55684c497056506b6b3451",
+      "unlisted": false,
+      "game": "Furi",
+      "category": "Speedrun Mode, No Pause Glitch",
+      "runners": [
+        "jai_"
+      ],
+      "commentators": [
+        "??"
+      ],
+      "platform": "PC",
+      "estimate": "00:40:00",
+      "final_time": "00:45:28",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=UhLIpVPkk4Q",
+      "notes": "Audience poll turned this into a French run!"
+    },
+    {
+      "id": "youtube-4766535575584859454277",
+      "unlisted": false,
+      "game": "Wario Land: Super Mario Land 3",
+      "category": "Any%",
+      "runners": [
+        "zed0"
+      ],
+      "commentators": [
+        "rhiba"
+      ],
+      "platform": "Game Boy (Emulator)",
+      "estimate": "00:40:00",
+      "final_time": "00:31:31",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=GfSUuXHYEBw",
+      "notes": null
+    },
+    {
+      "id": "youtube-55395552574e3847323530",
+      "unlisted": false,
+      "game": "Mario Kart 8 Deluxe",
+      "category": "32 Tracks, Items, 200CC",
+      "runners": [
+        "eiko",
+        "Murtag",
+        "distributive law"
+      ],
+      "commentators": [],
+      "platform": "Nintendo Switch 1",
+      "estimate": "01:05:00",
+      "final_time": "01:05:46",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=U9URWN8G250",
+      "notes": null
+    },
+    {
+      "id": "youtube-776f7842384c7161345149",
+      "unlisted": false,
+      "game": "LittleBigPlanet",
+      "category": "Any% No Overlord",
+      "runners": [
+        "Liam"
+      ],
+      "commentators": [
+        "Murtag"
+      ],
+      "platform": "PS3",
+      "estimate": "01:05:00",
+      "final_time": "00:58:34",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=woxB8Lqa4QI",
+      "notes": null
+    },
+    {
+      "id": "youtube-3970634a6d714143656c6b",
+      "unlisted": false,
+      "game": "Awkward Dimensions Redux",
+      "category": "Complete the Game, Cutscene Skips",
+      "runners": [
+        "CordingWater6"
+      ],
+      "commentators": [
+        "Murtag",
+        "blurael"
+      ],
+      "platform": "PC",
+      "estimate": "00:20:00",
+      "final_time": "00:11:15",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=9pcJmqACelk",
+      "notes": null
+    },
+    {
+      "id": "youtube-6738524558365448527134",
+      "unlisted": false,
+      "game": "Hotline Miami",
+      "category": "NG Any%",
+      "runners": [
+        "Cursed1701"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": "00:25:00",
+      "final_time": "00:20:17",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=g8REX6THRq4",
+      "notes": null
+    },
+    {
+      "id": "youtube-6c734c6d4d5742394f4467",
+      "unlisted": false,
+      "game": "Riptide GP2",
+      "category": "All VR Challenges",
+      "runners": [
+        "Zoggoth"
+      ],
+      "commentators": [
+        "blurael"
+      ],
+      "platform": "PC",
+      "estimate": "00:25:00",
+      "final_time": "00:23:34",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=lsLmMWB9ODg",
+      "notes": null
+    },
+    {
+      "id": "youtube-36626e5f75514769715177",
+      "unlisted": false,
+      "game": "Hotline Miami",
+      "category": "All Masks",
+      "runners": [
+        "Cursed1701"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": "00:35:00",
+      "final_time": "00:33:14",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=6bn_uQGiqQw",
+      "notes": null
+    },
+    {
+      "id": "youtube-784434376a77302d725555",
+      "unlisted": false,
+      "game": "Portal 2",
+      "category": "Inbounds",
+      "runners": [
+        "TackyTactics_"
+      ],
+      "commentators": [
+        "distributive law",
+        "samthecoy"
+      ],
+      "platform": "PC",
+      "estimate": "01:30:00",
+      "final_time": "01:16:59",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=xD47jw0-rUU",
+      "notes": null
+    },
+    {
+      "id": "youtube-536d49687a674945476373",
+      "unlisted": false,
+      "game": "Fragments of Euclid",
+      "category": "100%, No Out of Bounds",
+      "runners": [
+        "CordingWater6"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": "00:10:00",
+      "final_time": "00:07:36",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=SmIhzgIEGcs",
+      "notes": null
+    },
+    {
+      "id": "youtube-356a62343975786e314363",
+      "unlisted": false,
+      "game": "Katana ZERO",
+      "category": "Normal Mode, All Stages, Katana",
+      "runners": [
+        "Applesauce"
+      ],
+      "commentators": [
+        "Mike"
+      ],
+      "platform": "PC",
+      "estimate": "00:20:00",
+      "final_time": "00:20:26",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=5jb49uxn1Cc",
+      "notes": null
+    },
+    {
+      "id": "youtube-79615431614179494a7230",
+      "unlisted": false,
+      "game": "Super Hexagon",
+      "category": "100%",
+      "runners": [
+        "Congruence"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": "00:10:00",
+      "final_time": "00:06:18",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=yaT1aAyIJr0",
+      "notes": null
+    },
+    {
+      "id": "youtube-6830397a336d5f656d794d",
+      "unlisted": false,
+      "game": "Dust: An Elysian Tail",
+      "category": "Any% Warps",
+      "runners": [
+        "Murtag"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": "00:20:00",
+      "final_time": "00:19:04",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=h09z3m_emyM",
+      "notes": null
+    },
+    {
+      "id": "youtube-314865475f692d444a7767",
+      "unlisted": false,
+      "game": "Rabi Ribi",
+      "category": "0% All Town Members",
+      "runners": [
+        "Sleepless"
+      ],
+      "commentators": [
+        "samthecoy"
+      ],
+      "platform": "PC",
+      "estimate": "02:30:00",
+      "final_time": "02:18:48",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=1HeG_i-DJwg",
+      "notes": null
+    }
+  ]
+}

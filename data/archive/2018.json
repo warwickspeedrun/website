@@ -1,0 +1,326 @@
+{
+  "id": "2018",
+  "title": "WASD 2018",
+  "outline": "#3D53FF",
+  "logo": "images/archive/2018/logo.webp",
+  "starts_on": "2018-06-25",
+  "ends_on": "2018-06-26",
+  "venue": "LIB2, University of Warwick",
+  "charity": "SpecialEffect",
+  "raised_pence": 171300,
+  "cover": "images/archive/2018/cover.webp",
+  "sources": [
+    {
+      "label": "Original schedule",
+      "url": "https://horaro.org/bfl-2018/wasd"
+    },
+    {
+      "label": "VOD playlist",
+      "url": "https://www.youtube.com/playlist?list=PL0cMFmWyMFGIUxjyapjmP9Wa_i5l1lOlS"
+    },
+    {
+      "label": "Fundraising campaign",
+      "url": "https://www.justgiving.com/fundraising/wasd-2018"
+    }
+  ],
+  "runs": [
+    {
+      "id": "youtube-6876415f6b2d794e454651",
+      "unlisted": false,
+      "game": "Rise of the Tomb Raider",
+      "category": "Any%",
+      "runners": [
+        "zed0"
+      ],
+      "commentators": [
+        "rhiba",
+        "Murtag"
+      ],
+      "platform": "PC",
+      "estimate": "01:15:00",
+      "final_time": "01:09:47",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=hvA_k-yNEFQ",
+      "notes": null
+    },
+    {
+      "id": "youtube-7159544d36436d61587a41",
+      "unlisted": false,
+      "game": "Portal 2",
+      "category": "4 Person Co-Op",
+      "runners": [
+        "samthecoy",
+        "Sleepless",
+        "distributive law",
+        "Hectic"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": "02:00:00",
+      "final_time": "01:05:35",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=qYTM6CmaXzA",
+      "notes": null
+    },
+    {
+      "id": "youtube-61784f57505479474f586b",
+      "unlisted": false,
+      "game": "Cuphead",
+      "category": "2 Controllers, 1 Player, First Isle",
+      "runners": [
+        "Casul"
+      ],
+      "commentators": [
+        "Rookie"
+      ],
+      "platform": "PC",
+      "estimate": "00:20:00",
+      "final_time": "00:10:48",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=axOWPTyGOXk",
+      "notes": null
+    },
+    {
+      "id": "youtube-5f487a61464c4c63374e34",
+      "unlisted": false,
+      "game": "Resident Evil: Revelations 2",
+      "category": "Any% Co-Op NG+",
+      "runners": [
+        "ash2x3",
+        "DaggieWaggie"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": "02:10:00",
+      "final_time": "01:55:35",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=_HzaFLLc7N4",
+      "notes": null
+    },
+    {
+      "id": "youtube-364f76426c794a70514934",
+      "unlisted": false,
+      "game": "Cuphead",
+      "category": "Any% Co-Op",
+      "runners": [
+        "Casul",
+        "Aishling"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": "01:00:00",
+      "final_time": "01:12:40",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=6OvBlyJpQI4",
+      "notes": null
+    },
+    {
+      "id": "youtube-4a6479375f5f6970306a51",
+      "unlisted": false,
+      "game": "Tri Force Heroes",
+      "category": "All Levels, Multiplayer",
+      "runners": [
+        "zed0",
+        "TheImpasta",
+        "Cognition_TV"
+      ],
+      "commentators": [],
+      "platform": "Nintendo DS",
+      "estimate": "04:20:00",
+      "final_time": "04:19:59",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=Jdy7__ip0jQ",
+      "notes": null
+    },
+    {
+      "id": "youtube-4545767973336f337a7349",
+      "unlisted": false,
+      "game": "I Wanna be the Guy",
+      "category": "Any%",
+      "runners": [
+        "Murtag"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": "01:00:00",
+      "final_time": "00:55:40",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=EEvys3o3zsI",
+      "notes": null
+    },
+    {
+      "id": "youtube-446d4770706c5454517967",
+      "unlisted": false,
+      "game": "Furi",
+      "category": "Speedrun Mode, No Pause Glitch",
+      "runners": [
+        "jai_"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": "00:40:00",
+      "final_time": "00:51:50",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=DmGpplTTQyg",
+      "notes": null
+    },
+    {
+      "id": "youtube-366a2d4e49515549714b63",
+      "unlisted": false,
+      "game": "Kingdom Hearts Final Mix HD",
+      "category": "Any% Beginner",
+      "runners": [
+        "Cognition_TV"
+      ],
+      "commentators": [
+        "Zoggoth"
+      ],
+      "platform": "PS4",
+      "estimate": "02:45:00",
+      "final_time": "02:57:18",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=6j-NIQUIqKc",
+      "notes": null
+    },
+    {
+      "id": "youtube-4a6733695a4177745a4a34",
+      "unlisted": false,
+      "game": "Kingdom Hearts II Final Mix HD",
+      "category": "Any% Beginner",
+      "runners": [
+        "Zoggoth"
+      ],
+      "commentators": [
+        "Sleepless",
+        "??"
+      ],
+      "platform": "PS4",
+      "estimate": "04:00:00",
+      "final_time": "03:39:39",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=Jg3iZAwtZJ4",
+      "notes": null
+    },
+    {
+      "id": "youtube-4c5366726558616b437551",
+      "unlisted": false,
+      "game": "Star Trek: Voyager - Elite Force",
+      "category": "Any%",
+      "runners": [
+        "distributive law"
+      ],
+      "commentators": [
+        "samthecoy",
+        "alex"
+      ],
+      "platform": "PC",
+      "estimate": "01:00:00",
+      "final_time": "00:59:49",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=LSfreXakCuQ",
+      "notes": null
+    },
+    {
+      "id": "youtube-454f617266767643756277",
+      "unlisted": false,
+      "game": "Parasite Eve II",
+      "category": "Any%",
+      "runners": [
+        "McNutty"
+      ],
+      "commentators": [],
+      "platform": "PS1 (Emulator)",
+      "estimate": "02:00:00",
+      "final_time": "01:50:45",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=EOarfvvCubw",
+      "notes": null
+    },
+    {
+      "id": "youtube-66566b33474d5331366d34",
+      "unlisted": false,
+      "game": "Dust: An Elysian Tail",
+      "category": "Any%, Warps",
+      "runners": [
+        "Murtag"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": "00:25:00",
+      "final_time": "00:21:09",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=fVk3GMS16m4",
+      "notes": null
+    },
+    {
+      "id": "youtube-50517733634b4b43437659",
+      "unlisted": false,
+      "game": "Hyper Light Drifter",
+      "category": "New Game No Major Glitches",
+      "runners": [
+        "zed0"
+      ],
+      "commentators": [
+        "rhiba",
+        "Murtag"
+      ],
+      "platform": "PC",
+      "estimate": "01:00:00",
+      "final_time": "00:44:21",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=PQw3cKKCCvY",
+      "notes": null
+    },
+    {
+      "id": "youtube-35584f4d4d634976634f4d",
+      "unlisted": false,
+      "game": "Call of Duty: Modern Warfare 1, 2, & 3",
+      "category": "Any%",
+      "runners": [
+        "alex"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": "06:30:00",
+      "final_time": "06:50:22",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=5XOMMcIvcOM",
+      "notes": null
+    },
+    {
+      "id": "youtube-77456c6453783435335867",
+      "unlisted": false,
+      "game": "Gal*Gun: Double Peace",
+      "category": "Maya True Ending",
+      "runners": [
+        "Cognition_TV"
+      ],
+      "commentators": [
+        "Zoggoth"
+      ],
+      "platform": "PC",
+      "estimate": "01:00:00",
+      "final_time": "01:00:46",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=wEldSx453Xg",
+      "notes": null
+    },
+    {
+      "id": "youtube-4c55796241697342734e49",
+      "unlisted": false,
+      "game": "Lara Croft and the Guardian of Light",
+      "category": "Any% New Game+ Co-Op",
+      "runners": [
+        "zed0",
+        "rhiba"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": "00:35:00",
+      "final_time": "00:35:36",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=LUybAisBsNI",
+      "notes": null
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "id": "2016",
+  "title": "WASD 2016",
+  "outline": "#3D53FF",
+  "logo": null,
+  "starts_on": "2016-06-28",
+  "ends_on": "2016-06-29",
+  "venue": "LIB2, University of Warwick",
+  "charity": null,
+  "fundraising_applicable": false,
+  "cover": "images/archive/2016/cover.webp",
+  "sources": [
+    {
+      "label": "VOD playlist",
+      "url": "https://www.youtube.com/playlist?list=PL0cMFmWyMFGKJgeGypCJ-wCSvYnlWPuLn"
+    }
+  ],
+  "runs": [
+    {
+      "id": "youtube-567746415a73396968526b",
+      "unlisted": false,
+      "game": "Dark Souls III",
+      "category": "Any%",
+      "runners": [
+        "Murtag"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": null,
+      "final_time": "01:26:14",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=VwFAZs9ihRk",
+      "notes": null
+    },
+    {
+      "id": "youtube-6a584468616f615342724d",
+      "unlisted": false,
+      "game": "140",
+      "category": "Any%",
+      "runners": [
+        "McNutty"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": null,
+      "final_time": "00:21:38",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=jXDhaoaSBrM",
+      "notes": null
+    },
+    {
+      "id": "youtube-536137717a333456472d55",
+      "unlisted": false,
+      "game": "osu!taiko",
+      "category": "Demo",
+      "runners": [
+        "Zoggoth"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": null,
+      "final_time": "00:34:08",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=Sa7qz34VG-U",
+      "notes": null
+    },
+    {
+      "id": "youtube-5a517832634e514f4e5034",
+      "unlisted": false,
+      "game": "StepMania",
+      "category": "Demo",
+      "runners": [
+        "rhiba"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": null,
+      "final_time": "00:33:29",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=ZQx2cNQONP4",
+      "notes": null
+    },
+    {
+      "id": "youtube-56786d65442d7437704751",
+      "unlisted": false,
+      "game": "Rise of the Tomb Raider",
+      "category": "Any%",
+      "runners": [
+        "zed0"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": null,
+      "final_time": "01:37:20",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=VxmeD-t7pGQ",
+      "notes": null
+    },
+    {
+      "id": "youtube-723346524c654c2d544e41",
+      "unlisted": false,
+      "game": "Rayman M",
+      "category": "All Races (Glitched)",
+      "runners": [
+        "CaptainMeme"
+      ],
+      "commentators": [],
+      "platform": "PC",
+      "estimate": null,
+      "final_time": "00:28:37",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=r3FRLeL-TNA",
+      "notes": null
+    },
+    {
+      "id": "youtube-5258502d4c6b38716c6541",
+      "unlisted": false,
+      "game": "Jak and Daxter: The Precursor Legacy",
+      "category": "Glitch Demo",
+      "runners": [
+        "Zoggoth"
+      ],
+      "commentators": [],
+      "platform": "PS2",
+      "estimate": null,
+      "final_time": "00:12:45",
+      "status": "completed",
+      "vod": "https://www.youtube.com/watch?v=RXP-Lk8qleA",
+      "notes": null
+    }
+  ]
+}

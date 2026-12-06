@@ -1,80 +1,163 @@
-// Allows flexbox elements to be hidden
+// shared between light and dark
+:root, [data-bs-theme="light"] {
+  color-scheme: light;
+  --wasd-border: #{$wasd-border-light};
+  --wasd-control-border: #{$wasd-control-border-light};
+  --wasd-shadow: #{$wasd-shadow-light};
+  --wasd-focus: #{$wasd-interaction-light};
+  --wasd-selected: #{$wasd-interaction-light};
+  --wasd-on-selected: #{$wasd-surface-light};
+  --wasd-page-base: #{$wasd-surface-light};
+}
+[data-bs-theme="dark"] {
+  color-scheme: dark;
+  --wasd-border: #{$wasd-border-dark};
+  --wasd-control-border: #{$wasd-control-border-dark};
+  --wasd-shadow: #{$wasd-shadow-dark};
+  --wasd-focus: #{$wasd-interaction-dark};
+  --wasd-selected: #{$wasd-interaction-dark};
+  --wasd-on-selected: #{$wasd-page-dark};
+  --wasd-page-base: #{$wasd-page-dark};
+}
+
+// seamless tile in both directions
+:root {
+  --wasd-offset-shadow: -5px 5px 0 var(--wasd-shadow);
+  --wasd-hover-shadow: -5px 8px 0 var(--wasd-shadow);
+  --wasd-section-space: clamp(2rem, 4vw, 3.5rem);
+  --wasd-key-size: clamp(3rem, 5vw, 6rem);
+  --wasd-tile-size: var(--wasd-key-size) calc(4 * var(--wasd-key-size));
+  --wasd-page-background: var(--wasd-page-base) var(--wasd-page-image) center top / var(--wasd-tile-size) repeat;
+  // straight section separator
+  --wasd-section-edge: #{rgba($wasd-brand-blue, .43)};
+  --wasd-section-edge-width: .5rem;
+}
+.site-home { background-color: var(--bs-body-bg); }
+.site-interior #main {
+  background: var(--wasd-page-background);
+  padding-bottom: var(--wasd-section-space);
+}
+.site-home #about, .site-home #whats-on {
+  padding-block: var(--wasd-section-space);
+}
+.site-home #about h2, .site-home #whats-on h2 { margin-top: 0; }
+.title-divider, #event-underline {
+  border-top: 3px solid var(--wasd-border);
+  opacity: 1;
+  margin: .75rem 0 1.5rem;
+}
+
+// long labels and URLs wrap
+#main { min-width: 0; flex-grow: 1; }
+.button, .nav-link { overflow-wrap: anywhere; }
+:focus-visible { outline: 3px solid var(--wasd-focus); outline-offset: 3px; }
+
+// match focus indicator & keep outline for kb focus
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--wasd-focus);
+  box-shadow: none;
+}
+.form-control:focus-visible,
+.form-select:focus-visible {
+  outline: 3px solid var(--wasd-focus);
+  outline-offset: 3px;
+}
+
 [hidden] {
   display: none !important;
 }
 
-#main {
-  flex-grow: 1;
+
+section strong {
+  color: var(--bs-emphasis-color);
 }
 
-section strong,
-section a {
-  color: var(--bs-emphasis-color, $wasd-accent-text);
-}
-
-section a:not(:has(i, img, svg, div)) {
+section a:not(.button):not(:has(i, img, svg, div)) {
   text-decoration: underline;
 
   &:hover,
   &:focus {
-    filter: contrast(50%);
+    color: var(--bs-link-hover-color);
   }
+}
+
+// shared card
+@mixin panel-surface($radius: $card-border-radius, $width: 1px, $border: var(--wasd-border)) {
+  background: var(--bs-body-bg);
+  border: $width solid $border;
+  border-radius: $radius;
+  box-shadow: var(--wasd-offset-shadow);
 }
 
 .backing {
-  background: var(--bs-body-bg);
+  @include panel-surface(1.5rem);
   color: var(--bs-body-color);
   padding: 15px 25px;
-  border-radius: 60px;
-  box-shadow: -5px 5px 0 $wasd-shadow;
   font-weight: 500;
 }
 
-.wave {
-  width: 100%;
-  height: 100%;
-  max-height: 10vw;
-
-  & path.wave-mask {
-    fill: var(--bs-body-bg);
-  }
-
-  & path.wave-tint {
-    fill: $wasd-accent;
-    opacity: 0.43;
-  }
-}
-
-// Button formatting
 .button,
 .nav-link {
   padding: 10px 20px;
   margin-bottom: 5px;
+  min-height: 44px;
+  min-width: 44px;
 
   background-color: var(--bs-body-bg);
   color: var(--bs-emphasis-color);
 
+  border: 1px solid var(--wasd-control-border);
   border-radius: 50px;
-  box-shadow: -5px 5px 0 $wasd-shadow;
+  box-shadow: var(--wasd-offset-shadow);
   font-weight: 500;
 
   text-decoration: none;
-  transition: top 0.1s ease-in-out, box-shadow 0.1s ease-in-out,
-    background-color 0.2s ease-in-out;
+  transition: top 0.1s ease-in-out, box-shadow 0.1s ease-in-out;
 
   position: relative;
   top: 0px;
 
   &:hover,
   &:focus {
-    filter: contrast(50%);
-    box-shadow: -5px 8px 0 $wasd-shadow;
+    background-color: var(--bs-tertiary-bg);
+    color: var(--bs-emphasis-color);
+    box-shadow: var(--wasd-hover-shadow);
     top: -3px;
   }
 
   &#dark-mode {
-    padding-top: 7px;
-    padding-bottom: 1px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 12px;
+  }
+}
+
+// button links don't need underline
+a.button, a.nav-link {
+  &, &:hover, &:focus, &:active { text-decoration: none !important; }
+}
+
+// floating jump
+.button.back-to-top {
+  position: fixed;
+  top: auto;
+  right: calc(1rem + env(safe-area-inset-right, 0px));
+  bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+  z-index: 1020;
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  padding: 0;
+  margin: 0;
+  font-size: 1.4rem;
+  line-height: 1;
+
+  &:hover, &:focus {
+    top: auto;
+    box-shadow: var(--wasd-offset-shadow);
   }
 }
 
@@ -94,7 +177,7 @@ h4 {
 
 hr {
   opacity: .6;
-  border-top-width: 5px !important;
+  border-top-width: 3px;
   margin-bottom: 2em;
   border-color: var(--bs-body-color);
 }
@@ -110,6 +193,16 @@ svg {
 
 #timeline-title {
   text-align: center;
-  margin-top: 50px;
+  margin-top: 1rem;
   margin-bottom: 20px;
 }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .button, .nav-link { transition: none; }
+  .button:hover, .button:focus, .nav-link:hover, .nav-link:focus { top: 0; }
+  .button.back-to-top:hover, .button.back-to-top:focus { top: auto; }
+}
+
+// bootstrap svg icons
+.bi { width: 1em; height: 1em; fill: currentColor; vertical-align: -.125em; flex-shrink: 0; }

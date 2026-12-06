@@ -1,20 +1,18 @@
 <head>
     <meta charset="utf-8">
-    <title>{{ (resource.title or config.title) | striptags }} - WASD {{ e.event_year }}</title>
+    {% set site_title = "WASD " ~ e.event_year %}
+    <title>{% if resource.title %}{{ resource.title | striptags }} - {% endif %}{% if resource.extra.archive_id is defined %}History{% else %}{{ site_title }}{% endif %}</title>
 
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="description" content="{{ config.description }}">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     {% set theme = load_data(path="data/theme.json") %}
-    <meta name="theme-color" content="{{ theme.primary }}">
+    <meta name="theme-color" content="{{ theme["page-dark"] }}">
 
-    <!-- Favicons https://realfavicongenerator.net/ -->
-    <link rel="icon" type="image/png" href="{{ get_url(path='favicon-96x96.png', cachebust=true) }}" sizes="96x96">
-    <link rel="icon" type="image/svg+xml" href="{{ get_url(path='favicon.svg', cachebust=true) }}">
-    <link rel="shortcut icon" href="{{ get_url(path='favicon.ico', cachebust=true) }}">
-    <link rel="apple-touch-icon" sizes="180x180" href="{{ get_url(path='apple-touch-icon.png', cachebust=true) }}">
+    <link rel="icon" type="image/png" sizes="48x48" href="/images/brand/favicon.png?h={{ get_hash(path="images/brand/favicon.png", sha_type=256, base64=false) }}">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/brand/apple-touch-icon.png?h={{ get_hash(path="images/brand/apple-touch-icon.png", sha_type=256, base64=false) }}">
     <meta name="apple-mobile-web-app-title" content="Warwick Speedrun">
-    <link rel="manifest" href="{{ get_url(path='site.webmanifest') }}">
+    <link rel="manifest" href="/site.webmanifest">
 
     {# flashbanging people is bad #}
     <script>
@@ -25,32 +23,28 @@
         }
     </script>
 
-    {% set stylesheets = ["uwcs-bootstrap.css", "icon-packs/bootstrap-icons.min.css"] %}
-    {% for stylesheet in stylesheets %}
-    <link rel="preload" href="{{ get_url(path=stylesheet, cachebust=true) }}" as="style" onload="this.rel='stylesheet'">
-    {% endfor %}
-    <noscript>
-        {% for stylesheet in stylesheets %}
-        <link rel="stylesheet" href="{{ get_url(path=stylesheet, cachebust=true) }}">
-        {% endfor %}
-    </noscript>
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/montserrat-5.3.0-latin.woff2" crossorigin>
+    <link rel="stylesheet" href="/uwcs-bootstrap.css?h={{ get_hash(path="uwcs-bootstrap.css", sha_type=256, base64=false) }}">
+
+    {% if resource.path == "/" %}
+    <link rel="preload" as="image" href="/{{ assets.page }}?h={{ get_hash(path=assets.page, sha_type=256, base64=false) }}" fetchpriority="high">
+    {% endif %}
 
     <link rel="canonical" href="{{ current_url | safe }}">
 
-    <script src="{{ get_url(path='scripts/site.js', cachebust=true) }}" defer></script>
-    <script src="{{ get_url(path='scripts/darkmode.js', cachebust=true) }}" defer></script>
+    <script src="/scripts/site.js?h={{ get_hash(path='scripts/site.js', sha_type=256, base64=false) }}" defer></script>
     <style>
         :root {
-            --wasd-hero-image: url('{{ get_url(path="images/top-bg.png", cachebust=true) }}');
-            --wasd-event-image: url('{{ get_url(path="images/event-bg.png", cachebust=true) }}');
+            --wasd-page-image: url('/{{ assets.page }}?h={{ get_hash(path=assets.page, sha_type=256, base64=false) }}');
+            --wasd-footer-image: url('/{{ assets.footer }}?h={{ get_hash(path=assets.footer, sha_type=256, base64=false) }}');
         }
     </style>
 
     {# Open Graph #}
-    <meta property="og:title" content="Warwick Speedrunning {{ e.event_year }}">
+    <meta property="og:title" content="{{ (resource.title or site_title) | striptags }}">
     <meta property="og:description" content="{{ config.description }}">
     <meta property="og:url" content="{{ current_url | safe }}">
-    <meta property="og:image" content="{{ get_url(path='images/og-avatar.png') }}">
+    <meta property="og:image" content="{{ get_url(path=assets.brand.icon_png) }}">
     <meta property="og:locale" content="en_GB">
     <meta name="keywords" content="Speedrunning, Warwick, Speedrun, Charity, SpecialEffect, UK, UWCS, Computing, University, Computer Science, Warwick, University of Warwick Computing Society, Programming, Gaming, Coding">
 

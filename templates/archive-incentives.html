@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block main_extra %}{% endblock %}
+{% block outercontents %}
+    {% include "parts/archive/navigation.html" %}
+    {% set parent = get_section(path="archive/_index.md") %}
+    {% set inventory = load_data(path="data/incentive-recordings.json") %}
+    {% set_global recordings = [] %}
+
+    {% for playlist in inventory.playlists %}
+        {% set_global recordings = [...recordings, ...playlist.recordings] %}
+    {% endfor %}
+
+    <main id="archive-main" class="container archive-shell py-4" tabindex="-1">
+        <p><a href="/archive/">{{ <svgs.icon name="arrow-left" /> }} Back to the archive</a></p>
+
+        <header class="archive-header">
+            <p class="archive-eyebrow">There are two wolves in WASD</p>
+
+            <h1>{{ section.title }}</h1>
+            {{ section.content | safe }}
+
+            <p class="archive-muted">Recordings open in a new tab.</p>
+
+            <div class="archive-actions">
+                {% for playlist in inventory.playlists %}
+                    {{ <archive.external_action url={playlist.source.url} label={playlist.source.label} icon="youtube" /> }}
+                {% endfor %}
+            </div>
+        </header>
+
+        {% for event_page in parent.pages | reverse %}
+            {% set edition_id = event_page.extra.archive_id %}
+            {% set extras = [recording for recording in recordings if recording.edition_id == edition_id] %}
+
+            {% if extras | length > 0 %}
+                {% set edition = load_data(path="data/archive/" ~ edition_id ~ ".json") %}
+                <div class="archive-section-heading" id="incentives-{{ edition_id }}" tabindex="-1">
+                    <h2>{{ event_page.title }}</h2>
+                    <p><a href="{{ event_page.path }}">Explore {{ event_page.title }} {{ <svgs.icon name="arrow-right" /> }}</a></p>
+                </div>
+
+                <div class="archive-runs">
+                    {% for recording in extras %}{{ <archive.extra_card recording={recording} outline={edition?.outline or ""} /> }}{% endfor %}
+                </div>
+            {% endif %}
+        {% endfor %}
+
+        {% set extras = [recording for recording in recordings if recording.edition_id == none] %}
+        {% if extras | length > 0 %}
+            <div class="archive-runs">
+                {% for recording in extras %}{{ <archive.extra_card recording={recording} /> }}{% endfor %}
+            </div>
+        {% endif %}
+    </main>
+{% endblock outercontents %}
