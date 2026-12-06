@@ -117,39 +117,51 @@
             {{ run.game }}
             {% if run_heading == "h4" %}</h4>{% else %}</h3>{% endif %}
 
-            {% if run.category %}
-                <p class="archive-category">{{ run.category }}</p>
+            {% if run.platform or run.category %}
+                <p class="archive-run-details">
+                    {% if run.platform %}
+                        {{ <svgs.icon name="controller" /> }}&nbsp;{{ run.platform }}
+                    {% endif %}
+                    {% if run.platform and run.category %}
+                        &middot;&nbsp;
+                    {%- endif %}
+                    {%- if run.category -%}
+                        <span class="archive-category">{{ run.category }}</span>
+                    {% endif %}
+                </p>
             {% endif %}
 
-            {% if featured %}
-                <p class="archive-runners">{{ run.runners | join(sep=", ") }}</p>
-            {% else %}
-                {% if run.runners | length > 0 %}
-                    <p class="archive-runners">{{ <svgs.icon name="person" /> }} {% for runner in run.runners %}<span data-runner-name>{{ runner }}</span>{% if not loop.last %}, {% endif %}{% endfor %}</p>
-                {% endif %}
-
-                {% if run.commentators is defined and run.commentators %}
-                    <p class="archive-runners">{{ <svgs.icon name="mic" /> }} Commentary: {% for name in run.commentators %}{% if name == "??" %}<span>Unknown commentator</span>{% else %}<span data-commentator-name>{{ name }}</span>{% endif %}{% if not loop.last %}, {% endif %}{% endfor %}</p>
-                {% endif %}
+            {% if run.runners | length > 0 %}
+                <p class="archive-runners">
+                    {{ <svgs.icon name="person" /> }}
+                    {% for runner in run.runners %}
+                        <span data-runner-name>{{ runner }}</span>
+                        {%- if not loop.last %}
+                            {{- ", " }}
+                        {%- endif %}
+                    {% endfor %}
+                </p>
             {% endif %}
 
-            <div class="archive-run-meta">
-                {% if run.platform %}
-                    <span>{{ <svgs.icon name="controller" /> }} {{ run.platform }}</span>
-                {% endif %}
+            {% if not featured and run.commentators is defined and run.commentators %}
+                <p class="archive-runners">
+                    {{ <svgs.icon name="mic" /> }}
+                    {% for name in run.commentators %}
+                        {% if name == "??" %}
+                            <span>Unknown commentator</span>
+                        {%- else %}
+                            <span data-commentator-name>{{ name }}</span>
+                        {%- endif %}
+                        {%- if not loop.last %}
+                            {{- ", " }}
+                        {%- endif %}
+                    {% endfor %}
+                </p>
+            {% endif %}
 
-                {% if run.final_time %}
-                    <span>Time: {{ run.final_time }}</span>
-                {% endif %}
-
-                {% if not featured and run.status != "completed" %}
-                    <span>{% if run.status == "scheduled" %}Scheduled (unverified){% elif run.status == "cancelled" %}Cancelled{% else %}Unverified{% endif %}</span>
-                {% endif %}
-
-                {% if not featured and not run.vod %}
-                    <span>No recording</span>
-                {% endif %}
-            </div>
+            {% if run.final_time %}
+                <p class="archive-run-meta">{{ <svgs.icon name="stopwatch" /> }} {{ run.final_time }}</p>
+            {% endif %}
 
             {% if not featured and run.notes %}
                 <p class="archive-muted archive-notes">{{ run.notes }}</p>

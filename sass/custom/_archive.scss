@@ -94,9 +94,9 @@
 .archive-run { scroll-margin-top: 1rem; }
 .archive-run:target { outline: 3px solid var(--wasd-focus); outline-offset: 3px; }
 .archive-run-title { font-size: 1.125rem; line-height: 1.4; margin: 0 0 .4rem; }
-.archive-category { font-size: 1rem; margin: 0 0 .5rem; }
+.archive-run-details { font-size: 1rem; margin: 0 0 .5rem; color: var(--bs-secondary-color); }
 .archive-runners { font-size: .95rem; color: var(--bs-secondary-color); margin: 0 0 .65rem; }
-.archive-run-meta { display: flex; flex-wrap: wrap; gap: .35rem .7rem; font-size: .9rem; color: var(--bs-secondary-color); margin: 0 0 .4rem; font-variant-numeric: tabular-nums; }
+.archive-run-meta { font-size: .9rem; color: var(--bs-secondary-color); margin: 0 0 .4rem; font-variant-numeric: tabular-nums; }
 .archive-notes { margin: 0 0 .6rem; }
 .archive-permalink { display: inline-flex; align-items: center; gap: .25rem; min-height: 2.75rem; margin-top: auto; font-size: .875rem; }
 .archive-group { margin: 1.75rem 0 2.5rem; }
@@ -132,7 +132,7 @@
 .archive-catalogue[data-view="compact"] .archive-run-media { width: clamp(6rem, 22%, 12rem); align-self: stretch; display: grid; align-items: center; background: var(--archive-media); border-radius: var(--archive-card-inner-radius) 0 0 var(--archive-card-inner-radius); }
 .archive-catalogue[data-view="compact"] .archive-thumbnail { min-height: 4.75rem; border-radius: 0; }
 .archive-catalogue[data-view="compact"] .archive-run-body { padding: .65rem .85rem; }
-.archive-catalogue[data-view="compact"] .archive-run-title, .archive-catalogue[data-view="compact"] .archive-category, .archive-catalogue[data-view="compact"] .archive-runners, .archive-catalogue[data-view="compact"] .archive-run-meta { margin-bottom: .3rem; }
+.archive-catalogue[data-view="compact"] .archive-run-title, .archive-catalogue[data-view="compact"] .archive-run-details, .archive-catalogue[data-view="compact"] .archive-runners, .archive-catalogue[data-view="compact"] .archive-run-meta { margin-bottom: .3rem; }
 .archive-catalogue[data-view="compact"] .archive-play { font-size: .8rem; padding: .3rem; }
 .archive-empty { padding: 1.25rem; text-align: center; background: var(--bs-body-bg); border-radius: .75rem; }
 @media (max-width: 575px) {
