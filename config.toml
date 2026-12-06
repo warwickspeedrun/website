@@ -27,8 +27,8 @@ paths_keep_dates = true
 # data/event.json --> npm run event, not manual modification here
 # BEGIN GENERATED EVENT
 event_year = "2027"
-submissions_open_time = "2026-12-07T23:00:00Z"
-submissions_open_date = "7th Dec 2026"
+submissions_open_time = "2026-12-08T18:00:00Z"
+submissions_open_date = "8th Dec 2026"
 sub_close_time = "2027-02-19T23:59:00Z"
 subs_close_date = "19th Feb"
 schedule_release_date = "22nd Feb"

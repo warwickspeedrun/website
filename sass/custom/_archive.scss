@@ -134,6 +134,16 @@
 .archive-catalogue[data-view="compact"] .archive-run-body { padding: .65rem .85rem; }
 .archive-catalogue[data-view="compact"] .archive-run-title, .archive-catalogue[data-view="compact"] .archive-run-details, .archive-catalogue[data-view="compact"] .archive-runners, .archive-catalogue[data-view="compact"] .archive-run-meta { margin-bottom: .3rem; }
 .archive-catalogue[data-view="compact"] .archive-play { font-size: .8rem; padding: .3rem; }
+@include media-breakpoint-up(sm) {
+    .archive-catalogue[data-view="compact"] {
+        .archive-run-body { flex-direction: row; flex-wrap: wrap; align-items: center; gap: .25rem .85rem; }
+        .archive-run-body::before { content: ""; flex-basis: 100%; height: 0; }
+        .archive-run-title { order: -1; flex: 1 1 0; min-width: 0; overflow-wrap: anywhere; }
+        .archive-notes { flex-basis: 100%; }
+        .archive-run-title, .archive-run-details, .archive-runners, .archive-run-meta, .archive-notes { margin: 0; }
+        .archive-permalink { order: -1; flex-shrink: 0; margin: 0; }
+    }
+}
 .archive-empty { padding: 1.25rem; text-align: center; background: var(--bs-body-bg); border-radius: .75rem; }
 @media (max-width: 575px) {
     .archive-filter-footer { align-items: flex-start; }

@@ -10,11 +10,11 @@
             {{ section.content | safe }}
 
             <div class="archive-actions">
-                <a class="button archive-action" href="#all-runs">{{ <svgs.icon name="search" /> }} Browse runs</a>
+                <a class="button archive-action" href="#all-runs">{{ <svgs.icon name="search" /> }} Browse</a>
                 <a class="button archive-action" href="#past-events">{{ <svgs.icon name="calendar-event" /> }} Previous events</a>
                 <a class="button archive-action" href="/archive/statistics/">{{ <svgs.icon name="bar-chart" /> }} Statistics</a>
                 <a class="button archive-action" href="/archive/incentives/">{{ <svgs.icon name="gift" /> }} Incentives &amp; extras</a>
-                {{ <archive.external_action url="https://www.youtube.com/@WarwickSpeedrun" label="YouTube channel" icon="youtube" /> }}
+                {{ <archive.external_action url="https://www.youtube.com/@WarwickSpeedrun" label="YouTube" icon="youtube" /> }}
             </div>
             {{ <archive.summary items={[["Event editions", stats.editions], ["Archived runs", stats.summary.runs], ["Unique runners", stats.summary.runners], ["Unique games", stats.summary.games], ["Unique categories", stats.summary.categories], ["Unique platforms", stats.summary.platforms]]} /> }}
         </header>
