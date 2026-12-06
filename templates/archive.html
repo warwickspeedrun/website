@@ -1,9 +1,12 @@
 {% extends "base.html" %}
 {% block main_extra %}{% endblock %}
-{% block outercontents %}
+{% block navigation %}
     {% include "parts/archive/navigation.html" %}
+{% endblock navigation %}
+
+{% block outercontents %}
     {% set stats = load_data(path="data/archive-statistics.json") %}
-    <main id="archive-main" class="container archive-shell py-4" tabindex="-1" data-archive="{{ stats.summary.runs }}">
+    <article id="archive-main" class="container archive-shell py-4" tabindex="-1" data-archive="{{ stats.summary.runs }}">
         <header class="archive-header archive-header--summary">
             <h1>{{ section.title }}</h1>
 
@@ -64,6 +67,6 @@
             {% endfor %}
         </div>
         <p class="archive-empty" data-archive-empty hidden>No runs match your filters.</p>
-    </main>
+    </article>
     <script src="/scripts/archive.js?h={{ get_hash(path='scripts/archive.js', sha_type=256, base64=false) }}" defer></script>
 {% endblock outercontents %}

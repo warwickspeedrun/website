@@ -1,7 +1,10 @@
 {% extends "base.html" %}
 {% block main_extra %}{% endblock %}
-{% block outercontents %}
+{% block navigation %}
     {% include "parts/archive/navigation.html" %}
+{% endblock navigation %}
+
+{% block outercontents %}
     {% set edition = load_data(path="data/archive/" ~ page.extra.archive_id ~ ".json") %}
     {% set stats = load_data(path="data/archive-statistics.json") %}
     {% set edition_summary = [item for item in stats.edition_summaries if item.id == edition.id] | first %}
@@ -12,7 +15,7 @@
         {% set_global extras = [...extras, ...edition_extras] %}
     {% endfor %}
 
-    <main id="archive-main" class="container archive-shell py-4" tabindex="-1" data-archive="{{ edition_summary.runs }}">
+    <article id="archive-main" class="container archive-shell py-4" tabindex="-1" data-archive="{{ edition_summary.runs }}">
         <p><a href="/archive/">{{ <svgs.icon name="arrow-left" /> }} Back to the archive</a></p>
         <header class="archive-header archive-edition-header"{% if edition?.outline %} style="--edition-outline: {{ edition.outline }}"{% endif %}>
 
@@ -77,6 +80,6 @@
                 {% endfor %}
             </div>
         {% endif %}
-    </main>
+    </article>
     <script src="/scripts/archive.js?h={{ get_hash(path='scripts/archive.js', sha_type=256, base64=false) }}" defer></script>
 {% endblock outercontents %}

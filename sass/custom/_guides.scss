@@ -26,7 +26,7 @@
 .guide-section {
     padding-block: 1.25rem var(--wasd-section-space);
 }
-#main > .guide-section:last-child { padding-bottom: 0; }
+#main article > .guide-section:last-child { padding-bottom: 0; }
 .runner-intro { padding-bottom: 0; }
 .runner-setup #setup-text { margin-top: 0; }
 

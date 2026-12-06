@@ -1,7 +1,10 @@
 {% extends "base.html" %}
 {% block main_extra %}{% endblock %}
-{% block outercontents %}
+{% block navigation %}
     {% include "parts/archive/navigation.html" %}
+{% endblock navigation %}
+
+{% block outercontents %}
     {% set parent = get_section(path="archive/_index.md") %}
     {% set inventory = load_data(path="data/incentive-recordings.json") %}
     {% set_global recordings = [] %}
@@ -10,7 +13,7 @@
         {% set_global recordings = [...recordings, ...playlist.recordings] %}
     {% endfor %}
 
-    <main id="archive-main" class="container archive-shell py-4" tabindex="-1">
+    <article id="archive-main" class="container archive-shell py-4" tabindex="-1">
         <p><a href="/archive/">{{ <svgs.icon name="arrow-left" /> }} Back to the archive</a></p>
 
         <header class="archive-header">
@@ -51,5 +54,5 @@
                 {% for recording in extras %}{{ <archive.extra_card recording={recording} /> }}{% endfor %}
             </div>
         {% endif %}
-    </main>
+    </article>
 {% endblock outercontents %}

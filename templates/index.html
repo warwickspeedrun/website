@@ -4,12 +4,12 @@
 {% block main_extra %}{% endblock %}
 
 {% block outercontents %}
-    <div id="content" class="w-100 bg-transparent">
+    <article id="content" class="w-100 bg-transparent">
 
         {% include "parts/home/hero.html" %}
         <script>{{ load_data(path="assets/event.js", format="plain") | safe }}</script>
         {% include "parts/home/about.html" %}
         {% include "parts/home/event.html" %}
         {% include "parts/home/whats-on.html" %}
-    </div>
+    </article>
 {% endblock outercontents %}

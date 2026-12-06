@@ -20,15 +20,17 @@
         data-signup-available="{% if e.has_signup %}true{% else %}false{% endif %}"
         data-schedule-published="{% if e.show_schedule %}true{% else %}false{% endif %}">
 
-        {% set archive_page = resource.path is starting_with(pat="/archive/") %}
-        <div{% if not archive_page %} role="main"{% endif %} id="main" tabindex="-1" class="{% block main_extra %}px-3{% endblock %}">
+        <div id="main" tabindex="-1" class="{% block main_extra %}px-3{% endblock %}">
+            {% block navigation %}{% endblock %}
 
-            {% block outercontents %}
-                <article id="content">
-                    {% block header %}<h1>{{ resource.title | safe }}</h1>{% endblock %}
-                    {% block content %}{% endblock %}
-                </article>
-            {% endblock %}
+            <main>
+                {% block outercontents %}
+                    <article id="content">
+                        {% block header %}<h1>{{ resource.title | safe }}</h1>{% endblock %}
+                        {% block content %}{% endblock %}
+                    </article>
+                {% endblock %}
+            </main>
         </div>
         {% include "parts/footer.html" %}
 
