@@ -186,6 +186,12 @@
     </div>
 {% endcomponent archive.summary %}
 
-{% component archive.external_action(url, label, icon, icon_after = false) -%}
-    <a class="button archive-action" href="{{ url }}" target="_blank" rel="noopener noreferrer">{% if not icon_after %}{{ <svgs.icon name={icon} /> }} {% endif %}{{ label }}{% if icon_after %} {{ <svgs.icon name={icon} /> }}{% endif %} <span class="visually-hidden">(opens in a new tab)</span></a>
+{% component archive.external_action(url, label, icon, external_indicator = false) -%}
+    <a class="button archive-action" href="{{ url }}" target="_blank" rel="noopener noreferrer">
+        {{ <svgs.icon name={icon} /> }} {{ label }}
+        {% if external_indicator %}
+            {{ <svgs.icon name="box-arrow-up-right" /> }}
+        {% endif %}
+        <span class="visually-hidden">(opens in a new tab)</span>
+    </a>
 {%- endcomponent archive.external_action %}

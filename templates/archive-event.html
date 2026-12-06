@@ -37,7 +37,16 @@
             <div class="archive-actions">
                 <a class="button archive-action" href="#all-runs">{{ <svgs.icon name="search" /> }} Browse runs</a>
                 {% for source in edition.sources %}
-                    {{ <archive.external_action url={source.url} label={source.label} icon="box-arrow-up-right" icon_after={true} /> }}
+                    {% if source.label == "Original schedule" %}
+                        {% set icon = "calendar-event" %}
+                    {% elif source.label == "VOD playlist" %}
+                        {% set icon = "youtube" %}
+                    {% elif source.label == "Fundraising campaign" %}
+                        {% set icon = "heart" %}
+                    {% else %}
+                        {% set icon = "box-arrow-up-right" %}
+                    {% endif %}
+                    {{ <archive.external_action url={source.url} label={source.label} icon={icon} external_indicator={icon != "box-arrow-up-right"} /> }}
                 {% endfor %}
                 {% if extras | length > 0 %}
                     <a class="button archive-action" href="#event-extras">{{ <svgs.icon name="gift" /> }} Incentives &amp; extras ({{ extras | length }})</a>
