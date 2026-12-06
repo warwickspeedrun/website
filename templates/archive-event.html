@@ -16,23 +16,25 @@
         <p><a href="/archive/">{{ <svgs.icon name="arrow-left" /> }} Back to the archive</a></p>
         <header class="archive-header archive-edition-header"{% if edition?.outline %} style="--edition-outline: {{ edition.outline }}"{% endif %}>
 
-            <div class="archive-edition-name">
-                {{ <archive.edition_logo edition={edition} /> }}<h1>{{ edition.title }}</h1>
+            <div class="archive-edition-intro">
+                <div class="archive-edition-name">
+                    {{ <archive.edition_logo edition={edition} /> }}<h1>{{ edition.title }}</h1>
+                </div>
+                {% if edition.starts_on and edition.ends_on %}
+                    <p>{{ <svgs.icon name="calendar-event" /> }} {{ <archive.dates edition={edition} /> }}</p>
+                {% endif %}
+
+                {% if edition.venue %}
+                    <p>{{ <svgs.icon name="geo-alt" /> }} {{ edition.venue }}</p>
+                {% endif %}
+
+                {% if edition.charity %}
+                    <p>{{ <svgs.icon name="heart" /> }} Supporting {{ edition.charity }}{% if edition.raised_pence is defined and edition.raised_pence != none %} · {{ <archive.money pence={edition.raised_pence} /> }} raised{% endif %}</p>
+                {% endif %}
+
+                {{ page.content | safe }}
+                <p class="archive-muted">Recordings open in a new tab.</p>
             </div>
-            {% if edition.starts_on and edition.ends_on %}
-                <p>{{ <svgs.icon name="calendar-event" /> }} {{ <archive.dates edition={edition} /> }}</p>
-            {% endif %}
-
-            {% if edition.venue %}
-                <p>{{ <svgs.icon name="geo-alt" /> }} {{ edition.venue }}</p>
-            {% endif %}
-
-            {% if edition.charity %}
-                <p>{{ <svgs.icon name="heart" /> }} Supporting {{ edition.charity }}{% if edition.raised_pence is defined and edition.raised_pence != none %} · {{ <archive.money pence={edition.raised_pence} /> }} raised{% endif %}</p>
-            {% endif %}
-
-            {{ page.content | safe }}
-            <p class="archive-muted">Recordings open in a new tab.</p>
 
             <div class="archive-actions">
                 <a class="button archive-action" href="#all-runs">{{ <svgs.icon name="search" /> }} Browse runs</a>

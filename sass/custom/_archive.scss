@@ -19,7 +19,7 @@
     border-bottom: 1px solid var(--wasd-border);
 }
 .archive-header--summary { border-bottom: 0; padding-bottom: 0; }
-.archive-header > p { max-width: 72ch; margin-bottom: .65rem; }
+.archive-header > p, .archive-edition-intro > p { max-width: 72ch; margin-bottom: .65rem; }
 .archive-eyebrow { color: var(--bs-secondary-color); margin-bottom: 0; }
 .archive-muted { color: var(--bs-secondary-color); font-size: .95rem; }
 .archive-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1.25rem 0; }
@@ -253,6 +253,8 @@
 
 // decorative accents based on historical colours
 .archive-edition-header { border-bottom: 3px solid var(--edition-outline, var(--wasd-border)); }
+.archive-edition-intro { padding: clamp(1rem, 2.5vw, 1.5rem); @include panel-surface; }
+.archive-edition-intro > :last-child { margin-bottom: 0; }
 .archive-edition-name { display: flex; gap: .65rem; align-items: center; margin-bottom: .55rem; min-width: 0; }
 .archive-edition-name h1, .archive-edition-name h3 { margin: 0; }
 .archive-edition-logo { display: inline-grid; place-items: center; flex: 0 0 3rem; width: 3rem; height: 3rem; border-radius: .5rem; color: var(--bs-secondary-color); background: var(--bs-body-bg); font-size: 1.5rem; }
