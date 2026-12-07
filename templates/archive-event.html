@@ -15,13 +15,17 @@
         {% set_global extras = [...extras, ...edition_extras] %}
     {% endfor %}
 
-    <article id="archive-main" class="container archive-shell py-4" tabindex="-1" data-archive="{{ edition_summary.runs }}">
+    <article id="archive-main"
+             class="container archive-shell py-4"
+             tabindex="-1"
+             data-archive="{{ edition_summary.runs }}">
         <p><a href="/archive/">{{ <svgs.icon name="arrow-left" /> }} Back to the archive</a></p>
         <header class="archive-header archive-edition-header"{% if edition?.outline %} style="--edition-outline: {{ edition.outline }}"{% endif %}>
 
             <div class="archive-edition-intro">
                 <div class="archive-edition-name">
-                    {{ <archive.edition_logo edition={edition} /> }}<h1>{{ edition.title }}</h1>
+                    {{ <archive.edition_logo edition={edition} /> }}
+                    <h1>{{ edition.title }}</h1>
                 </div>
                 {% if edition.starts_on and edition.ends_on %}
                     <p>{{ <svgs.icon name="calendar-event" /> }} {{ <archive.dates edition={edition} /> }}</p>
@@ -54,26 +58,33 @@
                     {{ <archive.external_action url={source.url} label={source.label} icon={icon} external_indicator={icon != "box-arrow-up-right"} /> }}
                 {% endfor %}
                 {% if extras | length > 0 %}
-                    <a class="button archive-action" href="#event-extras">{{ <svgs.icon name="gift" /> }} Incentives &amp; extras ({{ extras | length }})</a>
+                    <a class="button archive-action"
+                       href="#event-extras">{{ <svgs.icon name="gift" /> }} Incentives &amp; extras ({{ extras | length }})</a>
                 {% endif %}
             </div>
             {{ <archive.summary items={[["Archived runs", edition_summary.runs], ["Recorded times", edition_summary.timed], ["Unique runners", edition_summary.runners]]} /> }}
         </header>
 
-        <div class="archive-section-heading" id="all-runs" tabindex="-1"><h2>Runs &amp; showcases</h2><p class="archive-muted">Browse the recordings from this edition.</p></div>
+        <div class="archive-section-heading" id="all-runs" tabindex="-1">
+            <h2>Runs &amp; showcases</h2>
+            <p class="archive-muted">Browse the recordings from this edition.</p>
+        </div>
         {% include "parts/archive/filters.html" %}
         {% set edition_url = page.path %}
         {% set run_heading = "h3" %}
         {% set runs = edition.runs %}
         <div class="archive-catalogue" data-archive-catalogue data-view="gallery">
-            <div data-archive-group data-edition="{{ edition.title }}" data-edition-id="{{ edition.id }}">
-                {% include "parts/archive/runs.html" %}
-            </div>
+            <div data-archive-group
+                 data-edition="{{ edition.title }}"
+                 data-edition-id="{{ edition.id }}">{% include "parts/archive/runs.html" %}</div>
         </div>
         <p class="archive-empty" data-archive-empty hidden>No runs match your filters.</p>
 
         {% if extras | length > 0 %}
-            <div class="archive-section-heading" id="event-extras" tabindex="-1"><h2>Donation incentives &amp; extras</h2><p><a href="/archive/incentives/">Browse extras from all editions {{ <svgs.icon name="arrow-right" /> }}</a></p></div>
+            <div class="archive-section-heading" id="event-extras" tabindex="-1">
+                <h2>Donation incentives &amp; extras</h2>
+                <p><a href="/archive/incentives/">Browse extras from all editions {{ <svgs.icon name="arrow-right" /> }}</a></p>
+            </div>
             <div class="archive-runs">
                 {% for recording in extras %}
                     {{ <archive.extra_card recording={recording} outline={edition?.outline or ""} fallback={edition?.cover or ""} /> }}
@@ -81,5 +92,6 @@
             </div>
         {% endif %}
     </article>
-    <script src="/scripts/archive.js?h={{ get_hash(path='scripts/archive.js', sha_type=256, base64=false) }}" defer></script>
+    <script src="/scripts/archive.js?h={{ get_hash(path='scripts/archive.js', sha_type=256, base64=false) }}"
+            defer></script>
 {% endblock outercontents %}

@@ -37,7 +37,9 @@
 
             {% if extras | length > 0 %}
                 {% set edition = load_data(path="data/archive/" ~ edition_id ~ ".json") %}
-                <div class="archive-section-heading" id="incentives-{{ edition_id }}" tabindex="-1">
+                <div class="archive-section-heading"
+                     id="incentives-{{ edition_id }}"
+                     tabindex="-1">
                     <h2>{{ event_page.title }}</h2>
                     <p><a href="{{ event_page.path }}">Explore {{ event_page.title }} {{ <svgs.icon name="arrow-right" /> }}</a></p>
                 </div>

@@ -22,9 +22,16 @@
 
     {% if link_width -%}
         {% set link = resize_image(path=path, width=link_width, op="fit_width", format="webp", quality=quality) -%}
-        <a href="/processed_images/{{ link.url | split(pat="/processed_images/") | last }}?h={{ source_hash }}" aria-label="{{ link_label }}">
+        <a href="/processed_images/{{ link.url | split(pat="/processed_images/") | last }}?h={{ source_hash }}"
+           aria-label="{{ link_label }}">
     {%- endif -%}
-    <img src="{{ src }}" srcset="{{ srcset | join(sep=', ') }}" sizes="{{ sizes }}" width="{{ image.width }}" height="{{ image.height }}"{% if eager %} loading="eager" fetchpriority="high"{% else %} loading="lazy" decoding="async"{% endif %} alt="{{ alt }}">{% if link_width %}</a>{% endif %}
+    <img src="{{ src }}"
+         srcset="{{ srcset | join(sep=', ') }}"
+         sizes="{{ sizes }}"
+         width="{{ image.width }}"
+         height="{{ image.height }}"{% if eager %} loading="eager" fetchpriority="high"{% else %} loading="lazy" decoding="async"{% endif %}
+         alt="{{ alt }}" />
+    {% if link_width %}</a> {% endif %}
 
 {%- endcomponent images.responsive %}
 

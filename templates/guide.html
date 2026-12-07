@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 
-{% block header %}{% endblock header %}
+{% block header %}
+{% endblock header %}
 {% block main_extra %}{% endblock %}
 {% block navigation %}
     {{ <navigation.bar /> }}
@@ -11,8 +12,8 @@
         {% block content %}
             <section id="about" class="section guide-section">
                 <div class="container">
-                    <h1>WASD {{ e.event_year }} {% if resource.title %}{{"- " ~ resource.title }}{% endif %}</h1>
-                    <hr class="title-divider">
+                    <h1>WASD {{ e.event_year }} {% if resource.title %}{{ "- " ~ resource.title }}{% endif %}</h1>
+                    <hr class="title-divider" />
                     {{ resource.content | safe }}
                     {% if section %}
                         {% set guides = [] %}

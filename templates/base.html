@@ -1,7 +1,11 @@
-{% if page %} {% set resource = page %}
-{% elif section %} {% set resource = section %}
-{% elif term %} {% set resource = term %}
-{% elif taxonomy %} {% set resource = taxonomy %}
+{% if page %}
+    {% set resource = page %}
+{% elif section %}
+    {% set resource = section %}
+{% elif term %}
+    {% set resource = term %}
+{% elif taxonomy %}
+    {% set resource = taxonomy %}
 {% endif %}
 {% set_global e = config.extra %}
 {% set_global assets = load_data(path="data/assets.json") %}
@@ -13,14 +17,16 @@
     {% endblock %}
 
     <body class="min-vh-100 vstack {% block body_extra %}site-interior{% endblock %}"
-        data-submissions-open="{{ e.submissions_open_time }}"
-        data-submissions-close="{{ e.sub_close_time }}"
-        data-event-start="{{ e.countdown_time }}"
-        data-event-end="{{ e.end_time }}"
-        data-signup-available="{% if e.has_signup %}true{% else %}false{% endif %}"
-        data-schedule-published="{% if e.show_schedule %}true{% else %}false{% endif %}">
+          data-submissions-open="{{ e.submissions_open_time }}"
+          data-submissions-close="{{ e.sub_close_time }}"
+          data-event-start="{{ e.countdown_time }}"
+          data-event-end="{{ e.end_time }}"
+          data-signup-available="{% if e.has_signup %}true{% else %}false{% endif %}"
+          data-schedule-published="{% if e.show_schedule %}true{% else %}false{% endif %}">
 
-        <div id="main" tabindex="-1" class="{% block main_extra %}px-3{% endblock %}">
+        <div id="main"
+             tabindex="-1"
+             class="{% block main_extra %}px-3{% endblock %}">
             {% block navigation %}{% endblock %}
 
             <main>
@@ -34,7 +40,12 @@
         </div>
         {% include "parts/footer.html" %}
 
-        <button type="button" class="button back-to-top" data-back-to-top aria-label="Back to top" title="Back to top" hidden>
+        <button type="button"
+                class="button back-to-top"
+                data-back-to-top
+                aria-label="Back to top"
+                title="Back to top"
+                hidden>
             {{ <svgs.icon name="arrow-up" /> }}
         </button>
     </body>

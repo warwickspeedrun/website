@@ -34,8 +34,13 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Install PurgeCSS per package-lock
+      - name: Install dependencies per package-lock
         run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: djLint - lint templates
+        run: npm run lint
+      
+      - name: djLint - format check on templates
 
       - name: Validate config and test
         run: npm run check

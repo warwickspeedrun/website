@@ -3,7 +3,9 @@
         <li>
             <a href="{{ archive_url }}?{{ row.query }}#all-runs">{{ row.name }}</a>
             <span class="archive-chart-value">{{ row.count }} {% if row.count == 1 %}run{% else %}runs{% endif %} · {{ row.editions }} {% if row.editions == 1 %}edition{% else %}editions{% endif %}</span>
-            <span class="archive-chart-track" aria-hidden="true"><span class="archive-chart-fill" style="width: {{ row.percent }}%"></span></span>
+            <span class="archive-chart-track"
+                  aria-hidden="true"><span class="archive-chart-fill"
+                                           style="width: {{ row.percent }}%"></span></span>
         </li>
     {% endfor %}
 </ul>

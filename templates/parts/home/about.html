@@ -2,12 +2,13 @@
     <div class="container">
         <div>
             <div class="home-intro clearfix">
-                <div id="stopwatch-column" class="float-lg-end d-none d-lg-block ms-3 my-5 pt-5 pb-3">
+                <div id="stopwatch-column"
+                     class="float-lg-end d-none d-lg-block ms-3 my-5 pt-5 pb-3">
                     {{ <svgs.stopwatch /> }}
                 </div>
 
                 <h2>Warwick's Awesome Speedruns and Demos</h2>
-                <hr class="title-divider">
+                <hr class="title-divider" />
                 {{ <md.get_content path="front/intro.md" /> | safe }}
                 {% set stats = load_data(path="data/archive-statistics.json") %}
                 {% if stats.fundraising_total != none %}
@@ -34,10 +35,10 @@
         {% set spon = <md.get_content path="assets/front/sponsors.html" /> -%}
         {% if spon | trim != "" %}
 
-        <div class="logo-level">
-            <h3>Sponsors</h3>
-            {{ spon | safe }}
-        </div>
+            <div class="logo-level">
+                <h3>Sponsors</h3>
+                {{ spon | safe }}
+            </div>
         {% endif %}
         <div class="logo-level">
             <h3>Supporting</h3>

@@ -1,0 +1,12 @@
+profile = "tera"
+preserve_blank_lines = true
+close_void_tags = true
+use_gitignore = true
+quote_style = "double"
+
+# ideally yes avoid in-lined styles but sometimes kinda inevitable
+ignore = ["H021"]
+
+[per-file-ignores]
+# false positive (parts/head.html's inclusion resolves)
+"templates/base\\.html$" = "H016,H030"

@@ -26,7 +26,9 @@
             </ul>
         </nav>
 
-        <div class="archive-section-heading" id="participation" tabindex="-1"><h2>Runs by edition</h2></div>
+        <div class="archive-section-heading" id="participation" tabindex="-1">
+            <h2>Runs by edition</h2>
+        </div>
 
         <ul class="archive-chart">
             {% for row in stats.participation %}
@@ -34,27 +36,37 @@
             {% endfor %}
         </ul>
 
-        <div class="archive-section-heading" id="runners" tabindex="-1"><h2>Most frequent runners</h2></div>
+        <div class="archive-section-heading" id="runners" tabindex="-1">
+            <h2>Most frequent runners</h2>
+        </div>
 
         {% set rows = stats.runners %}
         {% include "parts/archive/ranking.html" %}
 
-        <div class="archive-section-heading" id="games" tabindex="-1"><h2>Most frequently run games</h2></div>
+        <div class="archive-section-heading" id="games" tabindex="-1">
+            <h2>Most frequently run games</h2>
+        </div>
 
         {% set rows = stats.games %}
         {% include "parts/archive/ranking.html" %}
 
-        <div class="archive-section-heading" id="categories" tabindex="-1"><h2>Most frequently run categories</h2></div>
+        <div class="archive-section-heading" id="categories" tabindex="-1">
+            <h2>Most frequently run categories</h2>
+        </div>
 
         {% set rows = stats.categories %}
         {% include "parts/archive/ranking.html" %}
 
-        <div class="archive-section-heading" id="platforms" tabindex="-1"><h2>Most frequently used platforms</h2></div>
+        <div class="archive-section-heading" id="platforms" tabindex="-1">
+            <h2>Most frequently used platforms</h2>
+        </div>
 
         {% set rows = stats.platforms %}
         {% include "parts/archive/ranking.html" %}
 
-        <div class="archive-section-heading" id="commentary" tabindex="-1"><h2>Commentary credits</h2></div>
+        <div class="archive-section-heading" id="commentary" tabindex="-1">
+            <h2>Commentary credits</h2>
+        </div>
 
         {% if stats.commentators | length > 0 %}
             {% set rows = stats.commentators %}
@@ -63,7 +75,9 @@
             <p>No commentary credits have been added yet.</p>
         {% endif %}
 
-        <div class="archive-section-heading" id="fundraising" tabindex="-1"><h2>Fundraising by edition</h2></div>
+        <div class="archive-section-heading" id="fundraising" tabindex="-1">
+            <h2>Fundraising by edition</h2>
+        </div>
 
         <p>Total raised: <strong>{{ stats.fundraising_total or 'Not recorded' }}</strong></p>
         <ul class="archive-chart archive-chart-money">
@@ -79,7 +93,9 @@
                     </span>
 
                     {% if row.raised != none %}
-                        <span class="archive-chart-track" aria-hidden="true"><span class="archive-chart-fill" style="width: {{ row.percent }}%"></span></span>
+                        <span class="archive-chart-track"
+                              aria-hidden="true"><span class="archive-chart-fill"
+                                                       style="width: {{ row.percent }}%"></span></span>
                     {% endif %}
                 </li>
             {% endfor %}

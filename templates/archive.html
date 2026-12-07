@@ -6,7 +6,10 @@
 
 {% block outercontents %}
     {% set stats = load_data(path="data/archive-statistics.json") %}
-    <article id="archive-main" class="container archive-shell py-4" tabindex="-1" data-archive="{{ stats.summary.runs }}">
+    <article id="archive-main"
+             class="container archive-shell py-4"
+             tabindex="-1"
+             data-archive="{{ stats.summary.runs }}">
         <header class="archive-header archive-header--summary">
             <h1>{{ section.title }}</h1>
 
@@ -14,9 +17,12 @@
 
             <div class="archive-actions">
                 <a class="button archive-action" href="#all-runs">{{ <svgs.icon name="search" /> }} Browse</a>
-                <a class="button archive-action" href="#past-events">{{ <svgs.icon name="calendar-event" /> }} Previous events</a>
-                <a class="button archive-action" href="/archive/statistics/">{{ <svgs.icon name="bar-chart" /> }} Statistics</a>
-                <a class="button archive-action" href="/archive/incentives/">{{ <svgs.icon name="gift" /> }} Incentives &amp; extras</a>
+                <a class="button archive-action"
+                   href="#past-events">{{ <svgs.icon name="calendar-event" /> }} Previous events</a>
+                <a class="button archive-action"
+                   href="/archive/statistics/">{{ <svgs.icon name="bar-chart" /> }} Statistics</a>
+                <a class="button archive-action"
+                   href="/archive/incentives/">{{ <svgs.icon name="gift" /> }} Incentives &amp; extras</a>
                 {{ <archive.external_action url="https://www.youtube.com/@WarwickSpeedrun" label="YouTube" icon="youtube" /> }}
             </div>
             {{ <archive.summary items={[["Event editions", stats.editions], ["Archived runs", stats.summary.runs], ["Unique runners", stats.summary.runners], ["Unique games", stats.summary.games], ["Unique categories", stats.summary.categories], ["Unique platforms", stats.summary.platforms]]} /> }}
@@ -41,7 +47,9 @@
         </div>
 
         {% include "parts/archive/filters.html" %}
-        <nav class="archive-jumps" aria-label="Jump to an edition" data-archive-jumps>
+        <nav class="archive-jumps"
+             aria-label="Jump to an edition"
+             data-archive-jumps>
             <p>Jump to an edition:</p>
             <ul>
                 {% for event_page in section.pages | reverse %}
@@ -55,9 +63,16 @@
                 {% set edition = load_data(path="data/archive/" ~ event_page.extra.archive_id ~ ".json") %}
                 {% set runs = [run for run in edition.runs if not run?.unlisted] %}
 
-                <div class="archive-group" id="runs-{{ edition.id }}" tabindex="-1" data-archive-group style="--archive-run-count: {{ runs | length }}" data-edition="{{ edition.title }}" data-edition-id="{{ edition.id }}">
+                <div class="archive-group"
+                     id="runs-{{ edition.id }}"
+                     tabindex="-1"
+                     data-archive-group
+                     style="--archive-run-count: {{ runs | length }}"
+                     data-edition="{{ edition.title }}"
+                     data-edition-id="{{ edition.id }}">
                     <div class="archive-group-heading">
-                        <h3>{{ edition.title }}</h3><a href="{{ event_page.path }}">Event details <span class="visually-hidden">for {{ edition.title }}</span> {{ <svgs.icon name="arrow-right" /> }}</a>
+                        <h3>{{ edition.title }}</h3>
+                        <a href="{{ event_page.path }}">Event details <span class="visually-hidden">for {{ edition.title }}</span> {{ <svgs.icon name="arrow-right" /> }}</a>
                     </div>
 
                     {% set edition_url = event_page.path %}
@@ -68,5 +83,6 @@
         </div>
         <p class="archive-empty" data-archive-empty hidden>No runs match your filters.</p>
     </article>
-    <script src="/scripts/archive.js?h={{ get_hash(path='scripts/archive.js', sha_type=256, base64=false) }}" defer></script>
+    <script src="/scripts/archive.js?h={{ get_hash(path='scripts/archive.js', sha_type=256, base64=false) }}"
+            defer></script>
 {% endblock outercontents %}

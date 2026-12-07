@@ -17,9 +17,21 @@
         </div>
 
         {% if highlight_scroll %}
-            <div class="highlight-strip-controls" data-highlight-controls role="group" aria-label="Scroll featured runs" hidden>
-                <button type="button" class="highlight-strip-arrow" data-highlight-prev aria-label="Previous featured run" aria-controls="home-highlight-runs">{{ <svgs.icon name="chevron-left" /> }}</button>
-                <button type="button" class="highlight-strip-arrow" data-highlight-next aria-label="Next featured run" aria-controls="home-highlight-runs">{{ <svgs.icon name="chevron-right" /> }}</button>
+            <div class="highlight-strip-controls"
+                 data-highlight-controls
+                 role="group"
+                 aria-label="Scroll featured runs"
+                 hidden>
+                <button type="button"
+                        class="highlight-strip-arrow"
+                        data-highlight-prev
+                        aria-label="Previous featured run"
+                        aria-controls="home-highlight-runs">{{ <svgs.icon name="chevron-left" /> }}</button>
+                <button type="button"
+                        class="highlight-strip-arrow"
+                        data-highlight-next
+                        aria-label="Next featured run"
+                        aria-controls="home-highlight-runs">{{ <svgs.icon name="chevron-right" /> }}</button>
             </div>
         {% endif %}
     </div>

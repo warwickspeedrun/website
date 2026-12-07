@@ -1,5 +1,6 @@
 {
   "devDependencies": {
+    "djlint": "1.54.5",
     "purgecss": "8.0.0"
   },
   "scripts": {
@@ -13,6 +14,9 @@
     "check": "npm run theme:check && npm run event:check && npm run archive:check && npm test",
     "archive:check": "node scripts/archive.cjs check",
     "archive:stats": "node scripts/archive-stats.cjs",
-    "archive:thumbnails": "node scripts/archive-thumbnails.cjs"
+    "archive:thumbnails": "node scripts/archive-thumbnails.cjs",
+    "lint": "djlint templates --lint",
+    "format": "djlint templates --reformat",
+    "format:check": "djlint templates --check"
   }
 }

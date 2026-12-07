@@ -1,8 +1,17 @@
-<div class="archive-filters" role="search" aria-label="Filter runs" data-archive-filters hidden>
+<div class="archive-filters"
+     role="search"
+     aria-label="Filter runs"
+     data-archive-filters
+     hidden>
     <div class="archive-filter-fields">
         <div>
             <label class="form-label" for="archive-search">Search the archive</label>
-            <input class="form-control" id="archive-search" type="search" placeholder="Game, runner, commentator, category…" autocomplete="off" data-archive-search>
+            <input class="form-control"
+                   id="archive-search"
+                   type="search"
+                   placeholder="Game, runner, commentator, category…"
+                   autocomplete="off"
+                   data-archive-search />
         </div>
 
         {% if section is defined %}
@@ -17,7 +26,9 @@
 
         <div>
             <label class="form-label" for="archive-platform">Platform</label>
-            <select class="form-select" id="archive-platform" data-archive-platform><option value="">All platforms</option></select>
+            <select class="form-select" id="archive-platform" data-archive-platform>
+                <option value="">All platforms</option>
+            </select>
         </div>
     </div>
 
@@ -26,22 +37,30 @@
         <div class="archive-filter-fields">
             <div>
                 <label class="form-label" for="archive-game">Game</label>
-                <select class="form-select" id="archive-game" data-archive-game><option value="">All games</option></select>
+                <select class="form-select" id="archive-game" data-archive-game>
+                    <option value="">All games</option>
+                </select>
             </div>
 
             <div>
                 <label class="form-label" for="archive-category">Category</label>
-                <select class="form-select" id="archive-category" data-archive-category><option value="">All categories</option></select>
+                <select class="form-select" id="archive-category" data-archive-category>
+                    <option value="">All categories</option>
+                </select>
             </div>
 
             <div>
                 <label class="form-label" for="archive-runner">Runner</label>
-                <select class="form-select" id="archive-runner" data-archive-runner><option value="">All runners</option></select>
+                <select class="form-select" id="archive-runner" data-archive-runner>
+                    <option value="">All runners</option>
+                </select>
             </div>
 
             <div>
                 <label class="form-label" for="archive-commentator">Commentator</label>
-                <select class="form-select" id="archive-commentator" data-archive-commentator><option value="">All commentators</option></select>
+                <select class="form-select" id="archive-commentator" data-archive-commentator>
+                    <option value="">All commentators</option>
+                </select>
             </div>
         </div>
     </details>
@@ -49,12 +68,22 @@
     <div class="archive-filter-footer">
         <p role="status" aria-atomic="true" data-archive-count></p>
 
-        <div class="archive-view-controls" role="group" aria-label="Archive layout">
-            <button class="button" type="button" data-archive-view="gallery" aria-pressed="true">{{ <svgs.icon name="grid" /> }} Gallery</button>
-            <button class="button" type="button" data-archive-view="compact" aria-pressed="false">{{ <svgs.icon name="list" /> }} Compact</button>
+        <div class="archive-view-controls"
+             role="group"
+             aria-label="Archive layout">
+            <button class="button"
+                    type="button"
+                    data-archive-view="gallery"
+                    aria-pressed="true">{{ <svgs.icon name="grid" /> }} Gallery</button>
+            <button class="button"
+                    type="button"
+                    data-archive-view="compact"
+                    aria-pressed="false">{{ <svgs.icon name="list" /> }} Compact</button>
         </div>
 
         <button class="button" type="button" data-archive-reset>Reset filters</button>
-        <button class="button" type="button" data-archive-random>{{ <svgs.icon name="shuffle" /> }} I'm feelin' speedy</button>
+        <button class="button"
+                type="button"
+                data-archive-random>{{ <svgs.icon name="shuffle" /> }} I'm feelin' speedy</button>
     </div>
 </div>
