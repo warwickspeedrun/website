@@ -43,7 +43,7 @@
                 </div>
 
                 <div class="archive-runs">
-                    {% for recording in extras %}{{ <archive.extra_card recording={recording} outline={edition?.outline or ""} /> }}{% endfor %}
+                    {% for recording in extras %}{{ <archive.extra_card recording={recording} outline={edition?.outline or ""} fallback={edition?.cover or ""} /> }}{% endfor %}
                 </div>
             {% endif %}
         {% endfor %}

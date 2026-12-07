@@ -12,7 +12,7 @@
     </span>
 {% endcomponent archive.edition_logo %}
 
-{% component archive.thumbnail(vod, cover = "", playable = true, eager = false) %}
+{% component archive.thumbnail(vod, cover = "", playable = true, eager = false, fallback = "") %}
     <div class="archive-thumbnail">
         {% set thumbnail = cover %}
         {% if not thumbnail and vod and "https://www.youtube.com/watch?v=" in vod %}
@@ -21,6 +21,15 @@
         {% elif not thumbnail and vod and "https://youtu.be/" in vod %}
             {% set video_id = (vod | split(pat="/") | last | split(pat="?") | first | split(pat="#") | first) %}
             {% set thumbnail = "assets/thumbnails/" ~ video_id ~ ".jpg" %}
+        {% endif %}
+
+        {% if thumbnail and not cover %}
+            {% set metadata = get_image_metadata(path=thumbnail, allow_missing=true) %}
+            {% if not metadata %}
+                {% set thumbnail = fallback %}
+            {% endif %}
+        {% elif not thumbnail %}
+            {% set thumbnail = fallback %}
         {% endif %}
 
         {% if thumbnail %}
@@ -85,10 +94,10 @@
     </a>
 {% endcomponent archive.edition_card %}
 
-{% component archive.extra_card(recording, outline = "") %}
+{% component archive.extra_card(recording, outline = "", fallback = "") %}
     <article class="archive-run"{% if outline %} style="--edition-outline: {{ outline }}"{% endif %}>
         <a class="archive-run-media" href="{{ recording.vod }}" target="_blank" rel="noopener noreferrer" aria-label="Watch {{ recording.title }} (opens in a new tab)">
-            {{ <archive.thumbnail vod={recording.vod} /> }}
+            {{ <archive.thumbnail vod={recording.vod} fallback={fallback} /> }}
         </a>
 
         <div class="archive-run-body">
@@ -105,7 +114,7 @@
     <article class="archive-run"{% if edition?.outline %} style="--edition-outline: {{ edition.outline }}"{% endif %}{% if not featured %} id="{{ edition.id }}-{{ run.id }}" tabindex="-1" data-archive-run data-vod="{% if run.vod %}true{% else %}false{% endif %}" data-game="{{ run.game }}" data-platform="{{ run.platform or '' }}"{% endif %}>
         {% if run.vod %}
             <a class="archive-run-media" href="{{ run.vod }}" target="_blank" rel="noopener noreferrer" aria-label="Watch {{ run.game }}{% if run.category %} - {{ run.category }}{% endif %} ({{ run.runners | join(sep=', ') }}, {{ edition.title }}) (opens in a new tab)">
-                {{ <archive.thumbnail vod={run.vod} eager={eager} /> }}
+                {{ <archive.thumbnail vod={run.vod} eager={eager} fallback={edition?.cover or ""} /> }}
             </a>
         {% endif %}
         <div class="archive-run-body">

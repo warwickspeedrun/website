@@ -76,7 +76,7 @@
             <div class="archive-section-heading" id="event-extras" tabindex="-1"><h2>Donation incentives &amp; extras</h2><p><a href="/archive/incentives/">Browse extras from all editions {{ <svgs.icon name="arrow-right" /> }}</a></p></div>
             <div class="archive-runs">
                 {% for recording in extras %}
-                    {{ <archive.extra_card recording={recording} outline={edition?.outline or ""} /> }}
+                    {{ <archive.extra_card recording={recording} outline={edition?.outline or ""} fallback={edition?.cover or ""} /> }}
                 {% endfor %}
             </div>
         {% endif %}

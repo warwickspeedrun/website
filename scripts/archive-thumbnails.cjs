@@ -28,6 +28,7 @@ async function main() {
     for (let offset = 0; offset < missing.length; offset += 6) {
         await Promise.all(missing.slice(offset, offset + 6).map(async id => {
             const file = path.join(directory, `${id}.jpg`);
+            let bytes;
             for (let attempt = 0; ; attempt++) {
                 try {
                     let response;
@@ -35,17 +36,28 @@ async function main() {
                         response = await fetch(`https://i.ytimg.com/vi/${id}/${variant}.jpg`, { signal: AbortSignal.timeout(15000) });
                         if (response.status !== 404) break;
                     }
+
+                    if (response.status === 404) {
+                        console.warn(`Thumbnail ${id}: HTTP 404, falling back to edition bg art if available`);
+                        return; // don't make multiple attempts on 404, drop straight to fallback
+                    }
+
                     if (!response.ok) throw new Error(`HTTP ${response.status}`);
-                    const bytes = Buffer.from(await response.arrayBuffer());
+
+                    bytes = Buffer.from(await response.arrayBuffer());
+
                     if (bytes.length < 4 || bytes.readUInt16BE(0) !== 0xffd8 || bytes.readUInt16BE(bytes.length - 2) !== 0xffd9) throw new Error("Not a complete JPEG");
-                    await fs.writeFile(`${file}.tmp`, bytes);
-                    await fs.rename(`${file}.tmp`, file);
-                    return;
+                    break;
                 } catch (error) {
-                    if (attempt === 1) throw new Error(`Thumbnail ${id}: ${error.message}`, { cause: error });
+                    if (attempt === 1) {
+                        console.warn(`Thumbnail ${id}: ${error.message}; using edition artwork where available`);
+                        return;
+                    }
                     await new Promise(resolve => setTimeout(resolve, 1000));
                 }
             }
+            await fs.writeFile(`${file}.tmp`, bytes);
+            await fs.rename(`${file}.tmp`, file);
         }));
     }
 
