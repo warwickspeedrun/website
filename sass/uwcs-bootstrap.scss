@@ -1,15 +1,36 @@
+@import "bootstrap/scss/functions";
 @import "variables";
 
-@import "bootstrap/scss/bootstrap";
+@import "bootstrap/scss/mixins/banner";
+@include bsBanner("");
 
-@import 'custom/_general';
-@import 'custom/_navbar';
-@import 'custom/_hero';
-@import 'custom/_about';
-@import 'custom/_timeline';
-@import 'custom/_event';
-@import 'custom/_whatson';
-@import 'custom/_footer';
-@import 'custom/_hover';
-@import 'custom/_guides';
-@import 'custom/_archive';
+@import "bootstrap/scss/variables";
+@import "bootstrap/scss/variables-dark";
+@import "bootstrap/scss/maps";
+@import "bootstrap/scss/mixins";
+@import "bootstrap/scss/utilities";
+
+@import "bootstrap/scss/root";
+@import "bootstrap/scss/reboot";
+@import "bootstrap/scss/containers";
+@import "bootstrap/scss/grid";
+@import "bootstrap/scss/forms/labels";
+@import "bootstrap/scss/forms/form-control";
+@import "bootstrap/scss/forms/form-select";
+
+@import "bootstrap/scss/helpers/clearfix";
+@import "bootstrap/scss/helpers/stacks";
+@import "bootstrap/scss/helpers/visually-hidden";
+@import "bootstrap/scss/utilities/api";
+
+@import "custom/_general";
+@import "custom/_navbar";
+@import "custom/_hero";
+@import "custom/_about";
+@import "custom/_timeline";
+@import "custom/_event";
+@import "custom/_whatson";
+@import "custom/_footer";
+@import "custom/_hover";
+@import "custom/_guides";
+@import "custom/_archive";

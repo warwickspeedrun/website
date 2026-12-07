@@ -60,8 +60,6 @@
         flex-direction: row;
         flex-wrap: wrap;
         justify-content: space-evenly;
-        align-items: center;
-        gap: 1.25rem;
       }
 
       // logo
@@ -80,11 +78,11 @@
           max-width: 100%;
           height: auto;
           width: auto;
-
-          & path {
-            fill: var(--bs-body-color);
-          }
         }
+      }
+
+      & a svg path {
+        fill: var(--bs-body-color);
       }
     }
   }

@@ -16,20 +16,7 @@ build_site() {
     echo "Building $target ($base_url)..."
     ./bin/zola build "$@" --base-url "$base_url" --output-dir "./$target/public" --force
     rm -rf "$target/public/bootstrap"
-    before=$(wc -c < "$target/public/uwcs-bootstrap.css")
-    (cd "$target" && ../node_modules/.bin/purgecss --config ../purgecss.config.js --preserve-paths)
-    after=$(wc -c < "$target/public/uwcs-bootstrap.css")
-    echo "CSS ($target): $before -> $after bytes"
-    if [ "$after" -ge "$before" ] || [ -d "$target/public/public" ]; then
-        echo "PurgeCSS did not reduce the published stylesheet" >&2
-        exit 1
-    fi
-
-    # fingerprint post-purgecss
-    hash=$(node -e 'process.stdout.write(require("node:crypto").createHash("sha256").update(require("node:fs").readFileSync(process.argv[1])).digest("hex"))' "$target/public/uwcs-bootstrap.css")
-    mv "$target/public/uwcs-bootstrap.css" "$target/public/uwcs-bootstrap.$hash.css"
-    find "$target/public" -type f -name '*.html' -exec sed -i.bak -E "s|/uwcs-bootstrap\.css\?h=[0-9a-f]{64}|/uwcs-bootstrap.$hash.css|g" {} +
-    find "$target/public" -type f -name '*.html.bak' -delete
+    node scripts/bundle-css.cjs "$target/public"
 }
 
 build_site draft "$DRAFT_BASE_URL" --drafts

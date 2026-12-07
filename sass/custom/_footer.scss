@@ -47,6 +47,8 @@ footer.footer {
   }
 
   .socials {
+    list-style: none;
+    padding-left: 0;
     display: flex;
     flex-wrap: wrap;
     gap: .75rem;
@@ -66,11 +68,6 @@ footer.footer {
 
       &:hover, &:focus-visible {
         background-color: color-mix(in srgb, currentColor 12%, transparent);
-      }
-
-      svg {
-        width: 1em;
-        height: 1em;
       }
     }
   }

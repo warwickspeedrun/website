@@ -50,7 +50,7 @@
 // long labels and URLs wrap
 #main { min-width: 0; flex-grow: 1; }
 .button, .nav-link { overflow-wrap: anywhere; }
-:focus-visible { outline: 3px solid var(--wasd-focus); outline-offset: 3px; }
+html :focus-visible { outline: 3px solid var(--wasd-focus); outline-offset: 3px; }
 
 // match focus indicator & keep outline for kb focus
 .form-control:focus,
@@ -63,11 +63,6 @@
   outline: 3px solid var(--wasd-focus);
   outline-offset: 3px;
 }
-
-[hidden] {
-  display: none !important;
-}
-
 
 section strong {
   color: var(--bs-emphasis-color);
@@ -125,13 +120,13 @@ section a:not(.button):not(:has(i, img, svg, div)) {
     box-shadow: var(--wasd-hover-shadow);
     top: -3px;
   }
+}
 
-  &#dark-mode {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 6px 12px;
-  }
+#dark-mode {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 12px;
 }
 
 // button links don't need underline
@@ -169,8 +164,6 @@ h1,
 h2,
 h3,
 h4 {
-  line-height: 150%;
-  font-weight: 600;
   margin-bottom: $s2;
   margin-top: $s3;
 }
