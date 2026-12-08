@@ -1,17 +1,17 @@
 {
   "year": 2027,
-  "submissions_open_at": "2026-12-08T18:00:00Z",
+  "submissions_open_at": "2026-12-08T18:30:00Z",
   "submissions_close_at": "2027-02-19T23:59:00Z",
   "schedule_expected_on": "2027-02-22",
   "schedule_published": false,
   "starts_at": "2027-03-13T10:00:00Z",
   "ends_at": "2027-03-14T21:00:00Z",
   "venue": "SU Atrium",
-  "venue_url": "https://link.mazemap.com/BF97vtlk",
+  "venue_url": "https://w3w.co/hails.bake.young",
   "links": {
-    "signup": null,
+    "signup": "https://oengus.io/marathon/WASD2027",
     "schedule": null,
     "donate": null,
-    "volunteer": null
+    "volunteer": "https://forms.cloud.microsoft/e/vW8DYTuiNW"
   }
 }
